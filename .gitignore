@@ -1,0 +1,4 @@
+# Objavljuje se samo aplikacija, bez PDF-ova i zipova
+*
+!.gitignore
+!index.html

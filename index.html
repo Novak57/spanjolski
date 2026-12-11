@@ -1,0 +1,1087 @@
+<!DOCTYPE html><html lang="hr"><head><meta charset="utf-8"><title>Španjolski 10 i 11</title><meta name="claude:search" content="Interactive Spanish A1 practice in Croatian, split into two separate lessons. Lesson 10 covers the body, irregular present, gerund, doctor, pharmacy and hospital; lesson 11 covers the pretérito perfecto, trips, hotel and airport. Learners play memory, flashcards, quizzes, falling words, dialogues, a verb roulette and tests. Green and yellow language learning games, like Duolingo or Quizlet."><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&display=swap"><style>:root{color-scheme:light dark;--bg:light-dark(#fff,#121614);--ink:light-dark(#14181a,#f1f4f2);--mut:light-dark(#545c5f,#a9b3af);--card:light-dark(#eef3f0,#1f2623);--line:light-dark(#ccd5d0,#3a4540);--ok:light-dark(#0a7a4b,#4fd798);--okb:light-dark(#d6f5e5,#123c2a);--no:light-dark(#c4162f,#ff8593);--nob:light-dark(#ffe1e5,#4a1820);--hero:#17181c;--on:#fff;--btn:light-dark(#17181c,#f1f4f2);--bon:light-dark(#fff,#121614)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+[data-l=l10]{--hero:#00754a;--on:#fff;--btn:light-dark(#00754a,#35cf8d);--bon:light-dark(#fff,#06210f);--card:light-dark(#e4f5ec,#17302a)}
+[data-l=l11]{--hero:#ffcf00;--on:#16161a;--btn:light-dark(#16161a,#ffcf00);--bon:light-dark(#fff,#16161a);--card:light-dark(#fff4c2,#302b17)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:17px/1.5 Gabarito,system-ui,sans-serif;overflow-x:clip}
+#app{flex:1;display:flex;flex-direction:column}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0}h1{font-size:clamp(32px,6vw,52px);font-weight:800}h2{font-size:26px;margin:36px 0 14px}p{margin:0 0 12px}
+:focus-visible{outline:3px solid #2f6fed;outline-offset:2px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px max(5vw,16px);background:#16161a;color:#fff}.top a{font-weight:800;text-decoration:none;font-size:19px;padding:8px 0}.top button{background:none;border:1px solid #777;border-radius:22px;min-height:44px;padding:0 16px;font-size:15px;color:#fff}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 max(16px,3vw)}main.wrap{padding-block:24px 56px}
+.doors{flex:1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.door{display:flex;flex-direction:column;justify-content:space-between;gap:20px;padding:clamp(22px,4vw,52px);text-decoration:none;overflow:hidden}.door.l10{background:#00754a;color:#fff}.door.l11{background:#ffcf00;color:#16161a}
+.door .txt{display:grid;gap:8px}.num{font-size:20px;font-weight:700}.door strong{font-size:clamp(34px,5vw,54px);line-height:1.03;font-weight:800;text-wrap:balance}.door svg{width:100%;max-height:360px;transition:transform .25s}.door:hover svg{transform:translateY(-8px)}
+.pg{display:block;height:9px;border-radius:5px;background:#0003;overflow:hidden;margin-top:6px}.pg i,.bar i{display:block;height:100%;background:currentColor;border-radius:5px}
+.hero{background:var(--hero);color:var(--on);overflow:hidden}.hero .wrap{display:grid;grid-template-columns:1fr minmax(0,320px);align-items:center;gap:20px;padding-block:26px}.hero svg{width:100%;display:block;max-height:240px}.hero p{margin:8px 0}.hero.sm .wrap{grid-template-columns:1fr}.hero.xs .wrap{display:flex;padding-block:10px;gap:14px}.hero.xs h1{font-size:24px}.x{display:grid;place-items:center;width:44px;height:44px;flex:none;text-decoration:none;font-size:20px;border:2px solid;border-radius:50%}
+.secs,.games{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}.games{grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr))}
+.secs a,.games a{display:flex;flex-direction:column;gap:4px;padding:18px;border-radius:16px;background:var(--card);text-decoration:none;transition:transform .15s}.secs a:hover,.games a:hover{transform:translateY(-3px)}.secs strong{font-size:24px;line-height:1.1}.games strong{font-size:20px;line-height:1.15}.secs span:not(.pg),.games span:not(.stars){color:var(--mut)}.secs a>span:nth-child(2){flex:1}.games a>span:nth-child(2){flex:1}.secs small{font-size:14px}.games em{font-style:normal;font-size:14px;font-weight:700;color:var(--btn)}
+.secs a.tst{background:var(--hero);color:var(--on)}.secs a.tst span:not(.pg){color:inherit}.secs a.err{background:var(--nob)}
+.stars{color:light-dark(#c98500,#ffc83d);letter-spacing:2px}.stars i{opacity:.25;color:var(--ink);font-style:normal}
+.note{background:var(--card);border-radius:16px;padding:18px;overflow-x:auto}.note table{border-collapse:collapse;margin-bottom:12px}.note p:last-child,.note table:last-child{margin:0}.note td,.note th{padding:4px 16px 4px 0;text-align:left;vertical-align:top}.note b{color:var(--no)}
+.voc{list-style:none;margin:0;padding:0;columns:2 320px;column-gap:32px}.voc li{break-inside:avoid;display:grid;grid-template-columns:44px 1fr 1fr;gap:8px;align-items:center;border-bottom:1px solid var(--line);padding:3px 0;line-height:1.25}.voc span{color:var(--mut)}
+.spk{width:44px;height:44px;flex:none;display:grid;place-items:center;border:0;background:none;border-radius:50%;color:var(--btn)}.spk:hover{background:var(--card)}
+.play{max-width:720px!important}.bar{height:10px;border-radius:5px;background:var(--card);color:var(--btn);overflow:hidden}.bar i{transition:width .3s}.meta{display:flex;justify-content:space-between;gap:10px;margin:10px 0;color:var(--mut)}
+.q{font-size:clamp(24px,4.5vw,32px);font-weight:700;line-height:1.25;margin:14px 0}.qr{display:flex;align-items:center;gap:8px}.q u{text-decoration:none;border-bottom:3px solid var(--btn)}.hint{color:var(--mut);margin:4px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:8px 24px;border:2px solid var(--btn);border-radius:14px;background:var(--btn);color:var(--bon);font-weight:700;text-decoration:none}.btn.alt{background:none;color:var(--ink)}.btn.round{width:96px;height:96px;border-radius:50%;margin:10px 0 18px;padding:0}.btn.round svg{width:42px;height:42px}
+.row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:16px 0}.two .btn{flex:1}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}.opts.one{grid-template-columns:1fr}.opts>button:not(.btn){min-height:60px;padding:10px 14px;border:2px solid var(--line);border-radius:14px;background:var(--bg);line-height:1.25;font-size:18px}.opts>button:hover:not(:disabled){border-color:var(--btn)}
+button.ok,.opts>button.ok:not(.btn),input.ok,.line.ok{background:var(--okb)!important;border-color:var(--ok)!important;color:var(--ink)!important}button.no,.opts>button.no:not(.btn),input.no,.line.no{background:var(--nob)!important;border-color:var(--no)!important;color:var(--ink)!important}
+#f{display:grid;gap:12px;margin-top:14px}#in{font:inherit;font-size:22px;width:100%;min-height:58px;padding:8px 16px;border:2px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink)}.acc{display:flex;gap:6px}.acc button{flex:1;max-width:56px;min-height:44px;border:0;border-radius:10px;background:var(--card);font-size:19px;padding:0}
+#fb.good,#fb.bad{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:18px;padding:14px 18px;border-radius:16px;background:var(--okb)}#fb.bad{background:var(--nob)}#fb .ans{font-weight:800;font-size:20px}#fb .btn{flex:none}
+.ctx{background:var(--card);border-radius:16px;padding:12px 18px}.ctx summary{cursor:pointer;font-weight:700;min-height:32px}.ctx p{margin:4px 0}
+.slot{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:14px;border-radius:18px;background:var(--hero);margin:10px 0}.slot span{background:#fff;color:#16161a;border-radius:10px;min-height:92px;display:grid;place-items:center;text-align:center;font-size:clamp(19px,4vw,26px);font-weight:800;line-height:1.1;padding:6px}
+.line{display:flex;flex-wrap:wrap;gap:6px;min-height:64px;padding:8px;border:2px dashed var(--line);border-radius:14px;margin-bottom:14px}.line button,.chips button{min-height:46px;min-width:44px;padding:4px 14px;border:2px solid var(--line);border-radius:12px;background:var(--bg);font-size:19px}.line button,.chips.sm button{padding:4px 10px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button:disabled{opacity:.25}.chips.tog button:disabled{opacity:1}.chips [aria-pressed=true]{background:var(--btn);color:var(--bon);border-color:var(--btn)}.err.chips{margin:18px 0}
+.bw{background:#8fd3b6;border-radius:20px;margin-top:8px;text-align:center}.body{height:min(62vh,540px);min-height:420px;max-width:100%}.pt{fill:#fff;stroke:#00754a;stroke-width:3}.dot{cursor:pointer;outline:none}.dot:hover .pt,.dot:focus-visible .pt{fill:#ffcf00}.dot.no .pt{fill:#e5233b}.dot.ok .pt{fill:#00b368;stroke:#fff;r:10px}.pulse{fill:#e5233b55;animation:pu 1s infinite alternate}@keyframes pu{to{opacity:.2}}
+.mem{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.mem button{aspect-ratio:1/.9;border:0;border-radius:14px;background:var(--hero);font-weight:700;font-size:clamp(13px,2.4vw,18px);line-height:1.15;padding:5px;overflow-wrap:anywhere;hyphens:auto}.mem .on{background:var(--card);box-shadow:inset 0 0 0 3px var(--line)}.mem .es{box-shadow:inset 0 0 0 3px var(--btn)}.mem .hit{background:var(--okb);box-shadow:inset 0 0 0 3px var(--ok)}
+.sky{position:relative;height:min(38vh,320px);min-height:200px;border-radius:20px;background:var(--hero);overflow:hidden}.sky b{position:absolute;top:0;left:50%;transform:translateX(-50%);background:#fff;color:#16161a;border-radius:12px;padding:8px 16px;font-size:22px;line-height:1.2;max-width:92%;text-align:center;width:max-content}.sky .ok{background:#a9f0cd}.sky .no{background:#ffb3bd}
+.card{display:grid;place-content:center;gap:10px;width:100%;min-height:270px;border:0;border-radius:24px;background:var(--hero);color:var(--on);padding:20px}.card.flip{background:var(--card);color:var(--ink)}.card b{font-size:clamp(30px,6vw,44px);line-height:1.1}.card small{font-size:16px}
+.chat{display:grid;gap:10px}.chat>div{display:flex;align-items:center;max-width:88%;border-radius:18px;padding:4px 4px 4px 16px;background:var(--card)}.chat .me{justify-self:end;background:var(--hero);color:var(--on)}.chat .me .spk{color:inherit}
+.end{text-align:center;padding-top:24px}.end h2{margin:0 0 10px;font-size:40px}.big{font-size:52px;margin:0}.grade b{font-size:44px}.miss{list-style:none;padding:0;text-align:left;margin:12px 0}.miss li{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px solid var(--line)}.miss b{color:var(--ok);text-align:right}
+.conf{position:fixed;inset:0;pointer-events:none;overflow:hidden}.conf i{position:absolute;top:-20px;width:10px;height:16px;animation:fa 2.6s ease-in forwards}@keyframes fa{to{transform:translateY(110vh) rotate(500deg)}}
+@media(max-width:600px){.hero .wrap{grid-template-columns:1fr}.hero:not(.sm,.xs) svg{max-height:150px}.mem{grid-template-columns:repeat(3,1fr)}#fb.good,#fb.bad{flex-direction:column;align-items:stretch}.voc li{grid-template-columns:44px 1fr}.voc span{grid-column:2}.door svg{max-height:190px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body><nav class="top"><a href="#inicio">Španjolski</a><button id="snd"></button></nav><div id="app"></div><script>{
+const P=['yo','tú','él / ella / usted','nosotros/as','vosotros/as','ellos / ellas / ustedes'];
+const HAB=['he','has','ha','hemos','habéis','han'],EST=['estoy','estás','está','estamos','estáis','están'],REF=['me','te','se','nos','os','se'];
+const PRES={
+querer:['htjeti','quiero,quieres,quiere,queremos,queréis,quieren'],pedir:['tražiti','pido,pides,pide,pedimos,pedís,piden'],
+poder:['moći','puedo,puedes,puede,podemos,podéis,pueden'],tener:['imati','tengo,tienes,tiene,tenemos,tenéis,tienen'],
+estar:['biti (stanje)','estoy,estás,está,estamos,estáis,están'],ir:['ići','voy,vas,va,vamos,vais,van'],
+sentirse:['osjećati se','me siento,te sientes,se siente,nos sentimos,os sentís,se sienten'],
+encontrarse:['osjećati se','me encuentro,te encuentras,se encuentra,nos encontramos,os encontráis,se encuentran'],
+pensar:['misliti','pienso,piensas,piensa,pensamos,pensáis,piensan'],cerrar:['zatvoriti','cierro,cierras,cierra,cerramos,cerráis,cierran'],
+volver:['vratiti se','vuelvo,vuelves,vuelve,volvemos,volvéis,vuelven'],dormir:['spavati','duermo,duermes,duerme,dormimos,dormís,duermen'],
+decir:['reći','digo,dices,dice,decimos,decís,dicen'],poner:['staviti','pongo,pones,pone,ponemos,ponéis,ponen'],
+venir:['doći','vengo,vienes,viene,venimos,venís,vienen'],hacer:['raditi','hago,haces,hace,hacemos,hacéis,hacen']};
+const GER={cantar:['pjevati','cantando'],buscar:['tražiti','buscando'],gritar:['vikati','gritando'],tomar:['uzeti, piti','tomando'],hacer:['raditi','haciendo'],sufrir:['patiti','sufriendo'],insistir:['inzistirati','insistiendo'],comer:['jesti','comiendo'],beber:['piti','bebiendo'],vivir:['živjeti','viviendo'],escribir:['pisati','escribiendo'],bailar:['plesati','bailando'],correr:['trčati','corriendo'],escuchar:['slušati','escuchando'],dormir:['spavati','durmiendo'],pedir:['tražiti','pidiendo'],decir:['reći','diciendo'],sentir:['osjećati','sintiendo'],venir:['doći','viniendo'],seguir:['slijediti','siguiendo'],leer:['čitati','leyendo'],oír:['čuti','oyendo'],ir:['ići','yendo'],poder:['moći','pudiendo']};
+const PART={hablar:['govoriti','hablado'],comer:['jesti','comido'],vivir:['živjeti','vivido'],trabajar:['raditi','trabajado'],comprar:['kupiti','comprado'],beber:['piti','bebido'],aprender:['učiti','aprendido'],salir:['izaći','salido'],dormir:['spavati','dormido'],viajar:['putovati','viajado'],llegar:['stići','llegado'],perder:['izgubiti','perdido'],reservar:['rezervirati','reservado'],facturar:['predati kofer','facturado'],ir:['ići','ido'],ser:['biti','sido'],estar:['biti','estado'],tener:['imati','tenido'],probar:['probati','probado']};
+const IRR={hacer:['raditi','hecho'],decir:['reći','dicho'],escribir:['pisati','escrito'],ver:['vidjeti','visto'],poner:['staviti','puesto'],volver:['vratiti se','vuelto'],abrir:['otvoriti','abierto'],romper:['slomiti','roto'],leer:['čitati','leído'],'oír':['čuti','oído'],devolver:['vratiti (nešto)','devuelto'],componer:['sastaviti','compuesto'],morir:['umrijeti','muerto'],descubrir:['otkriti','descubierto']};
+
+const FARM=`la farmacia=ljekarna
+el farmacéutico=ljekarnik
+las pastillas=tablete
+los comprimidos=komprimirane tablete
+la cápsula=kapsula
+el jarabe=sirup
+las gotas=kapi
+la crema=krema
+la pomada=mast
+el ungüento=ljekovita mast, melem
+la inyección=injekcija
+la jeringa=šprica
+la ampolla=ampula
+la tableta efervescente=šumeća tableta
+la tirita / la curita=flaster
+el esparadrapo=ljepljiva traka za zavoj
+la venda=zavoj
+las gasas=gaze
+el algodón=vata
+el alcohol=alkohol
+el antiséptico=antiseptik
+la solución salina=fiziološka otopina
+el termómetro=toplomjer
+el tensiómetro=tlakomjer
+el glucómetro=mjerač šećera
+el estetoscopio=stetoskop
+el inhalador=inhalator (pumpica)
+el nebulizador=nebulizator
+la mascarilla=zaštitna maska
+los guantes=rukavice
+el torniquete=podveza
+el espray=sprej
+el gel=gel
+las tijeras=škare
+la silla de ruedas=invalidska kolica
+la caja=kutija
+la receta=recept
+el prospecto=uputa o lijeku
+el botiquín=kućna ljekarna
+la picadura=ubod
+la herida=rana
+¿Cuánto cuesta?=Koliko košta?
+¿Tiene algo para la tos?=Imate li nešto za kašalj?
+¿Necesito receta?=Trebam li recept?
+Quería una crema para la piel.=Htio/htjela bih kremu za kožu.
+cada ocho horas=svakih osam sati
+¿Cuántas veces al día?=Koliko puta na dan?
+Me la llevo.=Uzimam to.
+Aquí tiene.=Izvolite.
+No importa.=Nema veze.`;
+
+const L={
+l10:{n:10,es:'El cuerpo y la salud',hr:'Tijelo, gerundij, liječnik, ljekarna i bolnica',secs:[
+{id:'cuerpo',es:'Las partes del cuerpo',hr:'Dijelovi tijela i glagol doler',
+v:`la cabeza=glava
+la cara=lice
+el ojo=oko
+la nariz=nos
+la oreja=uho (vanjsko)
+el oído=uho (unutarnje)
+el diente=zub
+la muela=kutnjak
+la garganta=grlo
+el cuello=vrat
+el hombro=rame
+el brazo=ruka
+el codo=lakat
+la muñeca=zapešće
+la mano=šaka
+el pecho=prsa
+la espalda=leđa
+el estómago=trbuh, želudac
+la pierna=noga
+la rodilla=koljeno
+el tobillo=gležanj
+el pie=stopalo`,
+note:`<p><b>Doler</b> (boljeti) ima samo dva oblika: <b>duele</b> + jednina, <b>duelen</b> + množina. Nikad „yo duelo”.</p>
+<table><tr><td>a mí<td><b>me</b> duele la cabeza<tr><td>a ti<td><b>te</b> duelen los pies<tr><td>a él / ella / usted<td><b>le</b> duele el brazo<tr><td>a nosotros<td><b>nos</b> duelen las manos<tr><td>a vosotros<td><b>os</b> duelen los ojos<tr><td>a ellos / ustedes<td><b>les</b> duele la espalda</table>`,
+g:[{id:'toca',t:'toca',n:'Toca el cuerpo',d:'Pročitaj riječ i dodirni taj dio tijela'},{id:'nombra',t:'nombra',n:'¿Qué es esto?',d:'Vidiš točku na tijelu, napiši kako se zove'},
+{id:'duele',t:'mc',n:'¿Duele o duelen?',d:'Odaberi pravi oblik',x:`(A mí) ___ la cabeza.|me duele|me duelen|le duele
+(A ti) ___ los oídos.|te duelen|te duele|me duelen
+(A él) ___ la espalda.|le duele|le duelen|se duele
+(A nosotros) ___ las muelas.|nos duelen|nos duele|os duelen
+(A vosotros) ___ el brazo.|os duele|os duelen|les duele
+(A ellos) ___ la garganta.|les duele|les duelen|le duele
+A María ___ el estómago.|le duele|la duele|le duelen
+A mis padres ___ las piernas.|les duelen|les duele|le duelen
+(A ella) ___ los pies.|le duelen|le duele|les duele
+(A usted) ___ la rodilla.|le duele|te duele|le duelen`},
+{id:'ordena',t:'o',n:'Složi rečenicu',d:'Dodiruj riječi pravim redom',x:`Me duele mucho la cabeza.|Jako me boli glava.
+A María le duele el estómago.|Mariju boli trbuh.
+¿Te duelen los ojos?|Bole li te oči?
+Nos duelen las piernas.|Bole nas noge.
+A mi padre le duele la espalda.|Mog tatu bole leđa.
+No me duele la garganta.|Ne boli me grlo.`}]},
+{id:'presente',es:'El presente irregular',hr:'Prezent nepravilnih glagola',
+v:Object.entries(PRES).map(([k,x])=>k+'='+x[0]).join('\n').replace('encontrarse=osjećati se','encontrarse=osjećati se, nalaziti se').replace('pedir=tražiti','pedir=tražiti, naručiti'),
+note:`<p>Samoglasnik se mijenja svugdje <b>osim</b> kod nosotros i vosotros.</p><table><tr><th>e → ie<th>o → ue<th>e → i<tr><td>qu<b>ie</b>ro<td>p<b>ue</b>do<td>p<b>i</b>do<tr><td>qu<b>ie</b>res<td>p<b>ue</b>des<td>p<b>i</b>des<tr><td>qu<b>ie</b>re<td>p<b>ue</b>de<td>p<b>i</b>de<tr><td>queremos<td>podemos<td>pedimos<tr><td>queréis<td>podéis<td>pedís<tr><td>qu<b>ie</b>ren<td>p<b>ue</b>den<td>p<b>i</b>den</table><p>Posebno „yo”: ten<b>g</b>o, ven<b>g</b>o, pon<b>g</b>o, ha<b>g</b>o, di<b>g</b>o, voy, estoy.</p>`,
+g:[{id:'ruleta',t:'slot',k:'pres',n:'Ruleta glagola',d:'Zavrti osobu i glagol, napiši oblik'},
+{id:'cambio',t:'sort',n:'Koja promjena?',d:'Razvrstaj glagole: e→ie, o→ue, e→i',o:['e → ie','o → ue','e → i'],x:`querer|0
+poder|1
+pedir|2
+pensar|0
+volver|1
+cerrar|0
+dormir|1
+costar|1
+sentirse|0
+encontrarse|1
+decir|2
+seguir|2
+doler|1`},
+{id:'completa',t:'w',n:'Dopuni rečenicu',d:'Upiši glagol u prezentu',x:`Yo (querer) ___ una cita para mañana.|quiero
+Tú (pedir) ___ hora por teléfono.|pides
+Nosotros (querer) ___ ir al médico.|queremos
+Mis padres (pedir) ___ una receta.|piden
+El médico (poder) ___ hoy a las cinco.|puede
+Él (estar) ___ mareado.|está
+Nosotros (ir) ___ al médico.|vamos
+Ellos (tener) ___ tos.|tienen
+Yo (pensar) ___ en ti.|pienso
+La tienda (cerrar) ___ a las ocho.|cierra
+Ellos (volver) ___ a casa.|vuelven
+Tú (dormir) ___ poco.|duermes
+Yo (decir) ___ la verdad.|digo
+Yo (poner) ___ la mesa.|pongo
+Ella (venir) ___ hoy.|viene
+¿Cuánto (costar) ___ la crema?|cuesta
+Las pastillas (costar) ___ cuatro euros.|cuestan
+Vosotros (cerrar) ___ la puerta.|cerráis`},
+{id:'enfermo',t:'w',n:'Hoy estoy enfermo',d:'Cijela priča, glagol po glagol',seq:1,x:`Hoy yo (sentirse) ___ mal.|me siento
+(Tener, yo) ___ fiebre.|tengo
+Me (doler) ___ la garganta.|duele
+(Querer, yo) ___ ir al médico.|quiero
+Por eso (pedir, yo) ___ cita por teléfono.|pido
+El médico (decir) ___ que tengo gripe.|dice
+En la farmacia (comprar, yo) ___ un jarabe.|compro
+Por la tarde (poder, yo) ___ descansar en casa.|puedo`}]},
+{id:'gerundio',es:'El gerundio con El Perdón',hr:'Estar + gerundij, uz pjesmu',
+v:Object.entries(GER).map(([k,x])=>x[1]+'='+x[0]+' ('+k+')').join('\n')+`\nahora=sada\nahora mismo=upravo sada\nen este momento=u ovom trenutku\ncasarse=vjenčati se\npedir perdón=tražiti oprost`,
+note:`<p><b>Estar + gerundij</b> = radnja koja traje sada.</p><table><tr><td>-ar<td>-<b>ando</b><td>cantar → cantando<tr><td>-er / -ir<td>-<b>iendo</b><td>comer → comiendo, vivir → viviendo<tr><td>o → u<td><td>dormir → d<b>u</b>rmiendo, poder → p<b>u</b>diendo<tr><td>e → i<td><td>pedir → p<b>i</b>diendo, decir → d<b>i</b>ciendo, sentir → s<b>i</b>ntiendo, venir → v<b>i</b>niendo<tr><td>y<td><td>leer → le<b>y</b>endo, oír → o<b>y</b>endo, ir → <b>y</b>endo</table><p>Povratni: <b>me estoy</b> duchando ili estoy duchándo<b>me</b>.</p>`,
+g:[{id:'cancion',t:'song',n:'Lov na gerundije',d:'Slušaj El Perdón i označi što čuješ'},
+{id:'ruleta',t:'slot',k:'ger',n:'Ruleta: estar + gerundij',d:'Zavrti i napiši, npr. estoy cantando'},
+{id:'formas',t:'w',n:'Napiši gerundij',d:'Pravilni i nepravilni oblici',x:Object.entries(GER).map(([k,x])=>k+' → ___|'+x[1]+'|#'+x[0]).join('\n')},
+{id:'ahora',t:'mc',n:'¿Presente o gerundio?',d:'Navika ili radnja upravo sada',x:`Ahora yo ___ con Enrique.|estoy cantando|canto|#ahora = sada, zato gerundij
+Todos los días ella ___ música.|escucha|está escuchando|#todos los días = navika, zato prezent
+Chssst, el bebé ___.|está durmiendo|duerme|#Upravo sada spava
+Los sábados nosotros ___.|bailamos|estamos bailando|#los sábados = navika
+¿Qué ___ ahora mismo?|estás haciendo|haces
+Mi madre ___ en este momento.|está cocinando|cocina
+Mi hermano ___ en el coro todos los lunes.|canta|está cantando
+Ahora mismo ___ por teléfono.|estoy hablando|hablo
+Siempre ___ un café por la mañana.|tomo|estoy tomando`},
+{id:'historia',t:'w',n:'La historia de la canción',d:'Dopuni priču: estar + gerundij',seq:1,x:`Un chico (sufrir) ___ mucho.|está sufriendo
+Su novia se (casar) ___ con otro hombre.|está casando
+Él (buscar) ___ a la chica por la calle.|está buscando
+Y (gritar) ___ su nombre.|está gritando
+Sus amigos le dicen: ¿Qué (hacer) ___?|estás haciendo
+Ella no (escuchar) ___.|está escuchando
+Pero él sigue (insistir) ___.|insistiendo|#seguir + gerundij = nastaviti raditi nešto
+Y sigue (pedir) ___ perdón.|pidiendo`},
+{id:'error',t:'e',n:'Corrige el error',d:'Pronađi pogrešnu riječ',x:`Estoy *cantar* una canción.|cantando
+Estás *bailas* muy bien.|bailando
+Nosotros estamos *comendo* paella.|comiendo
+Ellos *son* buscando a su amiga.|están|Uz gerundij ide estar, ne ser.
+Estoy *durmando* en el sofá.|durmiendo
+Ella está *leiendo* un libro.|leyendo
+¿Qué *eres* haciendo ahora?|estás
+El niño está *pediendo* agua.|pidiendo`},
+{id:'ordena',t:'o',n:'Složi rečenicu',d:'Dodiruj riječi pravim redom',x:`Ahora estoy escuchando música.|Sada slušam glazbu.
+Él está buscando a su novia.|On traži svoju djevojku.
+¿Qué estás haciendo ahora mismo?|Što upravo radiš?
+Mi padre está cocinando en la cocina.|Tata kuha u kuhinji.
+Los niños están durmiendo en el coche.|Djeca spavaju u autu.
+María se está duchando ahora.|María se sada tušira.
+Ella está hablando por el móvil.|Ona razgovara na mobitel.`}]},
+{id:'medico',es:'En el médico',hr:'Kod liječnika: simptomi, termin, savjeti',
+v:`el médico de cabecera=liječnik opće prakse
+el cardiólogo=kardiolog (srce)
+el dermatólogo=dermatolog (koža)
+el oftalmólogo=oftalmolog (oči)
+el pediatra=pedijatar (djeca)
+el geriatra=gerijatar (stariji)
+el ginecólogo=ginekolog
+el traumatólogo=traumatolog (kosti)
+el cirujano=kirurg
+el corazón=srce
+la piel=koža
+el hueso=kost
+los riñones=bubrezi
+el golpe=udarac
+pedir cita=dogovoriti termin
+la consulta=pregled, ordinacija
+el centro de salud=dom zdravlja
+la tarjeta sanitaria=zdravstvena iskaznica
+tengo fiebre=imam vrućicu
+tengo tos=imam kašalj
+tengo gripe=imam gripu
+tengo un resfriado=imam prehladu
+tengo alergia=imam alergiju
+tengo frío=hladno mi je
+estoy enfermo/a=bolestan/na sam
+estoy cansado/a=umoran/na sam
+estoy mareado/a=vrti mi se
+estoy agotado/a=iscrpljen/a sam
+estoy de baja=na bolovanju sam
+estornudar=kihati
+descansar=odmarati se
+quedarse en casa=ostati kod kuće
+Me encuentro mal.=Osjećam se loše.
+¿Qué le pasa?=Što Vam je?
+¿Desde cuándo?=Otkad?
+¿Le viene bien?=Odgovara li Vam?
+tres veces al día=tri puta na dan
+Quería pedir cita.=Htio/htjela bih dogovoriti termin.`,
+note:`<table><tr><td><b>tener</b> + imenica<td>tengo fiebre, tos, gripe, alergia<tr><td><b>estar</b> + pridjev<td>estoy enfermo, cansado, mareado<tr><td><b>me siento / me encuentro</b><td>+ bien, mal, mejor, peor, cansado</table><p>Savjeti: <b>tienes que</b> descansar · <b>hay que</b> beber agua · <b>es importante</b> dormir · <b>no puedes</b> trabajar.</p><p>Za ljubazno traženje: <b>quería</b> una cita (umjesto quiero).</p>`,
+g:[{id:'cita',t:'dlg',n:'Razgovor: pedir cita',d:'Nazovi dom zdravlja i dogovori termin',x:`<Centro de Salud Chamberí, buenos días. ¿Qué desea?
+>Buenos días. Quería pedir cita para el doctor Casares.|Buenos días. Me duele una receta.|Buenas noches. Cuesta cinco euros.
+<¿Para consulta o para recetas?
+>Para consulta.|Para mañana no importa.|Por la garganta.
+<¿Mañana a las 12:30 le viene bien?
+>¿Puede ser un poco más tarde?|¿Cuántas veces al día?|¿Qué le pasa?
+<¿A la una y cuarto?
+>Sí, mejor.|Sí, peor.|Sí, mareado.
+<¿Su nombre, por favor?
+>José Rodríguez.|Tengo treinta años.|Vivo en Zagreb.
+<Muy bien, señor Rodríguez. Mañana a la una y cuarto tiene su cita.
+>De acuerdo, gracias. Hasta mañana.|No, no puedo dormir.|Aquí tiene, siete euros.`},
+{id:'consulta',t:'dlg',n:'Razgovor: en la consulta',d:'Ti si pacijent, liječnik te pita',x:`<Buenos días. ¿Qué le pasa?
+>Buenos días, doctor. Me duele la garganta y tengo fiebre.|Buenos días, doctor. Me duelen la garganta y estoy fiebre.|Buenos días. Quería un kilo de arroz.
+<¿Desde cuándo?
+>Desde ayer. Me siento muy cansado.|Cada ocho horas.|Tres veces al día.
+<A ver... Usted tiene gripe. Le pongo un tratamiento: unas pastillas y un jarabe.
+>¿Cuántas veces tengo que tomar las pastillas?|¿Cuántos años tienen las pastillas?|¿Dónde viven las pastillas?
+<Tres veces al día, con agua. Es importante descansar y beber mucho.
+>¿Puedo ir a trabajar?|¿Puede estornudar?|¿Quiero trabajar?
+<No, no puede. Tiene que quedarse en casa tres días.
+>Muchas gracias, doctor. Adiós.|Me la llevo.|Sin receta, gracias.`},
+{id:'historial',t:'mc',n:'Historial médico',d:'Liječnik pita, odaberi smislen odgovor',x:`¿Qué te duele?|Me duele la espalda.|Tengo alergias.|Vivo en Split.
+¿Tienes alergias?|Sí, soy alérgico al polen.|Sí, duermo ocho horas.|No, no fumo.
+¿Duermes bien por la noche?|No, duermo muy poco.|Sí, tengo tos.|Sí, dos veces por semana.
+¿Tomas algún medicamento?|Sí, tomo un jarabe.|Sí, tomo un café con mi amiga.|No, no hago deporte.
+¿Haces deporte?|Sí, corro tres veces por semana.|Sí, me duele la muela.|No, no bebo alcohol.
+¿Cómo te encuentras hoy?|Me encuentro mejor, gracias.|Encuentro la farmacia.|Es de Madrid.
+¿Desde cuándo tienes fiebre?|Desde ayer.|Con agua.|Cada ocho horas.`},
+{id:'quien',t:'mc',n:'¿A qué médico voy?',d:'Pošalji pacijenta pravom specijalistu',x:`Mi hijo tiene tres años y tiene fiebre.|al pediatra|al geriatra|al cardiólogo|al cirujano
+Tengo problemas en la piel.|al dermatólogo|al nefrólogo|al oftalmólogo|al pediatra
+Me duelen los ojos.|al oftalmólogo|al dermatólogo|al traumatólogo|al geriatra
+Mi abuela tiene 85 años.|al geriatra|al pediatra|al cirujano|al alergólogo
+Me duele el corazón.|al cardiólogo|al nefrólogo|al psiquiatra|al dermatólogo
+Tengo un hueso roto.|al traumatólogo|al oftalmólogo|al ginecólogo|al geriatra
+Estornudo mucho en primavera.|al alergólogo|al cardiólogo|al traumatólogo|al cirujano
+Tengo problemas en los riñones.|al nefrólogo|al psiquiatra|al pediatra|al dermatólogo
+Necesito una operación.|al cirujano|al pediatra|al oftalmólogo|al alergólogo`},
+{id:'sintomas',t:'sort',n:'¿Tengo o estoy?',d:'Razvrstaj simptome',o:['tengo','estoy'],x:`fiebre|0
+cansado|1
+tos|0
+mareado|1
+gripe|0
+de baja|1
+un resfriado|0
+agotada|1
+alergia|0
+enferma|1
+frío|0
+calor|0`},
+{id:'siento',t:'mc',n:'Me siento / me encuentro',d:'Odaberi pravilan oblik',x:`Yo ___ mal.|me siento|me sientes|se siente
+Tú ___ bien.|te encuentras|te encuentra|me encuentro
+Luisa ___ frío.|siente|sentimos|siento
+Nosotros ___ mareados.|nos sentimos|nos sienten|nos sientimos
+Ellos ___ cansados.|se encuentran|se encontramos|se encuentra
+Vosotros ___ mejor.|os sentís|os sentimos|os sientéis
+¿Cómo ___ usted hoy?|se encuentra|te encuentras|se encuentro`},
+{id:'consejos',t:'mc',n:'Da un consejo',d:'Pacijent se žali, daj mu savjet',x:`Estoy agotado.|Tienes que descansar.|Tienes que correr diez kilómetros.|Hay que comer chocolate.
+Tengo tos.|Es bueno beber té caliente.|Es bueno fumar.|Tienes que gritar mucho.
+No duermo bien.|Es importante dormir ocho horas.|Hay que tomar cinco cafés.|Tienes que estornudar.
+Tengo mucha fiebre.|Tienes que ir al médico.|Puedes ir a trabajar.|Es importante bailar.
+Me duele la cabeza.|Puedes tomar una pastilla.|Hay que escuchar música muy alta.|Es bueno no beber agua.
+Quiero tener salud.|Hay que comer fruta y verdura.|Es bueno fumar.|No puedes hacer deporte.`},
+{id:'ordena',t:'o',n:'Složi rečenicu',d:'Dodiruj riječi pravim redom',x:`Yo quiero pedir cita.|Želim dogovoriti termin.
+Tienes que tomar el jarabe.|Moraš uzimati sirup.
+Tengo fiebre y tos.|Imam vrućicu i kašalj.
+Hay que beber mucha agua.|Treba piti puno vode.
+No puedes ir a trabajar.|Ne možeš ići na posao.
+Me encuentro mal y estoy mareado.|Loše mi je i vrti mi se.
+Tiene que quedarse en casa tres días.|Morate ostati kod kuće tri dana.`}]},
+{id:'farmacia',es:'En la farmacia',hr:'Lijekovi, kupnja i uputa o lijeku',v:FARM,
+note:`<table><tr><td>¿Cuánto <b>cuesta</b>?<td>jedna stvar<tr><td>¿Cuánto <b>cuestan</b>?<td>više stvari<tr><td>con receta / sin receta<td>na recept / bez recepta<tr><td>cada ocho horas<td>svakih osam sati</table>`,
+g:[{id:'compra',t:'dlg',n:'Razgovor: en la farmacia',d:'Kupi tablete i kremu',x:`<Buenos días. ¿Qué desea?
+>Buenos días. Quería una caja de pastillas para el dolor de cabeza.|Buenos días. Quería una cabeza para las pastillas.|Buenos días. Quería pedir cita con el hotel.
+<¿Tiene receta del médico?
+>No, no tengo.|Sí, me duele.|No, no cuesta.
+<No importa. Estas pastillas son sin receta. Tiene que tomar una pastilla cada ocho horas, con agua.
+>¿Cuánto cuestan?|¿Cuánto cuesta?|¿Cuántos son ellas?
+<Cuestan cinco euros.
+>Y también quiero una crema para la piel. Tengo una picadura.|Y también quiero una picadura para la crema.|Y también tengo cinco euros de fiebre.
+<Esta crema es muy buena. Cuesta siete euros.
+>Vale, me la llevo. Aquí tiene. Gracias, adiós.|Vale, me lo duele. Adiós.|Vale, tengo que descansar la crema.`},
+{id:'sirve',t:'mc',n:'¿Para qué sirve?',d:'Čemu služi koji proizvod',x:`las pastillas|para el dolor de cabeza|para medir la temperatura|para los ojos
+el jarabe|para la tos|para la piel|para una herida pequeña
+el termómetro|para medir la temperatura|para medir la tensión|para la tos
+la tirita|para una herida pequeña|para la fiebre|para los ojos
+la pomada|para la piel|para dormir|para la tos
+las gotas|para los ojos|para cortar la venda|para el hueso roto
+el tensiómetro|para medir la tensión|para medir la fiebre|para la piel
+las tijeras|para cortar la venda|para el dolor de cabeza|para beber agua
+el inhalador|para respirar mejor|para limpiar la herida|para la espalda
+la silla de ruedas|para una persona que no puede caminar|para un niño con tos|para medir la temperatura`},
+{id:'prospecto',t:'mc',n:'El prospecto',d:'Pročitaj uputu i odgovori',seq:1,ctx:`<b>MEDIFEBROL 500 mg</b><br>Son comprimidos para el dolor de cabeza y la fiebre. Cada caja tiene 20 comprimidos.<br>No es para personas alérgicas. Los niños menores de 12 años no pueden tomarlo. Si estás embarazada, hablas con el médico.<br>Los adultos toman 1 comprimido cada 8 horas, con un vaso de agua. Máximo 3 comprimidos al día.<br>A veces produce dolor de estómago. Fuera del alcance de los niños. No a más de 25 °C.`,x:`Medifebrol es para el dolor de cabeza y la fiebre.|Verdadero|Falso
+Cada caja tiene 30 comprimidos.|Falso|Verdadero|#Cada caja tiene 20.
+Los niños de ocho años pueden tomarlo.|Falso|Verdadero|#Los menores de 12 años no pueden.
+Los adultos toman 1 comprimido cada 8 horas.|Verdadero|Falso
+Se toma con un vaso de agua.|Verdadero|Falso
+Hay que dejar el medicamento cerca de los niños.|Falso|Verdadero|#Fuera del alcance de los niños = izvan dohvata djece
+¿Cuál es el máximo al día?|3 comprimidos|1 comprimido|20 comprimidos`},
+{id:'completa',t:'w',n:'Dopuni razgovor',d:'Upiši riječ koja nedostaje',x:`Quería una ___ de pastillas. (kutija)|caja
+¿Tiene ___ del médico? (recept)|receta
+Usted ___ que tomar una pastilla cada ocho horas. (tener)|tiene
+¿Cuánto ___ las pastillas? (costar)|cuestan
+La farmacéutica (vender) ___ medicinas.|vende
+Nosotros (necesitar) ___ una receta.|necesitamos
+Tú (tomar) ___ un jarabe.|tomas
+Una pastilla ___ ocho horas. (svakih)|cada
+¿Cuántas ___ al día? (puta)|veces
+Tengo una ___ en la piel. (ubod)|picadura`},
+{id:'ordena',t:'o',n:'Složi rečenicu',d:'Dodiruj riječi pravim redom',x:`¿Cuánto cuestan las pastillas?|Koliko koštaju tablete?
+¿Tiene algo para el dolor de cabeza?|Imate li nešto za glavobolju?
+Quería una crema para la piel.|Htio/htjela bih kremu za kožu.
+Una pastilla cada ocho horas con agua.|Jedna tableta svakih osam sati s vodom.
+Estas pastillas son sin receta.|Ove tablete su bez recepta.`}]},
+{id:'hospital',es:'En el hospital',hr:'Odjeli, ljudi i oprema',
+v:`el quirófano=operacijska sala
+la consulta externa=ambulanta (vanjski pregledi)
+la medicina interna=interna medicina
+la cardiología=kardiologija
+el laboratorio=laboratorij
+los rayos X=rendgen
+el equipo de rayos X=rendgenski uređaj
+la placa=rendgenska snimka
+el cirujano=kirurg
+el anestesiólogo=anesteziolog
+la enfermera=medicinska sestra
+el bioanalista clínico=laboratorijski analitičar
+el paciente=pacijent
+la camilla=nosila, bolnički krevet na kotačima
+el monitor de frecuencia cardíaca=monitor srčanog ritma
+la transfusión sanguínea=transfuzija krvi
+las muestras de laboratorio=laboratorijski uzorci
+el microscopio=mikroskop
+la vacuna=cjepivo
+la inyección=injekcija`,
+note:`<p>Uz <b>estar</b> kažeš gdje si: <b>Estoy en</b> el quirófano. Uz <b>tener que</b> kažeš što moraš: <b>Tengo que</b> hacer una placa.</p>`,
+g:[{id:'donde',t:'mc',n:'¿Qué es? ¿Quién es?',d:'Pročitaj opis i pogodi',x:`Es la sala de las operaciones.|el quirófano|el laboratorio|la consulta externa|la farmacia
+Opera a los pacientes.|el cirujano|el bioanalista clínico|el paciente|el farmacéutico
+Duerme al paciente antes de la operación.|el anestesiólogo|la enfermera|el cardiólogo|el pediatra
+Aquí analizan las muestras de sangre.|el laboratorio|el quirófano|los rayos X|la camilla
+Es una foto de los huesos.|la placa|la vacuna|la camilla|la receta
+El paciente está en esta cama con ruedas.|la camilla|el microscopio|la placa|el monitor
+Sirve para ver cosas muy pequeñas.|el microscopio|el monitor|la jeringa|el termómetro
+Mide el ritmo del corazón.|el monitor de frecuencia cardíaca|el equipo de rayos X|el microscopio|el glucómetro
+Protege contra las enfermedades.|la vacuna|la placa|la camilla|la muestra
+Está enfermo y necesita ayuda.|el paciente|el cirujano|la enfermera|el anestesiólogo
+Cuida a los pacientes y pone inyecciones.|la enfermera|el bioanalista clínico|el paciente|el cirujano
+Trata el corazón.|la cardiología|los rayos X|la pediatría|el laboratorio`},
+{id:'grupos',t:'sort',n:'Persona, lugar o cosa',d:'Razvrstaj bolničke riječi',o:['persona','lugar','cosa'],x:`la enfermera|0
+el quirófano|1
+la camilla|2
+el cirujano|0
+el microscopio|2
+el laboratorio|1
+el paciente|0
+la placa|2
+la consulta externa|1
+el anestesiólogo|0
+la vacuna|2`},
+{id:'urgencias',t:'dlg',n:'Razgovor: en el hospital',d:'Pao/pala si, boli te ruka',x:`<Buenas tardes. ¿Qué le pasa?
+>Me duele mucho el brazo.|Me duelen mucho el brazo.|Yo duelo el brazo.
+<¿Puede mover la mano?
+>No, no puedo.|No, no puede.|No, no poder.
+<Tiene que hacer una placa. Los rayos X están a la derecha.
+>De acuerdo. ¿Está roto el hueso?|De acuerdo. ¿Está rota la farmacia?|De acuerdo. Soy el cirujano.
+<Estoy mirando la placa... No, el hueso no está roto.
+>¡Qué bien! ¿Qué tengo que hacer?|¡Qué bien! ¿Qué estoy microscopio?|¡Qué mal! ¿Cuánto cuestan las manos?
+<La enfermera le pone una venda. Tiene que descansar una semana.
+>Muchas gracias, doctora.|Para consulta, por favor.|Sí, desde cuándo.`},
+{id:'ordena',t:'o',n:'Složi rečenicu',d:'Dodiruj riječi pravim redom',x:`El cirujano está en el quirófano.|Kirurg je u operacijskoj sali.
+La enfermera pone una inyección.|Medicinska sestra daje injekciju.
+El paciente tiene que hacer una placa.|Pacijent mora napraviti rendgen.
+El médico está mirando las muestras.|Liječnik gleda uzorke.`}]},
+{id:'test',es:'Test de repaso',hr:'Test iz materijala, 50 bodova',test:1,
+g:[{id:'test',t:'test',n:'Riješi test',d:'50 pitanja, ocjena po ljestvici iz testa',scale:[25,34,42,47],x:`Yo (hablar) ___ español.|hablo
+Tú (vivir) ___ en Zagreb.|vives
+Ella (comer) ___ fruta.|come
+Nosotros (trabajar) ___ mucho.|trabajamos
+Vosotros (escribir) ___ mensajes.|escribís
+Ellos (beber) ___ agua.|beben
+Yo (estudiar) ___ por la tarde.|estudio
+Usted (abrir) ___ la ventana.|abre
+Nosotros (aprender) ___ español.|aprendemos
+Tú (cantar) ___ muy bien.|cantas
+Ana (comprar) ___ pan.|compra
+Yo (vivir) ___ con mi familia.|vivo
+Yo (pensar) ___ en ti.|pienso
+La tienda (cerrar) ___ a las ocho.|cierra
+Nosotros (poder) ___ ir.|podemos
+Ellos (volver) ___ a casa.|vuelven
+Tú (dormir) ___ poco.|duermes
+Yo (querer) ___ un café.|quiero
+Ella (pedir) ___ agua.|pide
+Vosotros (cerrar) ___ la puerta.|cerráis
+Yo (decir) ___ la verdad.|digo
+Yo (poner) ___ la mesa.|pongo
+Ella (venir) ___ hoy.|viene
+Tú (tener) ___ fiebre.|tienes
+Yo (hacer) ___ deporte.|hago
+Nosotros (decir) ___ hola.|decimos
+@la cabeza
+@el hombro
+@el codo
+@la mano
+@la rodilla
+@el pie
+(A mí, doler) ___ la cabeza.|me duele
+(A ti, doler) ___ los pies.|te duelen
+(A ella, doler) ___ el brazo.|le duele
+(A nosotros, doler) ___ las manos.|nos duelen
+(A ellos, doler) ___ la espalda.|les duele
+(A vosotros, doler) ___ los ojos.|os duelen
+Yo (hablar, gerundio) ___ por teléfono.|estoy hablando
+Tú (comer, gerundio) ___ una manzana.|estás comiendo
+Ella (escribir, gerundio) ___ un mensaje.|está escribiendo
+Nosotros (dormir, gerundio) ___ la siesta.|estamos durmiendo
+Ellos (leer, gerundio) ___ el periódico.|están leyendo
+Vosotros (pedir, gerundio) ___ la cuenta.|estáis pidiendo
+(yo) ___ madre es profesora. (posesivo)|mi
+(tú) ___ padres viven en Madrid. (posesivo)|tus
+(nosotros) ___ casa es grande. (posesivo)|nuestra
+(ella) ___ amigos son simpáticos. (posesivo)|sus
+¿Es tu libro? Sí, es ___. (moj)|mío
+¿Es tu bolsa? Sí, es ___. (moja)|mía`}]}
+]},
+l11:{n:11,es:'El pretérito perfecto y los viajes',hr:'Perfekt, putovanja, hotel i aerodrom',secs:[
+{id:'perfecto',es:'El pretérito perfecto',hr:'Haber + participio',
+v:Object.entries(PART).map(([k,x])=>'he '+x[1]+'='+x[0]+' ('+k+')').join('\n'),
+note:`<table><tr><td>yo<td><b>he</b><td rowspan=6>+ habl<b>ado</b> (-ar)<br>+ com<b>ido</b> (-er)<br>+ viv<b>ido</b> (-ir)<tr><td>tú<td><b>has</b><tr><td>él / ella / usted<td><b>ha</b><tr><td>nosotros<td><b>hemos</b><tr><td>vosotros<td><b>habéis</b><tr><td>ellos / ustedes<td><b>han</b></table><p>1. Participio se ne mijenja: ellas han llegad<b>o</b>. 2. Između haber i participija ne ide ništa: <b>no</b> he visto. 3. me, te, lo, la idu ispred: <b>me</b> he levantado, <b>lo</b> he visto. 4. Haber nije tener.</p>`,
+g:[{id:'ruleta',t:'slot',k:'perf',n:'Ruleta: haber + participio',d:'Zavrti osobu i glagol, napiši oblik'},
+{id:'haber',t:'mc',n:'¿He, has, ha...?',d:'Odaberi oblik glagola haber',x:`Yo ___ comido paella.|he|ha|has|hemos
+Tú ___ trabajado hoy.|has|he|ha|han
+Ella ___ llegado tarde.|ha|han|has|he
+Nosotros ___ vivido en Zagreb.|hemos|habéis|han|he
+Vosotros ___ escrito el mensaje.|habéis|hemos|han|has
+Ellos ___ visto la película.|han|ha|hemos|habéis
+El pasajero ___ perdido su pasaporte.|ha|han|he|has
+Mis padres ___ viajado a Italia.|han|ha|habéis|hemos
+Todavía no ___ pasado el control. (yo)|he|has|ha|han
+¿Usted ___ comido ya?|ha|has|han|he
+Mi hermana y yo ___ cocinado.|hemos|han|habéis|he`},
+{id:'completa',t:'w',n:'Dopuni rečenicu',d:'Upiši cijeli perfekt',x:`Hoy mi hermana y yo (cocinar) ___ la cena.|hemos cocinado
+Esta semana mis padres (ir) ___ al campo.|han ido
+Esta tarde (yo, terminar) ___ el libro.|he terminado
+¿Ya (vosotros, recibir) ___ el paquete?|habéis recibido
+Mi jefa me (llamar) ___ hace unos minutos.|ha llamado
+¿(Tú, estar) ___ alguna vez en Portugal?|has estado
+Este año (nosotros, viajar) ___ a Francia.|hemos viajado
+Esta mañana (yo, desayunar) ___ tarde.|he desayunado
+¿(Vosotros, probar) ___ el pulpo?|habéis probado
+Este verano (yo, nadar) ___ mucho en el mar.|he nadado
+¿Ya (tú, comer) ___?|has comido
+Esta tarde (nosotros, beber) ___ un café.|hemos bebido
+Siempre (yo, vivir) ___ en una ciudad grande.|he vivido
+Los alumnos (aprender) ___ muchas palabras.|han aprendido
+(Yo, levantarse) ___ a las siete.|me he levantado
+Mis hijos (peinarse) ___ muy rápido.|se han peinado`},
+{id:'error',t:'e',n:'Corrige el error',d:'Pronađi pogrešnu riječ',x:`Yo *tengo* comido paella.|he|Pomoćni glagol je haber, ne tener.
+Mis padres han *comidos* en casa.|comido|Participio se ne mijenja.
+Los pasajeros han *llegados* tarde.|llegado|Participio se ne mijenja.
+Ha ido *ha* Sevilla.|a|ha = glagol, a = prijedlog.
+¿Has *vistos* a Pedro?|visto
+Hemos *vistado* la catedral.|visitado
+Nunca he estado *a* Sevilla.|en|estar en + mjesto
+Hoy he *hablo* con mi madre.|hablado
+Ellos *están* comido en un bar.|han`},
+{id:'ordena',t:'o',n:'Složi rečenicu',d:'Dodiruj riječi pravim redom',x:`Hoy he trabajado mucho.|Danas sam puno radio/la.
+¿Has comido ya?|Jesi li već jeo/la?
+Todavía no hemos terminado.|Još nismo završili.
+Mis padres han viajado a Italia.|Moji roditelji su putovali u Italiju.
+Nunca he estado en Madrid.|Nikad nisam bio/bila u Madridu.
+Esta semana he escrito tres correos.|Ovaj tjedan sam napisao/la tri e-maila.
+Me he levantado a las siete.|Ustao/la sam u sedam.
+¿Habéis visto esa película?|Jeste li gledali taj film?`},
+{id:'amigas',t:'mc',n:'Las dos amigas',d:'Pročitaj priču i odgovori',seq:1,ctx:`Alicia tiene diecisiete años y vive en Valladolid. Aicha es de Marruecos y vive también en Valladolid. Las dos amigas no se han visto durante dos semanas. Hoy hablan en un parque.<br><b>Alicia:</b> Yo he estado en Barcelona con mis abuelos. He visitado dos museos y he ido a un concierto con mi abuelo. Mi abuela ha cocinado paella y yo he probado un postre catalán. ¡Y te he comprado un regalo! Mira, unos pendientes de delfín.<br><b>Aicha:</b> ¡Qué bonitos! Yo no he viajado esta vez. He ayudado a mi madre en casa, he estudiado mucho y he hecho un examen de matemáticas. Todavía no sé la nota. Esta mañana he escrito a mi tía en Marruecos.<br><b>Alicia:</b> ¿Has visto a Marta esta semana?<br><b>Aicha:</b> No, todavía no la he visto, pero hemos quedado para el sábado.`,x:`Alicia vive en Barcelona.|Falso|Verdadero
+Alicia ha visitado dos museos.|Verdadero|Falso
+¿Quién ha cocinado paella?|La abuela de Alicia|La madre de Aicha|Alicia
+¿Qué regalo ha comprado Alicia?|Unos pendientes de delfín|Un postre catalán|Un libro
+Aicha ha viajado a Marruecos.|Falso|Verdadero
+Aicha ya sabe la nota del examen.|Falso|Verdadero|#todavía no = još ne
+¿Qué ha hecho Aicha esta mañana?|Ha escrito a su tía|Ha ido a un concierto|Ha visto a Marta
+¿Para cuándo han quedado Aicha y Marta?|Para el sábado|Para hoy|Para el lunes`}]},
+{id:'participios',es:'Participios irregulares',hr:'Nepravilni participi, nauči napamet',
+v:Object.entries(IRR).map(([k,x])=>x[1]+'='+x[0]+' ('+k+')').join('\n'),
+note:`<table>${Object.entries(IRR).map(([k,x])=>`<tr><td>${k}<td><b>${x[1]}</b><td>${x[0]}`).join('')}</table>`,
+g:[{id:'ruleta',t:'slot',k:'irr',n:'Ruleta nepravilnih',d:'Zavrti i napiši, npr. hemos visto'},
+{id:'formas',t:'w',n:'Napiši participio',d:'Svih 14 nepravilnih',x:Object.entries(IRR).map(([k,x])=>k+' → ___|'+x[1]+'|#'+x[0]).join('\n')},
+{id:'elige',t:'mc',n:'¿Hecho o hacido?',d:'Ne daj se prevariti lažnim oblicima',x:`Hoy he ___ la maleta.|hecho|hacido|hacho
+Hemos ___ tarde.|vuelto|volvido|vuelvo
+¿Has ___ la ventana?|abierto|abrido|abierte
+Ella ha ___ un correo.|escrito|escribido|escribo
+He ___ la catedral.|visto|veído|vido
+Han ___ las maletas en el coche.|puesto|ponido|pusto
+Todavía no he ___ nada.|dicho|decido|dicha
+Tú has ___ el vaso.|roto|rompido|rupto
+Hemos ___ un restaurante muy bueno.|descubierto|descubrido|descuberto
+Mi hermano ha ___ tres libros.|leído|lído|lecho
+¿Habéis ___ la noticia?|oído|oyido|oicho
+Ha ___ el libro a la biblioteca.|devuelto|devolvido|devuelvo`},
+{id:'tipo',t:'sort',n:'Regular o irregular',d:'Je li participio pravilan?',o:['regular','irregular'],x:`hablar|0
+hacer|1
+comer|0
+ver|1
+abrir|1
+vivir|0
+escribir|1
+salir|0
+volver|1
+perder|0
+romper|1
+poner|1
+ser|0
+decir|1`},
+{id:'error',t:'e',n:'Corrige el error',d:'Pronađi pogrešnu riječ',x:`Hemos *escribido* una carta.|escrito
+Ha *vuelven* tarde a casa.|vuelto
+Ellos han *abrido* la puerta.|abierto
+Hoy he *hacido* deporte.|hecho
+Todavía no he *abrido* la maleta.|abierto
+He *ponido* la mesa en el jardín.|puesto
+Ana no ha *decido* la verdad.|dicho
+¿Quién ha *rompido* el plato?|roto`},
+{id:'completa',t:'w',n:'Dopuni rečenicu',d:'Cijeli perfekt s nepravilnim glagolom',x:`Nunca (yo, ver) ___ un gato tan grande.|he visto
+Mis primas (escribir) ___ una carta.|han escrito
+Hoy (tú, hacer) ___ muchos ejercicios.|has hecho
+Mi padre (abrir) ___ la tienda.|ha abierto
+Nosotros (poner) ___ la mesa en el jardín.|hemos puesto
+Nunca (yo, romper) ___ un plato.|he roto
+Los niños (volver) ___ del colegio.|han vuelto
+Ana todavía no (decir) ___ la verdad.|ha dicho
+Mi hermano (leer) ___ tres libros.|ha leído
+¿Qué (hacer, vosotros) ___ hoy?|habéis hecho
+Hoy (nosotros, descubrir) ___ un restaurante.|hemos descubierto`}]},
+{id:'marcadores',es:'Ya, todavía no, nunca',hr:'Kada koristimo perfekt i riječi uz njega',
+v:`hoy=danas
+esta mañana=jutros
+esta tarde=danas popodne
+esta semana=ovaj tjedan
+este mes=ovaj mjesec
+este año=ove godine
+este verano=ovo ljeto
+ya=već
+todavía no=još ne
+nunca=nikad
+alguna vez=ikad
+siempre=uvijek
+muchas veces=mnogo puta
+varias veces=nekoliko puta
+hasta ahora=do sada
+por fin=napokon
+hace poco=nedavno
+hace un rato=maloprije
+últimamente=u zadnje vrijeme
+toda la vida=cijeli život
+hacer los deberes=raditi zadaću
+ver una película=gledati film
+llegar tarde=kasniti
+quedar=dogovoriti se, naći se
+los pendientes=naušnice
+¿Qué has hecho hoy?=Što si danas radio/la?
+¿Has estado alguna vez en España?=Jesi li ikad bio/bila u Španjolskoj?`,
+note:`<table><tr><td><b>Razdoblje još traje</b><td>hoy, esta semana, este año<tr><td><b>Iskustvo</b><td>alguna vez, nunca, muchas veces<tr><td><b>Maloprije</b><td>hace poco, hace un rato, hace cinco minutos<tr><td><b>Do sada</b><td>ya, todavía no, siempre, hasta ahora</table><p>Uz <b>ayer</b>, <b>el año pasado</b>, <b>en 2019</b> ne ide perfekt nego pretérito indefinido.</p><p>Nunca he comido paella = <b>No</b> he comido <b>nunca</b> paella.</p>`,
+g:[{id:'detector',t:'sort',n:'¿Perfecto sí o no?',d:'Ide li uz ovu riječ perfekt?',o:['sí, perfecto','no, indefinido'],x:`hoy|0
+ayer|1
+esta semana|0
+el año pasado|1
+este año|0
+en 2019|1
+todavía no|0
+la semana pasada|1
+alguna vez|0
+anoche|1
+hace cinco minutos|0
+esta mañana|0
+el lunes pasado|1
+hasta ahora|0`},
+{id:'elige',t:'mc',n:'¿Ya, todavía no o nunca?',d:'Odaberi pravu riječ',x:`¿Has viajado ___ en avión? (ikad)|alguna vez|nunca|ya
+___ he facturado la maleta. (već)|Ya|Todavía no|Nunca
+___ hemos llegado al hotel. (još ne)|Todavía no|Ya|Siempre
+___ he estado en Japón. (nikad)|Nunca|Ya|Alguna vez
+___ ha aterrizado el avión. (napokon)|Por fin|Todavía no|Siempre
+___ he aprendido mucho. (do sada)|Hasta ahora|Alguna vez|Nunca
+¿Has hecho los deberes? No, ___ los he hecho.|todavía no|ya|siempre
+¿Has comido? Sí, ___ he comido.|ya|todavía no|nunca
+He estado con tu hermano ___. (maloprije)|hace un rato|todavía no|alguna vez`},
+{id:'responde',t:'mc',n:'Pregunta y respuesta',d:'Odaberi odgovor koji ima smisla',x:`¿Qué has desayunado hoy?|He desayunado café y pan.|Me he levantado a las siete.|Sí, he desayunado a Madrid.
+¿A qué hora te has levantado?|Me he levantado a las siete.|He levantado a las siete.|Ha levantado siete horas.
+¿Has estado alguna vez en España?|No, nunca he estado en España.|No, ya he estado España.|Sí, he España.
+¿Has enviado el correo?|Todavía no lo he enviado.|Todavía lo no he enviado.|He no enviado.
+¿Habéis elegido ya?|Sí, hemos elegido la paella.|Sí, habéis elegido.|No, han elegido.
+¿Por qué has llegado tarde?|He perdido el autobús.|He ganado el autobús.|He comido el autobús.
+¿Has visto a tus amigos?|Sí, los he visto hoy.|Sí, he los visto hoy.|Sí, he visto los hoy.`},
+{id:'chat',t:'dlg',n:'Razgovor: ¿qué has hecho hoy?',d:'Prijateljica te pita kako je prošao dan',x:`<¡Hola! ¿Qué tal el día?
+>Muy bien. Esta mañana he trabajado mucho.|Muy bien. Esta mañana ha trabajado mucho.|Muy bien. Ayer he trabajando.
+<¿Y qué más has hecho?
+>He estudiado español y he hablado con mi madre.|He estudiando español y he hablando.|Tengo estudiado español.
+<¿Has comido ya?
+>No, todavía no he comido.|No, ya he comido todavía.|No he nunca todavía.
+<Oye, ¿has estado alguna vez en Madrid?
+>No, nunca he estado en Madrid.|No, siempre he estado en Madrid.|No, nunca he sido en Madrid.
+<¡Tienes que ir! Yo ya he probado la paella en Valencia.
+>¡Qué guay! Yo todavía no la he probado.|¡Qué guay! Yo todavía no he la probado.|¡Qué susto! He perdido la paella.`},
+{id:'negar',t:'o',n:'Negacija i pitanja',d:'Složi niječnu ili upitnu rečenicu',x:`No ha llamado a su madre.|Nije nazvao/la mamu.
+¿Has hecho los deberes?|Jesi li napravio/la zadaću?
+No hemos visto la película.|Nismo gledali film.
+Todavía no he hecho los deberes.|Još nisam napravio/la zadaću.
+Nunca he comido paella.|Nikad nisam jeo/la paellu.
+¿Alguna vez has probado el jamón?|Jesi li ikad probao/la pršut?
+Ya hemos abierto las ventanas.|Već smo otvorili prozore.`}]},
+{id:'viajes',es:'Los viajes',hr:'Putovanja + perfekt',
+v:`el viaje=putovanje
+viajar=putovati
+el destino=odredište
+las vacaciones=odmor
+el equipaje=prtljaga
+alquilar un coche=unajmiti auto
+visitar un museo=posjetiti muzej
+pasear=šetati
+hacer fotos=fotografirati
+probar la comida=kušati hranu
+el recuerdo=suvenir
+el regalo=poklon
+conocer a gente=upoznati ljude
+volver=vratiti se
+elegir=izabrati
+cruzar el océano=prijeći ocean
+la isla=otok
+nadar en el mar=plivati u moru
+la maleta=kofer
+el bolso=torbica
+la bolsa=vrećica
+el pasaporte=putovnica
+el billete de vuelta=povratna karta
+en avión=avionom
+en tren=vlakom
+inolvidable=nezaboravno
+estupendo=izvrsno
+¡Qué susto!=Koji strah!
+¡Qué guay!=Super!
+Hemos pasado las vacaciones en Split.=Proveli smo odmor u Splitu.
+¿Qué país te ha gustado más?=Koja ti se zemlja najviše svidjela?`,
+note:`<p>Zamjenice idu ispred haber: He hecho <u>la foto</u> → <b>La</b> he hecho. Hemos perdido <u>el tren</u> → <b>Lo</b> hemos perdido.</p>`,
+g:[{id:'italia',t:'mc',n:'Mis vacaciones en Italia',d:'Pročitaj priču i odgovori',seq:1,ctx:`Este verano he viajado a Italia con mi hermana. Hemos salido de Zagreb el sábado por la mañana y hemos llegado a Roma por la tarde. El domingo hemos visitado el Coliseo y hemos hecho muchas fotos. El lunes hemos paseado por el centro y hemos comido pizza y helado. Mi hermana ha comprado un bolso y yo he comprado un recuerdo para mi madre. Hemos conocido a unos turistas españoles muy simpáticos. No hemos tenido ningún problema, pero todavía no hemos visto la Fontana de Trevi. ¡Ha sido un viaje inolvidable!`,x:`¿Con quién ha viajado la autora?|Con su hermana|Con su madre|Con unos turistas
+¿Cuándo han llegado a Roma?|El sábado por la tarde|El domingo|El lunes por la mañana
+¿Qué han visitado el domingo?|El Coliseo|La Fontana de Trevi|Un museo
+¿Qué han comido el lunes?|Pizza y helado|Paella|Un bocadillo
+¿Qué ha comprado la hermana?|Un bolso|Un recuerdo|Una maleta
+¿Qué no han visto todavía?|La Fontana de Trevi|El Coliseo|El centro`},
+{id:'chat',t:'dlg',n:'Razgovor: povratak s odmora',d:'Upravo si se vratio/la iz Grčke',x:`<¡Hola! ¿Ya has vuelto de Grecia?
+>Sí, he llegado esta mañana. ¡Ha sido un viaje estupendo!|Sí, he llegado mañana. ¡Es una maleta estupenda!|Sí, ha llegado esta mañana. ¡He sido un viaje!
+<¿Qué has hecho?
+>He visitado Atenas y he nadado en el mar.|He visitando Atenas y he nadando en el mar.|Ha visitado Atenas y ha nadado el mar.
+<¿Has hecho muchas fotos?
+>Muchísimas. Esta la he hecho en la isla de Santorini.|Muchísimas. Esta he la hecho en la isla.|Muchísimas. Esta la he hacido en la isla.
+<¡Qué bonita! ¿Has comprado algún recuerdo?
+>Sí, unos regalos, pero todavía no los he abierto.|Sí, unos regalos, pero todavía no he los abrido.|Sí, unos regalos, pero ya nunca abro.`},
+{id:'pronombres',t:'w',n:'Lo, la, los, las',d:'Zamijeni imenicu zamjenicom',x:`He facturado la maleta. → ___ he facturado.|la
+Hemos perdido el tren. → ___ hemos perdido.|lo
+He comprado los billetes. → ___ he comprado.|los
+Hemos reservado las habitaciones. → ___ hemos reservado.|las
+Ha traído el pasaporte. → ___ ha traído.|lo
+He hecho las fotos. → ___ he hecho.|las
+He perdido la llave. → ___ he perdido.|la
+Hemos visto los museos. → ___ hemos visto.|los`},
+{id:'completa',t:'w',n:'Dopuni rečenicu',d:'Upiši cijeli perfekt',x:`Este verano (yo, viajar) ___ a Italia.|he viajado
+Nosotros (elegir) ___ el destino.|hemos elegido
+Ellos (hacer) ___ muchas fotos.|han hecho
+Yo (comprar) ___ un recuerdo.|he comprado
+Nosotros (conocer) ___ a gente simpática.|hemos conocido
+Elena nunca (cruzar) ___ el océano.|ha cruzado
+¿Vosotros (alquilar) ___ un coche?|habéis alquilado
+Una vez (yo, perder) ___ el pasaporte.|he perdido
+Todavía no (nosotros, ver) ___ la ciudad.|hemos visto
+¡(Ser) ___ un viaje inolvidable!|ha sido`},
+{id:'ordena',t:'o',n:'Složi rečenicu',d:'Dodiruj riječi pravim redom',x:`He viajado por toda Europa.|Putovao/la sam po cijeloj Europi.
+Siempre he viajado con amigos.|Uvijek sam putovao/la s prijateljima.
+¿Has viajado alguna vez en avión?|Jesi li ikad putovao/la avionom?
+Hemos hecho muchas fotos.|Napravili smo puno fotografija.
+He comprado un recuerdo para mi madre.|Kupio/la sam suvenir za mamu.
+Esta mañana hemos perdido el autobús.|Jutros smo propustili autobus.`}]},
+{id:'hotel',es:'La reserva de hotel',hr:'Rezervacija, dolazak i pritužba',
+v:`la recepción=recepcija
+el recepcionista=recepcionar
+la reserva=rezervacija
+reservar=rezervirati
+la habitación doble=dvokrevetna soba
+la habitación individual=jednokrevetna soba
+la noche=noć
+el desayuno incluido=doručak uključen
+la llave=ključ
+rellenar la ficha=ispuniti obrazac
+confirmar=potvrditi
+cancelar=otkazati
+pagar con tarjeta=platiti karticom
+pagar en efectivo=platiti gotovinom
+el aire acondicionado=klima
+la queja=pritužba
+el apellido=prezime
+el correo=e-mail, pošta
+con vistas al mar=s pogledom na more
+el ascensor=lift
+subir=popeti se
+pedir disculpas=ispričati se
+funcionar=raditi, funkcionirati
+limpiar=čistiti
+el check-out=odjava iz hotela
+el piso=kat, stan
+¿A qué nombre?=Na koje ime?
+A nombre de Horvat.=Na ime Horvat.
+Lo siento mucho.=Jako mi je žao.
+No pasa nada.=Nema problema.
+Nadie ha contestado.=Nitko se nije javio.`,
+note:`<p>Fraze za hotel: <b>He reservado</b> una habitación doble · <b>No he recibido</b> la confirmación · El aire <b>no ha funcionado</b> · <b>No han limpiado</b> la habitación.</p>`,
+g:[{id:'telefono',t:'dlg',n:'Razgovor: rezervacija telefonom',d:'Nisi dobio/la potvrdu, nazovi hotel',x:`<Hotel Mar Azul, buenos días.
+>Buenos días. He enviado un correo para reservar, pero no he recibido la confirmación.|Buenos días. He enviando un correo y no tengo recibido.|Buenos días. He perdido el hotel.
+<¿A qué nombre ha hecho la reserva?
+>A nombre de Ivana Horvat.|A las tres noches.|Con vistas al mar.
+<Un momento... Sí, hemos reservado una habitación doble para tres noches.
+>Perfecto. ¿Han incluido el desayuno?|Perfecto. ¿He incluido el desayuno usted?|Perfecto. ¿Han comido el desayuno?
+<Sí, hemos incluido el desayuno.
+>Muchas gracias. ¡Hasta pronto!|Lo siento mucho.|Es una queja.`},
+{id:'llegada',t:'dlg',n:'Razgovor: dolazak u hotel',d:'Prijavi se na recepciji',x:`<Buenas tardes. ¿En qué puedo ayudarle?
+>Buenas tardes. Hemos reservado una habitación a nombre de Horvat.|Buenas tardes. Hemos reservando una habitación.|Buenas tardes. Nadie ha contestado.
+<Sí, ya la hemos encontrado. ¿Han traído sus pasaportes?
+>Sí, los hemos traído.|Sí, hemos los traído.|Sí, las hemos traído.
+<¿Han rellenado ya la ficha?
+>Todavía no la hemos rellenado.|Todavía no lo hemos rellenado.|Ya no nunca la hemos rellenado.
+<No pasa nada. ¿Han pagado ya?
+>Sí, hemos pagado la reserva por internet.|Sí, han pagado la reserva por internet ustedes.|Sí, hemos cancelado por el ascensor.
+<Perfecto. Aquí tienen la llave. ¡Que disfruten!
+>Muchas gracias.|Muchas quejas.|Muchas noches.`},
+{id:'queja',t:'dlg',n:'Razgovor: una queja',d:'Klima ne radi, požali se',x:`<Recepción, buenas noches.
+>Buenas noches. He llamado tres veces, pero nadie ha contestado.|Buenas noches. He llamado nadie, pero tres han contestado.|Buenas noches. He probado el jamón.
+<Lo siento mucho. ¿Qué ha pasado?
+>El aire acondicionado no ha funcionado y no hemos dormido bien.|El aire acondicionado no ha dormido y no hemos funcionado.|El aire acondicionado no he funcionado.
+<¿Algo más?
+>Sí, hoy no han limpiado la habitación.|Sí, hoy no han limpiada la habitación.|Sí, hoy la habitación nos ha limpiado.
+<Lo siento. Ya hemos preparado otra habitación.
+>Muchas gracias. ¿Han cambiado también la llave?|Muchas gracias. ¿Ha cambiada la llave?|Muchas gracias. Cancelar el mar.
+<Sí, ya la hemos cambiado.
+>Perfecto, gracias.|Qué susto, adiós.|Todavía no.`},
+{id:'reserva',t:'mc',n:'Una reserva complicada',d:'Pročitaj priču i odgovori',seq:1,ctx:`Hemos reservado un hotel por internet para tres noches. Hemos enviado un correo y el hotel ha confirmado la reserva. Esta tarde hemos llegado a la recepción, pero el recepcionista no ha encontrado nuestra reserva. Hemos enseñado el correo de confirmación y él ha mirado otra vez en el ordenador. Por fin ha encontrado el error: ha escrito mal nuestro apellido. Nos ha pedido disculpas y nos ha dado una habitación mejor, con vistas al mar. Hemos subido en el ascensor, hemos abierto la puerta y ¡hemos visto una habitación preciosa!`,x:`¿Cuántas noches han reservado?|Tres|Dos|Cinco
+¿Qué no ha encontrado el recepcionista?|La reserva|La llave|El ascensor
+¿Qué error ha cometido el hotel?|Ha escrito mal el apellido|Ha cancelado la reserva|Ha perdido el correo
+¿Qué les ha dado el recepcionista?|Una habitación mejor|El desayuno|Un ordenador
+La habitación tiene vistas al mar.|Verdadero|Falso
+Han subido a pie.|Falso|Verdadero|#Han subido en el ascensor.`},
+{id:'completa',t:'w',n:'Dopuni rečenicu',d:'Upiši cijeli perfekt',x:`Yo (reservar) ___ una habitación doble.|he reservado
+El hotel (confirmar) ___ la reserva.|ha confirmado
+¿Vosotros (pagar) ___ ya la habitación?|habéis pagado
+El recepcionista nos (dar) ___ la llave.|ha dado
+Hoy (yo, escribir) ___ un correo al hotel.|he escrito
+Nosotros (rellenar) ___ la ficha.|hemos rellenado
+El aire acondicionado no (funcionar) ___.|ha funcionado
+Ellos no (limpiar) ___ la habitación.|han limpiado
+¿(Hacer, usted) ___ ya la reserva?|ha hecho
+Yo (perder) ___ la llave.|he perdido
+Yo (hacer) ___ una queja.|he hecho`}]},
+{id:'aeropuerto',es:'En el aeropuerto',hr:'Snalaženje na aerodromu',
+v:`el vuelo=let
+el mostrador=šalter
+hacer cola=čekati u redu
+facturar la maleta=predati kofer
+la tarjeta de embarque=ukrcajna karta
+el equipaje de mano=ručna prtljaga
+el control de seguridad=sigurnosna kontrola
+el control de pasaportes=pasoška kontrola
+la puerta de embarque=izlaz za ukrcaj
+el retraso=kašnjenje
+embarcar=ukrcati se
+despegar=poletjeti
+aterrizar=sletjeti
+la cinta de equipajes=traka za prtljagu
+los objetos perdidos=izgubljeni predmeti
+la aerolínea=zrakoplovna kompanija
+la mochila=ruksak
+el portátil=laptop
+la pantalla=ekran
+el pasajero=putnik
+la rueda=kotač
+el aviso=obavijest
+pesar=težiti
+peligroso=opasno
+perder el vuelo=propustiti let
+anunciar un retraso=najaviti kašnjenje
+traer el pasaporte=donijeti putovnicu
+imprimir la tarjeta=isprintati kartu
+el motivo del viaje=razlog putovanja
+He venido de vacaciones.=Došao/la sam na odmor.
+Mi maleta no ha llegado.=Moj kofer nije stigao.
+¡Bienvenido!=Dobrodošao!`,
+note:`<p>Redoslijed na aerodromu: he <b>llegado</b> → he <b>facturado</b> la maleta → he <b>pasado</b> el control → he <b>esperado</b> en la puerta → hemos <b>embarcado</b> → el avión ha <b>despegado</b> → ha <b>aterrizado</b>.</p>`,
+g:[{id:'mostrador',t:'dlg',n:'Razgovor: na šalteru',d:'Predaj kofer i uzmi kartu',x:`<Buenos días. ¿Ha traído su pasaporte?
+>Sí, aquí está. Pero no he impreso la tarjeta de embarque.|Sí, aquí es. Pero no ha impreso la tarjeta.|Sí, aquí soy. He perdido el avión del pasaporte.
+<No importa. ¿Cuántas maletas ha traído?
+>He traído una maleta y una mochila.|Ha traído una maleta y una mochila.|He traer una maleta.
+<¿Ha preparado usted mismo el equipaje?
+>Sí, lo he preparado yo y no he puesto nada peligroso.|Sí, la he preparado yo y he ponido nada.|Sí, lo ha preparado un pasajero peligroso.
+<Perfecto. Ya he facturado su maleta. Aquí está su tarjeta de embarque.
+>Muchas gracias.|Muchos retrasos.|Muchas colas.`},
+{id:'maleta',t:'dlg',n:'Razgovor: izgubljen kofer',d:'Kofer nije stigao, prijavi ga',x:`<Buenas tardes. ¿Qué ha pasado?
+>He esperado una hora en la cinta, pero mi maleta no ha llegado.|He esperado una maleta en la hora, pero la cinta no ha llegado.|He esperando en la cinta y mi maleta no he llegado.
+<¿Ha mirado en las otras cintas?
+>Sí, he mirado en todas.|Sí, ha mirado en todas.|Sí, he miro en todas.
+<¿Cómo es la maleta?
+>Es una maleta negra con ruedas.|Es un vuelo negro con alas.|Es una puerta con retraso.
+<¿Ha rellenado ya el formulario?
+>Todavía no lo he rellenado.|Todavía no la he rellenado.|Todavía lo no he rellenado.
+<Aquí lo tiene. Ya hemos enviado el aviso a la aerolínea.
+>Muchas gracias por su ayuda.|¡Bienvenido!|Nunca he embarcado.`},
+{id:'pasaportes',t:'dlg',n:'Razgovor: pasoška kontrola',d:'Policajac te ispituje',x:`<Buenos días. ¿Ha viajado antes a España?
+>Sí, he estado dos veces.|Sí, he sido dos veces.|Sí, ha estado dos veces.
+<¿Cuál ha sido el motivo de su viaje?
+>He venido de vacaciones.|He venido de retraso.|He despegado de mi maleta.
+<¿Dónde va a dormir?
+>He reservado un hotel en Madrid para cinco noches.|He reservado Madrid en un hotel de cinco años.|He dormido un hotel.
+<¿Ha comprado el billete de vuelta?
+>Sí, lo he comprado esta semana.|Sí, he lo comprado esta semana.|Sí, la he comprado ayer.
+<Muy bien. ¡Bienvenido!
+>Gracias. ¡Adiós!|Lo siento mucho.|Una queja, por favor.`},
+{id:'dia',t:'mc',n:'Un día en el aeropuerto',d:'Pročitaj priču i odgovori',seq:1,ctx:`Hoy he llegado al aeropuerto dos horas antes del vuelo. He buscado el mostrador de mi aerolínea y he hecho cola. He facturado la maleta grande y he llevado la mochila como equipaje de mano. La empleada me ha dado la tarjeta de embarque. Después he pasado el control de seguridad: he puesto la mochila en la cinta y he sacado el portátil. He comprado un café y un bocadillo y he esperado en la puerta 14. Han anunciado un retraso de media hora y mucha gente ha protestado. Por fin hemos embarcado y el avión ha despegado a las diez.`,x:`¿Cuándo ha llegado al aeropuerto?|Dos horas antes del vuelo|Media hora antes|A las diez
+¿Qué ha facturado?|La maleta grande|La mochila|El portátil
+¿Qué ha sacado en el control?|El portátil|El pasaporte|El bocadillo
+¿Qué ha comprado?|Un café y un bocadillo|Una mochila|Un billete
+¿Qué han anunciado?|Un retraso de media hora|Un cambio de puerta|Un vuelo perdido
+¿A qué hora ha despegado el avión?|A las diez|A las once|A las dos`},
+{id:'completa',t:'w',n:'Dopuni rečenicu',d:'Upiši cijeli perfekt',x:`Esta mañana (nosotros, llegar) ___ al aeropuerto.|hemos llegado
+Ya (yo, facturar) ___ la maleta.|he facturado
+¿(Vosotros, pasar) ___ ya el control?|habéis pasado
+El vuelo (salir) ___ con una hora de retraso.|ha salido
+Todavía no (nosotros, encontrar) ___ la puerta.|hemos encontrado
+Mis amigos (perder) ___ el vuelo a Madrid.|han perdido
+El avión (aterrizar) ___ hace diez minutos.|ha aterrizado
+Los turistas (hacer) ___ cola.|han hecho
+¿(Tú, abrir) ___ ya la maleta?|has abierto
+Todavía no (ellos, abrir) ___ la puerta de embarque.|han abierto
+Nunca (yo, volar) ___ en primera clase.|he volado
+¿Cuántas maletas (traer, usted) ___?|ha traído`},
+{id:'ordena',t:'o',n:'Složi rečenicu',d:'Dodiruj riječi pravim redom',x:`Todavía no he facturado la maleta.|Još nisam predao/la kofer.
+Por fin ha aterrizado el avión.|Napokon je avion sletio.
+El vuelo ha tenido un retraso.|Let je kasnio.
+He esperado una hora en la cinta.|Čekao/la sam sat vremena kod trake.
+Hemos pasado el control de seguridad.|Prošli smo sigurnosnu kontrolu.`}]},
+{id:'test',es:'Pretérito perfecto ejercicios',hr:'Zadaća: svih 30 rečenica',test:1,
+g:[{id:'test',t:'test',n:'Riješi zadaću',d:'30 rečenica iz radnog lista',x:`Hoy mi marido y yo (cocinar) ___ la cena juntos.|hemos cocinado
+Esta semana ellos (ir) ___ a la playa para descansar.|han ido
+Hace poco, nosotros (escribir) ___ una prueba muy fácil.|hemos escrito
+Esta tarde (terminar, yo) ___ el libro.|he terminado
+¿Ya (recibir, vosotros) ___ el sueldo?|habéis recibido
+Mi jefe me (llamar) ___ hace unos segundos.|ha llamado
+¿Tú (estar) ___ alguna vez en China?|has estado
+Todavía no (estar, yo) ___ en Asia.|he estado
+Nunca (ver, yo) ___ un elefante tan grande.|he visto
+Mis primos (escribir) ___ un cuento de hadas.|han escrito
+Tus vecinos (llegar) ___ a casa hace unos minutos.|han llegado
+La amiga de mi hija (recibir) ___ una bicicleta muy bonita.|ha recibido
+¿(Ver, tú) ___ mis llaves?|has visto
+Creo que (perder, yo) ___ mis llaves.|he perdido
+Estas vacaciones (visitar, nosotros) ___ a nuestros abuelos.|hemos visitado
+Los perritos de mi amiga (estar) ___ en el parque todo el día.|han estado
+En la clase de música, (cantar, vosotros) ___ rancheras.|habéis cantado
+¿(Escuchar, tú) ___ la gran noticia del día?|has escuchado
+No sé, no (ver, yo) ___ a Pedro hoy.|he visto
+Creo que (aprender, yo) ___ el pretérito perfecto.|he aprendido
+¿Alguna vez (nadar, tú) ___ en un río?|has nadado
+Yo no, pero (nadar, yo) ___ esta semana con un tiburón.|he nadado
+¿Ya (levantarse, tú) ___, Pepito?|te has levantado
+No, no (levantarse, yo) ___, mamá.|me he levantado
+Mis hijos (peinarse) ___ muy rápido esta mañana.|se han peinado
+(Correr, nosotros) ___ por el parque esta tarde.|hemos corrido
+Esta semana (tener, yo) ___ mucho trabajo.|he tenido
+(Preparar, ellos) ___ una tarta de chocolate para mi cumple.|han preparado
+Nunca (probar, yo) ___ una tarta tan sabrosa.|he probado
+Las plantas de la terraza (crecer) ___ mucho este año.|han crecido`}]}
+]}};
+
+const $=s=>document.querySelector(s),app=$('#app'),rnd=n=>Math.floor(Math.random()*n);
+const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
+let S={};try{S=JSON.parse(localStorage.getItem('esp1011'))||{}}catch{}
+S.best=S.best||{};S.err=S.err||{};if(S.snd===undefined)S.snd=true;
+const save=()=>{try{localStorage.setItem('esp1011',JSON.stringify(S))}catch{}};
+for(const k in L)for(const s of L[k].secs){s.k=k;s.voc=(s.v||'').split('\n').filter(Boolean).map(x=>{const i=x.indexOf('=');return{es:x.slice(0,i),hr:x.slice(i+1)}});
+ if(s.voc.length)s.g=[{id:'tarjetas',t:'cards',n:'Kartice',d:'Okreni karticu, reci znaš li',voc:1},{id:'memory',t:'memory',n:'Memory',d:'Spoji španjolski i hrvatski par',voc:1},{id:'lluvia',t:'rain',n:'Kiša riječi',d:'Prevedi riječ prije nego padne',voc:1},{id:'quiz',t:'vq',n:'Brzi kviz',d:'Izaberi točan prijevod',voc:1},{id:'letras',t:'vl',n:'Složi iz slova',d:'Sastavi španjolsku riječ',voc:1},...('speechSynthesis'in window?[{id:'oido',t:'va',n:'Slušaj i pogodi',d:'Čuješ riječ, biraš značenje',voc:1}]:[]),...s.g]}
+// govor
+const spk='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 5V4L7 9z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+function say(t,force){if(!force&&!S.snd||!('speechSynthesis'in window))return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t.replace(/ \/ .*/,'').replace(/\/[ao]s?\b/g,'').replace(/[_→]/g,' '));u.lang='es-ES';u.rate=.88;const vs=speechSynthesis.getVoices(),v=vs.find(v=>/^es[-_]ES/.test(v.lang))||vs.find(v=>/^es/.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch{}}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b){e.stopPropagation();say(b.dataset.say,1)}});
+const sayB=t=>`<button class="spk" data-say="${t.replace(/"/g,'')}" aria-label="Poslušaj">${spk}</button>`;
+// tijelo
+const BODY={'la cabeza':[150,36],'el ojo':[129,78],'la nariz':[150,98],'la oreja':[93,86],'el cuello':[150,152],'el hombro':[98,184],'el pecho':[150,208],'el brazo':[78,224],'el codo':[61,262],'el estómago':[150,270],'la muñeca':[45,316],'la mano':[38,352],'la pierna':[122,366],'la rodilla':[120,412],'el tobillo':[118,468],'el pie':[104,503]};
+const bodySvg=hi=>`<svg class="body" viewBox="0 0 300 525" role="group" aria-label="Ljudsko tijelo">
+<g stroke-linecap="round" fill="none"><path d="M100 188 62 262 42 345M200 188l38 74 20 83" stroke="#e8a67c" stroke-width="30"/><path d="M122 330 119 470M178 330l3 140" stroke="#e8a67c" stroke-width="36"/></g>
+<circle cx="39" cy="352" r="18" fill="#e8a67c"/><circle cx="261" cy="352" r="18" fill="#e8a67c"/>
+<path d="M84 510q0-30 34-30h19v30zM216 510q0-30-34-30h-19v30z" fill="#e8a67c"/>
+<rect x="132" y="125" width="36" height="50" fill="#d48f64"/><path d="M98 168q52 16 104 0l16 14 18 44-28 16-8-16v84H100v-84l-8 16-28-16 18-44z" fill="#fff"/><path d="M200 226v84h-40q30-60 18-137l24-5 16 14 18 44-28 16z" fill="#d5ece2"/>
+<path d="M98 302h104l2 78h-44l-8-40h-4l-8 40H96z" fill="#17324d"/>
+<ellipse cx="93" cy="86" rx="11" ry="16" fill="#d48f64"/><ellipse cx="207" cy="86" rx="11" ry="16" fill="#d48f64"/><ellipse cx="150" cy="82" rx="56" ry="62" fill="#f0b48c"/>
+<path d="M92 74Q84 12 150 12t58 62q-14-30-46-32-42 2-70 32z" fill="#3b2418"/><circle cx="129" cy="78" r="6" fill="#1c1210"/><circle cx="171" cy="78" r="6" fill="#1c1210"/><path d="M150 86q-8 16 2 17M130 118q20 14 40 0" stroke="#7d4327" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+${Object.entries(BODY).map(([n,[x,y]])=>hi?(hi==n?`<circle cx="${x}" cy="${y}" r="13" class="pulse"/><circle cx="${x}" cy="${y}" r="7" fill="#e5233b" stroke="#fff" stroke-width="2"/>`:''):`<g class="dot" data-p="${n}" tabindex="0" role="button" aria-label="točka"><circle cx="${x}" cy="${y}" r="15" fill="transparent"/><circle cx="${x}" cy="${y}" r="6.5" class="pt"/></g>`).join('')}</svg>`;
+// stavke
+const parse=(t,x,o,ctx)=>x.split('\n').map(l=>{let p=l.split('|'),n=p.find(y=>y[0]=='#');p=p.filter(y=>y[0]!='#');n=n&&n.slice(1);
+ if(l[0]=='@')return{t:'b',a:l.slice(1)};
+ if(t=='mc')return{t,q:p[0],a:p[1],o:p.slice(1),n,ctx};if(t=='w')return{t,q:p[0],a:p[1],n};if(t=='o')return{t,a:p[0],q:p[1]};if(t=='e')return{t,q:p[0],a:p[1],n:p[2]};if(t=='sort')return{t:'mc',q:p[0],a:o[+p[1]],o,fix:1}});
+const distract=(voc,v,key)=>[v[key],...sh([...new Set(voc.map(x=>x[key]))].filter(x=>x!=v[key])).slice(0,3)];
+function slotItems(k,n){const src=k=='pres'?PRES:k=='ger'?GER:k=='perf'?{...PART}:IRR,ks=sh(Object.keys(src));return Array.from({length:n},(_,i)=>{const v=ks[i%ks.length],p=rnd(6);const a=k=='pres'?src[v][1].split(',')[p]:(k=='ger'?EST:HAB)[p]+' '+src[v][1];return{t:'s',p,v,hr:src[v][0],a,lab:{pres:'presente',ger:'estar + gerundio',perf:'pretérito perfecto',irr:'pretérito perfecto'}[k],vs:ks.slice(0,8)}})}
+function items(s,g){const V=s.voc;switch(g.t){
+ case'vq':return sh(V).slice(0,12).map((v,i)=>i%2?{t:'mc',q:v.hr,a:v.es,o:distract(V,v,'es')}:{t:'mc',q:v.es,a:v.hr,o:distract(V,v,'hr'),es:1});
+ case'va':return sh(V).slice(0,10).map(v=>({t:'a',es:v.es,a:v.hr,o:distract(V,v,'hr')}));
+ case'vl':return sh(V.filter(v=>v.es.length<24&&!/[¿¡\/]/.test(v.es))).slice(0,8).map(v=>({t:'l',q:v.hr,a:v.es}));
+ case'toca':return sh(Object.keys(BODY)).slice(0,12).map(a=>({t:'t',a}));
+ case'nombra':return sh(Object.keys(BODY)).slice(0,10).map(a=>({t:'b',a}));
+ case'slot':return slotItems(g.k,10);
+ case'test':return parse('w',g.x);
+ default:{const r=parse(g.t,g.x,g.o,g.ctx);return g.seq?r:sh(r)}}}
+// rezultat
+let stop=()=>{};
+const stars=p=>p==null?0:p>=90?3:p>=70?2:p>=40?1:0,starS=n=>`<span class="stars" aria-label="${n} od 3 zvjezdice">${'★'.repeat(n)}<i>${'★'.repeat(3-n)}</i></span>`;
+const prog=s=>s.g.filter(g=>S.best[gid(s,g)]!=null).length,gid=(s,g)=>`${s.k}-${s.id}-${g.id}`;
+function finish(c,pct,txt,extra=''){stop();stop=()=>{};if(c.id){S.best[c.id]=Math.max(S.best[c.id]??0,pct);save()}
+ const n=stars(pct);c.el.innerHTML=`<div class="end"><p class="big">${starS(n)}</p><h2>${['¡Otra vez!','¡Bien!','¡Muy bien!','¡Excelente!'][n]}</h2><p>${txt}</p>${extra}<p class="row"><button class="btn" id="again">Igraj opet</button><a class="btn alt" href="#${c.back}">Druge igre</a></p></div>`;$('#again').onclick=c.restart;$('#again').focus();
+ if(n==3&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const b=document.createElement('div');b.className='conf';b.innerHTML=Array.from({length:40},()=>`<i style="left:${rnd(100)}%;background:${['#e5233b','#ffcf00','#00925a','#2f6fed'][rnd(4)]};animation-delay:${rnd(600)}ms"></i>`).join('');c.el.append(b);setTimeout(()=>b.remove(),3500)}}
+const norm=t=>t.toLowerCase().replace(/[¿?¡!.,;:"()]/g,'').replace(/\s+/g,' ').trim(),bare=t=>norm(t).normalize('NFD').replace(/[̀-ͯ]/g,'');
+const key=it=>it.t+'|'+(it.q||it.es||'')+'|'+(it.v||'')+(it.p??'')+'|'+it.a;
+// pokretač pitanja
+function run(c,list,opt={}){
+ let q=list.map(x=>({...x})),i=0,ok=0,streak=0,miss=[],total=q.length;const lk=c.lesson;
+ const full=it=>it.t=='w'?it.q.replace(/\s*\([^)]*\)/g,'').replace('___',it.a):it.t=='e'?it.q.replace(/\*.*?\*/,it.a):it.t=='s'?it.a:it.t=='mc'&&it.q.includes('___')?it.q.replace(/\([^)]*\)/g,'').replace('___',it.a):it.t=='a'?it.es:it.a;
+ function show(){if(i>=q.length){const pct=total?Math.round(ok/total*100):100;let x=miss.length?`<h3>Ponovi ovo</h3><ul class="miss">${miss.map(m=>`<li><span>${m.t=='mc'||m.t=='l'||m.t=='o'?m.q.replace('___','…'):m.t=='a'?m.es:m.t=='s'?P[m.p]+' · '+m.v:m.t=='w'?m.q.replace('___','…'):m.t=='e'?m.q.replace(/\*/g,''):'tijelo'}</span><b>${m.a}</b></li>`).join('')}</ul>`:'';
+   let g='';if(opt.scale){const n=1+opt.scale.filter(z=>ok>=z).length;g=`<p class="grade">Ocjena <b>${n}</b></p>`}
+   return finish(c,pct,`Točno iz prve: ${ok} od ${total}.`,g+x)}
+  const it=q[i],first=!it.re;let done=false;
+  c.el.innerHTML=`<div class="bar"><i style="width:${i/q.length*100}%"></i></div><p class="meta"><span>${i+1} / ${q.length}</span><span>${streak>2?'Niz: '+streak:''}</span></p>${it.ctx?`<details class="ctx" open><summary>Tekst</summary><p>${it.ctx}</p></details>`:''}<div id="qb"></div><div id="fb" aria-live="polite"></div>`;
+  const qb=$('#qb'),fb=$('#fb');
+  function res(good,note=''){if(done)return;done=true;
+   if(first){if(good){ok++;streak++}else{streak=0;miss.push(it);if(lk){const E=S.err[lk]=S.err[lk]||[];if(!E.some(e=>key(e)==key(it)))E.push({...it});if(E.length>80)E.shift()}if(!opt.test)q.push({...it,re:1})}}
+   if(good&&opt.errs&&lk)S.err[lk]=(S.err[lk]||[]).filter(e=>key(e)!=key(it));save();
+   const spoken=full(it),es=!(it.t=='mc'&&it.es);if(es)say(spoken);else say(it.q);
+   fb.className=good?'good':'bad';fb.innerHTML=`<div><b>${good?['¡Muy bien!','¡Correcto!','¡Genial!','¡Eso es!'][rnd(4)]:'Točno je:'}</b> ${good?'':`<span class="ans">${it.a}</span>`}${note?`<br>${note}`:''}${it.n?`<br>${it.n}`:''}${es&&it.t!='b'&&it.t!='t'&&it.t!='a'&&!(it.t=='mc'&&it.fix)&&(spoken!=it.a||it.t=='a')?`<br>${spoken}`:''}</div><button class="btn" id="nx">Dalje</button>`;
+   $('#nx').onclick=()=>{i++;show()};$('#nx').focus();fb.scrollIntoView({block:'nearest'})}
+  const input=(html)=>{qb.innerHTML=html+`<form id="f"><input id="in" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" lang="es" aria-label="Tvoj odgovor" placeholder="Tvoj odgovor"><div class="acc">${[...'áéíóúñ'].map(x=>`<button type="button">${x}</button>`).join('')}</div><button class="btn">Provjeri</button></form>`;const n=$('#in');if(it.t!='s')n.focus();
+   qb.querySelectorAll('.acc button').forEach(b=>b.onclick=()=>{const p=n.selectionStart??n.value.length;n.value=n.value.slice(0,p)+b.textContent+n.value.slice(n.selectionEnd??p);n.focus();n.setSelectionRange(p+1,p+1)});
+   $('#f').onsubmit=e=>{e.preventDefault();if(done||!n.value.trim())return;n.readOnly=true;const u=n.value,g=bare(u)==bare(it.a),ex=norm(u)==norm(it.a);n.classList.add(g?'ok':'no');res(g,g&&!ex?`Pazi na naglasak: <b>${it.a}</b>`:'')}};
+  const choice=(html)=>{const o=it.fix?it.o:sh(it.o);qb.innerHTML=html+`<div class="opts">${o.map(x=>`<button>${x}</button>`).join('')}</div>`;const bs=[...qb.querySelectorAll('.opts button')];bs.forEach((b,j)=>b.onclick=()=>{if(done)return;const g=o[j]==it.a;b.classList.add(g?'ok':'no');bs[o.indexOf(it.a)].classList.add('ok');res(g)})};
+  const Q=t=>`<p class="q">${t.replace('___','<u>&emsp;&emsp;</u>')}</p>`;
+  if(it.t=='mc'){choice(`<div class="qr">${Q(it.q)}${it.es?sayB(it.q):''}</div>`)}
+  else if(it.t=='a'){choice(`<p class="hint">Što čuješ?</p><button class="btn round" data-say="${it.es}" aria-label="Poslušaj ponovno">${spk}</button>`);say(it.es,1)}
+  else if(it.t=='w')input(Q(it.q));
+  else if(it.t=='b'){input(`<p class="hint">Napiši s članom (el / la)</p><div class="bw">${bodySvg(it.a)}</div>`)}
+  else if(it.t=='t'){qb.innerHTML=`<div class="qr"><p class="q">${it.a}</p>${sayB(it.a)}</div><div class="bw">${bodySvg()}</div>`;qb.querySelectorAll('.dot').forEach(d=>{const f=()=>{if(done)return;const g=d.dataset.p==it.a;d.classList.add(g?'ok':'no');qb.querySelector(`[data-p="${it.a}"]`).classList.add('ok');res(g,g?'':`Dodirnuto: ${d.dataset.p}`)};d.onclick=f;d.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();e.stopPropagation();f()}}})}
+  else if(it.t=='s'){input(`<p class="hint">${it.lab}</p><div class="slot"><span id="r1">${P[it.p]}</span><span id="r2">${it.v}</span></div><p class="hint" id="sh">&nbsp;</p>`);const a=$('#r1'),b=$('#r2'),h=$('#sh');const end=()=>{a.textContent=P[it.p];b.textContent=it.v;h.textContent=it.hr;$('#in')?.focus()};
+   if(matchMedia('(prefers-reduced-motion:reduce)').matches)end();else{let n=0;const tm=setInterval(()=>{if(!a.isConnected)return clearInterval(tm);if(++n>9){clearInterval(tm);return end()}a.textContent=P[rnd(6)];b.textContent=it.vs[rnd(it.vs.length)]},70)}}
+  else if(it.t=='o'||it.t=='l'){const L1=it.t=='l',toks=L1?[...it.a]:it.a.split(' ');let pick=[],m=sh(toks.map((x,j)=>j));if(toks.length>2&&m.every((x,j)=>x==j))m.reverse();
+   qb.innerHTML=`<p class="hint">${L1?'Složi riječ':'Složi rečenicu'}</p>${Q(it.q)}<div class="line" id="ln"></div><div class="chips${L1?' sm':''}">${m.map(j=>`<button data-j="${j}">${toks[j]===' '?'␣':toks[j]}</button>`).join('')}</div>`;
+   const ln=$('#ln'),bt=[...qb.querySelectorAll('.chips button')];
+   const dr=()=>{ln.innerHTML=pick.map((j,k)=>`<button data-k="${k}">${toks[j]===' '?'␣':toks[j]}</button>`).join('');ln.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(done)return;pick.splice(+b.dataset.k,1);dr()});bt.forEach(b=>b.disabled=pick.includes(+b.dataset.j));
+    if(pick.length==toks.length){const u=pick.map(j=>toks[j]).join(L1?'':' '),g=u.toLowerCase()==toks.join(L1?'':' ').toLowerCase();ln.classList.add(g?'ok':'no');res(g)}};
+   bt.forEach(b=>b.onclick=()=>{if(!done){pick.push(+b.dataset.j);dr()}})}
+  else if(it.t=='e'){const bad=it.q.match(/\*(.*?)\*/)[1],ws=it.q.split(' ');qb.innerHTML=`<p class="hint">Dodirni pogrešnu riječ</p><div class="chips err">${ws.map(w=>`<button class="${w.includes('*')?'x':''}">${w.replace(/\*/g,'')}</button>`).join('')}</div>`;qb.querySelectorAll('.chips button').forEach(b=>b.onclick=()=>{if(done)return;const g=b.classList.contains('x');b.classList.add(g?'ok':'no');qb.querySelector('.x').classList.add('ok');
+    res(g,`<s>${bad}</s> → <b>${it.a}</b>`)})}
+ }
+ const kd=e=>{if(/^[1-4]$/.test(e.key)&&!/INPUT/.test(e.target.tagName)){c.el.querySelectorAll('.opts button')[e.key-1]?.click()}};
+ document.addEventListener('keydown',kd);stop=()=>document.removeEventListener('keydown',kd);show()}
+// samostalne igre
+function cards(c,s){let q=sh(s.voc),n=q.length,known=0;(function show(){if(!q.length)return finish(c,100,`Prošao je cijeli špil: ${n} kartica.`);const v=q[0];
+ c.el.innerHTML=`<div class="bar"><i style="width:${known/n*100}%"></i></div><p class="meta"><span>Naučeno ${known} od ${n}</span></p><button class="card" id="cd"><b>${v.es}</b><small>Dodirni za prijevod</small></button><p class="row">${sayB(v.es)}</p><div class="row two"><button class="btn alt" id="no">Još ne</button><button class="btn" id="ye">Znam</button></div>`;say(v.es);
+ const cd=$('#cd');let f=0;cd.onclick=()=>{f=!f;cd.classList.toggle('flip',f);cd.innerHTML=f?`<b>${v.hr}</b><small>${v.es}</small>`:`<b>${v.es}</b><small>Dodirni za prijevod</small>`};
+ $('#ye').onclick=()=>{q.shift();known++;show()};$('#no').onclick=()=>{q.shift();q.splice(Math.min(4,q.length),0,v);show()}})()}
+function memory(c,s){const vs=sh(s.voc.filter(v=>v.es.length<26&&v.hr.length<30)).slice(0,6),cs=sh(vs.flatMap((v,i)=>[{i,t:v.es,e:1},{i,t:v.hr}]));let op=[],m=0,f=0,lock=0;
+ c.el.innerHTML=`<p class="meta"><span>Parovi: <b id="pr">0</b> / ${vs.length}</span><span>Potezi: <b id="mv">0</b></span></p><div class="mem">${cs.map((x,j)=>`<button data-j="${j}" aria-label="Karta ${j+1}"></button>`).join('')}</div>`;
+ const bs=[...c.el.querySelectorAll('.mem button')];bs.forEach((b,j)=>b.onclick=()=>{if(lock||b.classList.contains('on'))return;const x=cs[j];b.className='on'+(x.e?' es':'');b.textContent=x.t;if(x.e)say(x.t);op.push(j);if(op.length<2)return;$('#mv').textContent=++m;const[a,d]=op;op=[];
+  if(cs[a].i==cs[d].i){bs[a].classList.add('hit');bs[d].classList.add('hit');$('#pr').textContent=++f;if(f==vs.length)setTimeout(()=>c.el.isConnected&&c.el.querySelector('.mem')&&finish(c,Math.min(100,Math.round(vs.length*180/m)),`Svi parovi u ${m} poteza.`),900)}
+  else{lock=1;setTimeout(()=>{lock=0;for(const k of[a,d]){bs[k].className='';bs[k].textContent=''}},1100)}})}
+function rain(c,s){const N=15,V=s.voc;let q=sh(V);while(q.length<N)q=q.concat(sh(V));q=q.slice(0,N);let i=0,ok=0,life=3,raf=0;const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ c.el.innerHTML=`<p class="meta"><span id="sc"></span><span id="lf"></span></p><div class="sky"><b id="dw"></b></div><div class="opts" id="op"></div><div id="go" class="row"><button class="btn" id="st">Kreni</button></div>`;
+ const dw=$('#dw'),sky=c.el.querySelector('.sky'),hud=()=>{$('#sc').textContent=`Bodovi: ${ok} / ${N}`;$('#lf').textContent='Životi: '+'♥'.repeat(life)+'♡'.repeat(3-life)};hud();dw.textContent='¿Lista? ¿Listo?';
+ stop=()=>cancelAnimationFrame(raf);
+ function next(){if(i>=N||life<=0)return finish(c,Math.round(ok/N*100),life>0?`Uhvaćeno ${ok} od ${N} riječi.`:`Nema više života. Uhvaćeno ${ok} od ${N} riječi.`);
+  const v=q[i],o=sh(distract(V,v,'hr'));dw.textContent=v.es;dw.className='';dw.style.left='50%';say(v.es);const ms=Math.max(4200,8500-i*260+Math.min(1500,v.es.length*40)),t0=performance.now();let dn=0;
+  const op=$('#op');op.innerHTML=o.map(x=>`<button>${x}</button>`).join('');
+  const end=(g,b)=>{if(dn)return;dn=1;cancelAnimationFrame(raf);if(g)ok++;else life--;hud();dw.className=g?'ok':'no';b?.classList.add(g?'ok':'no');[...op.children][o.indexOf(v.hr)].classList.add('ok');i++;setTimeout(()=>sky.isConnected&&next(),g?550:1700)};
+  [...op.children].forEach((b,j)=>b.onclick=()=>end(o[j]==v.hr,b));
+  const fall=n=>{if(!sky.isConnected)return;const p=Math.min(1,(n-t0)/ms);if(rm)dw.textContent=v.es+' ('+Math.ceil((1-p)*ms/1000)+')';else dw.style.transform=`translate(-50%,${p*(sky.clientHeight-dw.offsetHeight)}px)`;p>=1?end(0):raf=requestAnimationFrame(fall)};raf=requestAnimationFrame(fall)}
+ const kd=e=>{if(/^[1-4]$/.test(e.key))$('#op')?.children[e.key-1]?.click()};document.addEventListener('keydown',kd);stop=()=>{cancelAnimationFrame(raf);document.removeEventListener('keydown',kd)};
+ $('#st').onclick=()=>{$('#go').remove();next()}}
+function dlg(c,s,g){const ls=g.x.split('\n');let i=0,ok=0,n=ls.filter(l=>l[0]=='>').length;c.el.innerHTML=`<div class="chat" id="ch" aria-live="polite"></div><div class="opts one" id="op"></div>`;const ch=$('#ch'),op=$('#op');
+ const add=(t,m)=>{const d=document.createElement('div');d.className=m?'me':'ot';d.innerHTML=`<span>${t}</span>${sayB(t)}`;ch.append(d);say(t)};
+ function next(){if(i>=ls.length){op.innerHTML='<button class="btn">Završi razgovor</button>';op.firstChild.onclick=()=>finish(c,Math.round(ok/n*100),`Točno iz prve: ${ok} od ${n} replika.`);op.firstChild.focus({preventScroll:true});return}
+  const l=ls[i++],t=l.slice(1);if(l[0]=='<'){add(t);return next()}
+  const p=t.split('|');let bad=0;op.innerHTML=sh(p).map(x=>`<button>${x}</button>`).join('');op.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(b.textContent==p[0]){if(!bad)ok++;op.innerHTML='';add(p[0],1);setTimeout(()=>ch.isConnected&&next(),S.snd?1600:500)}else{bad=1;b.classList.add('no');b.disabled=true}});ch.lastChild?.scrollIntoView({block:'nearest'});op.scrollIntoView({block:'nearest'})}next()}
+function song(c){const yes='buscando gritando sufriendo matando tomando insistiendo haciendo casando'.split(' '),all=sh([...yes,'bailando','comiendo','durmiendo','viviendo']);
+ c.el.innerHTML=`<p class="q">Koje gerundije čuješ?</p><p>Otvori pjesmu, slušaj i označi. Četiri su umetnuta i nema ih u pjesmi.</p><p><a class="btn alt" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=jDQZIp7AyO4">Otvori El Perdón na YouTubeu</a></p><div class="chips tog">${all.map(x=>`<button aria-pressed="false">${x}</button>`).join('')}</div><p class="row"><button class="btn" id="ck">Provjeri</button></p>`;
+ const bs=[...c.el.querySelectorAll('.tog button')];bs.forEach(b=>b.onclick=()=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!='true'));
+ $('#ck').onclick=()=>{let ok=0;bs.forEach(b=>{const g=(b.getAttribute('aria-pressed')=='true')==yes.includes(b.textContent);if(g)ok++;b.className=g?'ok':'no';b.disabled=true});const k=$('#ck');k.textContent='Vidi rezultat';k.onclick=()=>finish(c,Math.round(ok/12*100),`Točno ${ok} od 12.`,`<p>U pjesmi su: ${yes.join(', ')}.</p>`)}}
+// stranice
+const ART={l10:`<svg viewBox="0 0 400 300" aria-hidden="true"><path d="M40 300q0-70 160-70t160 70z" fill="#00573a"/><path d="M150 20h84v70h70v84h-70v70h-84v-70H80V90h70z" fill="#1fd68a"/><path d="M234 20v70h70v84h-70v70h-40q30-110 0-224z" fill="#10b873"/><path d="M164 34h56v70h70v56h-70v70h-56v-70H94v-56h70z" fill="none" stroke="#d9ffee" stroke-width="5"/><g><path d="M258 196h62v-14h-62z" fill="#fff"/><path d="M252 208q0-12 12-12h50q12 0 12 12v76q0 12-12 12h-50q-12 0-12-12z" fill="#8f2436"/><path d="M304 196h10q12 0 12 12v76q0 12-12 12h-14q8-40 4-100z" fill="#6e1526"/><rect x="252" y="222" width="74" height="44" fill="#fff"/><text x="289" y="250" text-anchor="middle" font-size="18" font-weight="800" fill="#8f2436">jarabe</text></g><g transform="rotate(-24 110 262)"><rect x="66" y="246" width="92" height="34" rx="17" fill="#fff"/><path d="M112 246h29a17 17 0 0 1 0 34h-29z" fill="#e5233b"/></g></svg>`,
+l11:`<svg viewBox="0 0 400 300" aria-hidden="true"><path d="M0 300V250q200-46 400 0v50z" fill="#dba900"/><path d="M150 300l34-60h32l34 60z" fill="#2b2b30"/><path d="M198 250h5l2 16h-9zM195 276h11l2 18h-15z" fill="#fff"/><g transform="rotate(-14 210 130)"><path d="M196 120 120 40h30l112 78z" fill="#c9ced6"/><path d="M70 128 40 72h24l48 52z" fill="#e5233b"/><path d="M56 138q4-24 60-24h190q54 4 64 24-10 22-64 24H110q-54-4-54-24z" fill="#fff"/><path d="M56 138q60 10 314 0-10 22-64 24H110q-54-4-54-24z" fill="#dfe3ea"/><path d="M326 120q24 4 34 12h-30z" fill="#2f6fed"/><g fill="#2f6fed">${[0,1,2,3,4,5,6].map(i=>`<rect x="${130+i*26}" y="122" width="12" height="13" rx="5"/>`).join('')}</g><path d="m226 146-78 92h32l108-92z" fill="#aab2bf"/></g><g><path d="M304 196v-26h40v26" fill="none" stroke="#16161a" stroke-width="7"/><rect x="284" y="194" width="80" height="88" rx="10" fill="#e5233b"/><path d="M340 194h14q10 0 10 10v68q0 10-10 10h-14z" fill="#b5132a"/><rect x="298" y="212" width="36" height="22" rx="3" fill="#fff"/><circle cx="302" cy="286" r="7" fill="#16161a"/><circle cx="346" cy="286" r="7" fill="#16161a"/></g></svg>`};
+const lp=l=>{let t=0,d=0;for(const s of l.secs){t+=s.g.length;d+=prog(s)}return[d,t]};
+function home(){document.body.dataset.l='';app.innerHTML=`<div class="doors">${Object.entries(L).map(([k,l])=>{const[d,t]=lp(l);return`<a class="door ${k}" href="#${k}"><span class="txt"><span class="num">Lekcija ${l.n}</span><strong>${l.es}</strong><span>${l.hr}</span><span class="pg"><i style="width:${d/t*100}%"></i></span><span>Odigrano ${d} od ${t} igara</span></span>${ART[k]}</a>`}).join('')}</div>`}
+function lesson(k){const l=L[k],e=(S.err[k]||[]).length;document.body.dataset.l=k;app.innerHTML=`<header class="hero"><div class="wrap"><div><p><a href="#inicio">Obje lekcije</a></p><h1>${l.es}</h1><p>Lekcija ${l.n}. ${l.hr}.</p></div>${ART[k]}</div></header><main class="wrap"><div class="secs">${l.secs.map(s=>{const d=prog(s);return`<a href="#${k}-${s.id}" class="${s.test?'tst':''}"><strong>${s.es}</strong><span>${s.hr}</span><span class="pg"><i style="width:${d/s.g.length*100}%"></i></span><small>${s.test?(S.best[k+'-test-test']!=null?'Najbolje: '+S.best[k+'-test-test']+' %':'Još nije riješeno'):`${d} od ${s.g.length} igara`}</small></a>`}).join('')}<a href="#${k}-greske" class="err"><strong>Moje greške</strong><span>Sve što je bilo krivo skuplja se ovdje</span><small>${e?`Za ponoviti: ${e}`:'Trenutno prazno'}</small></a></div></main>`}
+function section(s){const k=s.k,l=L[k];document.body.dataset.l=k;const tile=g=>`<a href="#${gid(s,g)}"><strong>${g.n}</strong><span>${g.d}</span>${S.best[gid(s,g)]!=null?starS(stars(S.best[gid(s,g)])):'<em>Novo</em>'}</a>`,a=s.g.filter(g=>g.voc),b=s.g.filter(g=>!g.voc);
+ app.innerHTML=`<header class="hero sm"><div class="wrap"><div><p><a href="#${k}">Lekcija ${l.n}</a></p><h1>${s.es}</h1><p>${s.hr}</p></div></div></header><main class="wrap">${a.length?`<h2>Riječi i fraze</h2><div class="games">${a.map(tile).join('')}</div>`:''}<h2>${a.length?'Gramatika i razgovor':'Test'}</h2><div class="games">${b.map(tile).join('')}</div>${s.note?`<h2>Podsjetnik</h2><div class="note">${s.note}</div>`:''}${s.voc.length?`<h2>Sve riječi (${s.voc.length})</h2><ul class="voc">${s.voc.map(v=>`<li>${sayB(v.es)}<b>${v.es}</b><span>${v.hr}</span></li>`).join('')}</ul>`:''}</main>`}
+function game(s,g){document.body.dataset.l=s.k;const back=s.test?s.k:s.k+'-'+s.id;app.innerHTML=`<header class="hero xs"><div class="wrap"><a href="#${back}" class="x" aria-label="Zatvori igru">✕</a><h1>${g.n}</h1></div></header><main class="wrap play" id="pl"></main>`;
+ const c={el:$('#pl'),id:gid(s,g),lesson:s.k,back,restart:()=>{stop();stop=()=>{};start()}};
+ function start(){if(g.t=='cards')cards(c,s);else if(g.t=='memory')memory(c,s);else if(g.t=='rain')rain(c,s);else if(g.t=='dlg')dlg(c,s,g);else if(g.t=='song')song(c);else run(c,items(s,g),{test:g.t=='test',scale:g.scale})}start()}
+function errs(k){document.body.dataset.l=k;app.innerHTML=`<header class="hero xs"><div class="wrap"><a href="#${k}" class="x" aria-label="Zatvori">✕</a><h1>Moje greške, lekcija ${L[k].n}</h1></div></header><main class="wrap play" id="pl"></main>`;const e=S.err[k]||[];if(!e.length){$('#pl').innerHTML=`<div class="end"><h2>Nema grešaka</h2><p>Kad u igri nešto pogriješiš, pojavit će se ovdje za ponavljanje.</p><a class="btn" href="#${k}">Natrag na lekciju</a></div>`;return}
+ run({el:$('#pl'),id:null,lesson:k,back:k,restart:()=>route()},sh(e).slice(0,15),{errs:1})}
+function route(){stop();stop=()=>{};try{speechSynthesis.cancel()}catch{}const h=location.hash.slice(1).split('-'),l=L[h[0]];if(!l)home();else if(!h[1])lesson(h[0]);else if(h[1]=='greske')errs(h[0]);else{const s=l.secs.find(x=>x.id==h[1]);if(!s)lesson(h[0]);else{const g=h[2]&&s.g.find(x=>x.id==h[2]);g?game(s,g):section(s)}}
+ scrollTo(0,0)}
+const sb=$('#snd'),ss=()=>{sb.textContent=S.snd?'Izgovor uključen':'Izgovor isključen';sb.setAttribute('aria-pressed',S.snd)};ss();sb.onclick=()=>{S.snd=!S.snd;save();ss();if(!S.snd)try{speechSynthesis.cancel()}catch{}};
+addEventListener('hashchange',route);route();
+
+}</script></body></html>
