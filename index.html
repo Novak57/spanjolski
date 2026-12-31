@@ -56,20 +56,14 @@ button.ok,.opts>button.ok:not(.btn),input.ok,.line.ok{background:var(--okb)!impo
 [data-l=l16]{--hero:#5b21b6;--on:#fff;--btn:light-dark(#5b21b6,#c4a8ff);--bon:light-dark(#fff,#1b0a3a);--card:light-dark(#efe8ff,#251b3a)}.door.l16{background:#5b21b6;color:#fff}
 [data-l=plan]{--hero:#0f766e;--on:#fff;--btn:light-dark(#0f766e,#5fd3c6);--bon:light-dark(#fff,#04201d);--card:light-dark(#e2f4f1,#16302d)}.door.plan{background:#0f766e;color:#fff}
 .hero .num{font-size:18px;font-weight:700;margin:4px 0 2px;opacity:.9}
-.jump{position:sticky;top:0;z-index:5;background:var(--bg);padding-block:12px!important;border-bottom:1px solid var(--line)}.jump a{display:inline-flex;align-items:center;min-height:44px;padding:4px 14px;border:2px solid var(--line);border-radius:22px;text-decoration:none;font-size:15px}.jump a.on{background:var(--btn);border-color:var(--btn);color:var(--bon)}
-.lsn{max-width:860px!important}.ls{scroll-margin-top:84px;padding-bottom:8px}.ls>h2{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.min{display:inline-block;font-size:14px;font-weight:700;padding:3px 10px;border-radius:12px;background:var(--card);color:var(--ink)}
 .hint{color:var(--mut)}
 .ph{list-style:none;margin:0;padding:0;display:grid;gap:8px}.ph li{display:flex;align-items:center;gap:8px;background:var(--card);border-radius:14px;padding:10px 14px 10px 6px}.ph strong{display:block;font-size:20px;line-height:1.25}.ph span{color:var(--mut)}
 .dl{border:2px solid var(--line);border-radius:20px;padding:16px;margin-bottom:18px;display:grid;gap:10px}.dl header h3{font-size:22px}.dl header p{color:var(--mut);margin:4px 0 8px}.dl .acts{margin:0}
 .bub{display:flex;align-items:flex-start;gap:8px;max-width:88%;background:var(--card);border-radius:4px 18px 18px 18px;padding:8px 6px 8px 14px}.bub.me{justify-self:end;background:light-dark(#fff1e0,#3a2a17);border:2px solid light-dark(#e3a35f,#9c6a2f);border-radius:18px 4px 18px 18px}.bub>div{flex:1}.bub .who{display:none}.bub .es{display:block;font-weight:700;font-size:18px;line-height:1.3}.bub .tr{display:block;color:var(--mut);font-style:italic;font-size:15px}.notr .tr{visibility:hidden;height:0;display:block;overflow:hidden}
 .bub{position:relative}.bub .who{display:block;position:absolute;top:-9px;left:12px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;background:var(--bg);padding:0 6px;color:var(--mut);font-weight:700}.bub.me .who{left:auto;right:12px}.bub{margin-top:8px}
 .nar{text-align:center;color:var(--mut);font-weight:700;margin:6px 0 0}.nar small{display:block;font-weight:400}
-.ex{margin:0;padding-left:28px;display:grid;gap:10px;font-size:18px;line-height:1.9}.ex small{display:block;color:var(--mut);font-size:14px;line-height:1.3}
-input.gap{font:inherit;font-size:17px;min-width:5ch;max-width:100%;padding:2px 8px;border:0;border-bottom:3px solid var(--btn);border-radius:6px 6px 0 0;background:var(--card);color:var(--ink)}
 .acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 8px}.acts .btn{min-height:46px;padding:6px 18px}.res{font-weight:700}
-.exw{margin-top:22px;padding-top:6px;border-top:1px solid var(--line)}.exw h3{font-size:20px;margin:12px 0 2px}.exw .hint{margin:0 0 10px}
 .gnote h3{font-size:18px;margin:16px 0 6px}.gnote h3:first-child{margin-top:0}
-.roles{padding-left:26px;display:grid;gap:14px}.roles p{margin:0 0 6px;font-weight:700}.roles textarea{width:100%;font:inherit;font-size:17px;padding:10px 12px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);resize:vertical}
 .voc li{grid-template-columns:44px 1fr 1fr}.voc b{font-weight:600}
 .key{background:var(--card);border-radius:16px;padding:12px 18px}.key summary{cursor:pointer;font-weight:800;min-height:36px;display:flex;align-items:center}.key h3{font-size:18px;margin:16px 0 4px}.key ol{margin:0;padding-left:24px}.key b{color:var(--ok)}
 .hard{padding-left:26px;display:grid;gap:10px}.hard li{display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:var(--card);border-radius:14px;padding:8px 12px}.hard li>span{flex:1 1 220px;font-size:18px}.hard strong{flex-basis:100%;font-size:20px}.hard .btn{min-height:44px;padding:4px 14px}
@@ -77,8 +71,28 @@ input.gap{font:inherit;font-size:17px;min-width:5ch;max-width:100%;padding:2px 8
 .plist{list-style:none;padding:0;display:grid;gap:14px;margin:16px 0}.plist>li{background:var(--card);border-radius:18px;padding:16px 18px}.plist>li.done{opacity:.6}.ph1{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.ph1 .min{background:var(--bg)}.day{display:block;font-size:14px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--btn)}.ph1 strong{font-size:21px;line-height:1.2}
 .plist ul{list-style:none;padding:0;margin:10px 0}.plist ul li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:6px 0}.plist ul li a{font-weight:600}.plist ul li span{color:var(--mut);white-space:nowrap}.plist .tot{font-weight:800;border:0}.plist .tot span{color:var(--ink)}
 .chk{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:700;cursor:pointer}.chk input{width:24px;height:24px;accent-color:var(--btn)}
-@media(max-width:600px){.bub{max-width:96%}.voc li{grid-template-columns:44px 1fr}.ex{font-size:17px}}
+@media(max-width:600px){.bub{max-width:96%}.voc li{grid-template-columns:44px 1fr}}
 .doors{grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr))}.door strong{font-size:clamp(32px,4.2vw,50px);overflow-wrap:anywhere}
+
+.jump{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}.jump .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:10px;scrollbar-width:none}.jump button{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:4px 14px 4px 6px;border:0;border-radius:22px;background:var(--card);font-size:15px;font-weight:600}.jump button b{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--bg);font-size:13px}.jump button.on{background:var(--btn);color:var(--bon)}.jump button.on b{background:var(--bon);color:var(--btn)}.jump a{flex:none}
+.gram .jump,.wrap.jump{position:static;background:none;border:0;backdrop-filter:none}
+.lsn{max-width:860px!important;display:grid;gap:22px}
+.ls{scroll-margin-top:calc(var(--navh,64px) + 12px);background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:20px clamp(16px,3vw,28px) 22px}
+.sh{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px}.sh h2{margin:0;font-size:clamp(22px,3vw,28px)}.stepn{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--btn);color:var(--bon);font-weight:800;flex:none}.sh .min{margin-left:auto}
+.ls>.hint{margin:0 0 16px}
+.exb{display:grid;gap:4px}
+.bank{position:sticky;top:calc(var(--navh,64px) + 6px);z-index:3;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px;border-radius:16px;background:var(--card);box-shadow:0 6px 18px -12px #0008;margin-bottom:6px}.bl{width:100%;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:4px 14px;border:2px solid var(--btn);border-radius:12px;background:var(--bg);font-weight:700;font-size:17px;line-height:1.2;text-align:left}.chip i{font-style:normal;font-size:13px;color:var(--mut);font-weight:600}.chip:hover:not(:disabled){background:var(--btn);color:var(--bon)}.chip:disabled{opacity:.28;border-style:dashed;cursor:default}
+.ex{list-style:none;counter-reset:n;margin:0;padding:0;display:grid}.ex li{counter-increment:n;position:relative;padding:12px 4px 12px 40px;border-bottom:1px solid var(--line);font-size:18px;line-height:2.1}.ex li:last-child{border:0}.ex li::before{content:counter(n);position:absolute;left:4px;top:15px;width:26px;height:26px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-size:13px;font-weight:700;line-height:1;color:var(--mut)}.ex small{display:block;color:var(--mut);font-size:14px;line-height:1.3}
+.gap{display:inline-flex;align-items:center;vertical-align:middle;min-width:4.6em;min-height:36px;margin:0 3px;padding:0 12px;border:2px dashed var(--line);border-radius:10px;background:none;font-weight:700;font-size:17px;line-height:1.2;text-align:left}.gap.act{border:2px solid var(--btn);background:var(--card);box-shadow:0 0 0 3px color-mix(in srgb,var(--btn) 25%,transparent)}.gap[data-v]{border-style:solid;border-color:var(--btn);background:var(--card)}.gap.ok{background:var(--okb)!important;border-color:var(--ok)!important}.gap.no{background:var(--nob)!important;border-color:var(--no)!important}
+.exh{font-size:20px;margin:24px 0 10px}
+.exd{border:1px solid var(--line);border-radius:16px;margin-bottom:12px;overflow:clip}.exd summary{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;cursor:pointer;padding:14px 16px;background:var(--card);list-style:none}.exd summary::-webkit-details-marker{display:none}.exd summary::after{content:"▾";margin-left:auto;color:var(--mut)}.exd[open] summary::after{content:"▴"}.exd summary strong{font-size:18px}.exn{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--btn)}.exd small{color:var(--mut)}.exd>.hint{margin:12px 16px 4px}.exd .exb{padding:4px 16px 8px}.exd .bank{top:calc(var(--navh,64px) + 6px)}
+.gnote{border-radius:16px}
+.roles{list-style:none;padding:0;margin:0;display:grid;gap:12px}.roles li{display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:var(--card);border-radius:16px;padding:14px 16px}.roles p{flex-basis:100%;margin:0;font-weight:700;font-size:18px}.roles .model{flex:1 1 260px;font-size:18px;color:var(--ok)}.roles .btn{min-height:44px;padding:4px 16px}
+.dl{border:0;background:var(--card);padding:16px}.dl .bub{background:var(--bg)}.dl .bub.me{background:light-dark(#fff1e0,#3a2a17)}.ph li{background:var(--card)}
+.plist{grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));align-items:start}
+@media(max-width:600px){.ls{border-radius:18px}.ex li{font-size:17px;padding-left:36px}.chip{font-size:16px}}
+.wrap.jump button{padding:4px 14px}
 </style></head><body><nav class="top"><a href="#inicio">Španjolski</a><button id="snd"></button></nav><div id="app"></div><script>{
 // Lekcije. Format vježbi: rečenica s [odgovor] ili [odgovor;drugi točan oblik]. "#" na kraju retka = napomena.
 const L={
@@ -133,26 +147,26 @@ gram:`<h3>Me duele / me duelen</h3><p><b>Doler</b> (boljeti) radi kao <i>me gust
 <h3>Nepravilni prezent</h3><p>Samoglasnik se mijenja svugdje <b>osim</b> kod nosotros i vosotros: qu<b>ie</b>ro, p<b>ue</b>do, p<b>i</b>do, me s<b>ie</b>nto · queremos, podemos, pedimos. Posebno „yo”: ten<b>g</b>o, ha<b>g</b>o, di<b>g</b>o, voy, estoy.</p>
 <h3>Estar + gerundio = upravo sada</h3><table><tr><td>-ar<td>-<b>ando</b><td>trabajar → trabajando<tr><td>-er / -ir<td>-<b>iendo</b><td>comer → comiendo, vivir → viviendo<tr><td>nepravilni<td><td>dormir → d<b>u</b>rmiendo, pedir → p<b>i</b>diendo, decir → d<b>i</b>ciendo, leer → le<b>y</b>endo, ir → <b>y</b>endo</table><p>Estoy trabajando = upravo radim. Trabajo = radim (općenito).</p>`,
 ex:[
-{es:'¿Duele o duelen?',hr:'Upiši me/te/le… + duele ili duelen',x:`(A mí) [me duele] la cabeza.
+{es:'¿Duele o duelen?',hr:'Ubaci me/te/le… + duele ili duelen',x:`(A mí) [me duele] la cabeza.
 (A ti) [te duelen] los oídos.
 (A él) [le duele] la espalda.
 (A nosotros) [nos duelen] las muelas.
 A María [le duele] el estómago.
 A mis padres [les duelen] las piernas.`},
-{es:'Hoy estoy enferma',hr:'Upiši glagol u prezentu',x:`Hoy yo (sentirse) [me siento] mal.
+{es:'Hoy estoy enferma',hr:'Ubaci glagol u prezentu',x:`Hoy yo (sentirse) [me siento] mal.
 (Tener, yo) [Tengo] fiebre.
 Me (doler) [duele] la garganta.
 (Querer, yo) [Quiero] ir al médico.
 Por eso (pedir, yo) [pido] cita por teléfono.
 El médico (decir) [dice] que tengo gripe.
 Por la tarde (poder, yo) [puedo] descansar en casa.`},
-{es:'Estar + gerundio',hr:'Upiši gerundij',x:`Ahora yo estoy (cantar) [cantando].
+{es:'Estar + gerundio',hr:'Ubaci gerundij',x:`Ahora yo estoy (cantar) [cantando].
 Ella está (comer) [comiendo].
 ¿Qué estás (hacer) [haciendo]?
 El bebé está (dormir) [durmiendo].
 Él está (pedir) [pidiendo] perdón.
 Estamos (leer) [leyendo] la receta.`},
-{es:'¿Presente o gerundio?',hr:'Upiši glagol u zagradi: navika = prezent, sada = estar + gerundij',x:`Ahora yo (cantar) [estoy cantando] con Enrique.
+{es:'¿Presente o gerundio?',hr:'Ubaci glagol u zagradi: navika = prezent, sada = estar + gerundij',x:`Ahora yo (cantar) [estoy cantando] con Enrique.
 Todos los días ella (escuchar) [escucha] música.
 Chssst, el bebé (dormir) [está durmiendo].
 Los sábados nosotros (bailar) [bailamos].
@@ -244,26 +258,26 @@ gram:`<h3>Pretérito perfecto = haber + participio</h3><table><tr><td>yo<td><b>h
 <h3>Nepravilni participi</h3><table><tr><td>hacer → <b>hecho</b><td>decir → <b>dicho</b><td>escribir → <b>escrito</b><tr><td>ver → <b>visto</b><td>poner → <b>puesto</b><td>volver → <b>vuelto</b><tr><td>abrir → <b>abierto</b><td>romper → <b>roto</b><td>leer → <b>leído</b></table>
 <h3>Kada se koristi</h3><table><tr><td><b>Razdoblje još traje</b><td>hoy, esta mañana, esta semana, este año<tr><td><b>Iskustvo</b><td>alguna vez, nunca, muchas veces<tr><td><b>Do sada</b><td>ya, todavía no, hasta ahora</table><p>Uz <b>ayer</b>, <b>el año pasado</b>, <b>en 2019</b> ne ide perfekt. Nunca he comido paella = <b>No</b> he comido <b>nunca</b> paella.</p>`,
 ex:[
-{es:'Haber',hr:'Upiši he, has, ha, hemos, habéis ili han',x:`Yo [he] comido paella.
+{es:'Haber',hr:'Ubaci he, has, ha, hemos, habéis ili han',x:`Yo [he] comido paella.
 Tú [has] trabajado hoy.
 Ella [ha] llegado tarde.
 Nosotros [hemos] vivido en Zagreb.
 Vosotros [habéis] escrito el mensaje.
 Ellos [han] visto la película.
 ¿Usted [ha] comido ya?`},
-{es:'Pretérito perfecto',hr:'Upiši glagol u perfektu',x:`Hoy mi hermana y yo (cocinar) [hemos cocinado] la cena.
+{es:'Pretérito perfecto',hr:'Ubaci glagol u perfektu',x:`Hoy mi hermana y yo (cocinar) [hemos cocinado] la cena.
 Esta semana mis padres (ir) [han ido] al campo.
 Esta tarde (yo, terminar) [he terminado] el libro.
 ¿(Tú, estar) [Has estado] alguna vez en Portugal?
 Este año (nosotros, viajar) [hemos viajado] a Francia.
 ¿Ya (tú, comer) [has comido]?`},
-{es:'Participios irregulares',hr:'Upiši participio',x:`Hoy he (hacer) [hecho] la maleta.
+{es:'Participios irregulares',hr:'Ubaci participio',x:`Hoy he (hacer) [hecho] la maleta.
 Hemos (volver) [vuelto] tarde.
 ¿Has (abrir) [abierto] la ventana?
 Ella ha (escribir) [escrito] un correo.
 He (ver) [visto] la catedral.
 Todavía no he (decir) [dicho] nada.`},
-{es:'Ya, todavía no, nunca',hr:'Upiši riječ prema hrvatskoj napomeni',x:`¿Has viajado [alguna vez] en avión? (ikad)
+{es:'Ya, todavía no, nunca',hr:'Ubaci riječ prema hrvatskoj napomeni',x:`¿Has viajado [alguna vez] en avión? (ikad)
 [Ya] he facturado la maleta. (već)
 [Todavía no] hemos llegado al hotel. (još ne)
 [Nunca] he estado en Japón. (nikad)
@@ -360,7 +374,7 @@ gram:`<h3>Hace, hay, está</h3><table><tr><td><b>hace</b> + imenica<td>hace calo
 <h3>Boje se slažu s imenicom</h3><table><tr><td>-o → -a, -os, -as<td>un abrigo negr<b>o</b>, una falda negr<b>a</b>, unos zapatos negr<b>os</b><tr><td>-e i suglasnik: samo množina<td>una camisa verde → camisas verd<b>es</b>; azul → azul<b>es</b>; gris → gris<b>es</b>; marrón → marron<b>es</b><tr><td>ne mijenjaju se<td>rosa, naranja, lila, beige: unas camisetas rosa<tr><td>claro / oscuro<td>una camisa azul claro (ostaje u jednini)</table><p>Boja ide <b>iza</b> imenice: una falda roja.</p>
 <h3>Me gusta, me queda, me lo llevo</h3><table><tr><td>jednina<td>me gust<b>a</b> la chaqueta · me qued<b>a</b> grande<tr><td>množina<td>me gust<b>an</b> los zapatos · me qued<b>an</b> pequeños<tr><td>uzimam ga / je / ih<td>me <b>lo</b> llevo (el abrigo) · me <b>la</b> llevo (la camisa) · me <b>los</b> llevo (los vaqueros) · me <b>las</b> llevo (las botas)</table><p>la talla = veličina odjeće · el número = broj obuće (¿Qué número calza? – Calzo el 39).</p>`,
 ex:[
-{es:'¿Hace, hay o está?',hr:'Iz lekcije: upiši hace, hay ili está',x:`[Hace] calor.
+{es:'¿Hace, hay o está?',hr:'Iz lekcije: ubaci hace, hay ili está',x:`[Hace] calor.
 [Hay] niebla.
 [Está] nublado.
 [Hace] viento.
@@ -368,7 +382,7 @@ ex:[
 [Hace] buen tiempo.
 [Está] despejado.
 [Hace] mucho sol.`},
-{es:'Presente, ir a o perfecto',hr:'Iz lekcije: upiši glagol prema oznaci vremena',x:`Ahora (llover) [llueve].
+{es:'Presente, ir a o perfecto',hr:'Iz lekcije: ubaci glagol prema oznaci vremena',x:`Ahora (llover) [llueve].
 Esta mañana (llover) [ha llovido] mucho.
 Mañana (nevar) [va a nevar] en la montaña.
 Esta semana (hacer) [ha hecho] buen tiempo.
@@ -376,7 +390,7 @@ El sábado (hacer) [va a hacer] calor.
 Este invierno (nevar) [ha nevado] mucho.
 Ahora mismo (hacer) [hace] viento.
 Mañana (haber) [va a haber] tormenta.`},
-{es:'Colores y concordancia',hr:'Iz lekcije: upiši pravilan oblik boje',x:`una camisa (blanco) [blanca]
+{es:'Colores y concordancia',hr:'Iz lekcije: ubaci pravilan oblik boje',x:`una camisa (blanco) [blanca]
 unos pantalones (gris) [grises]
 unas botas (marrón) [marrones]
 un jersey (verde) [verde]
@@ -384,7 +398,7 @@ una falda (azul) [azul]
 unos calcetines (rojo) [rojos]
 una chaqueta (negro) [negra]
 unos zapatos (amarillo) [amarillos]`},
-{es:'Llevar, ponerse, gustar, quedar',hr:'Iz lekcije: upiši pravilan oblik glagola',x:`Hoy (yo, llevar) [llevo] una camisa blanca.
+{es:'Llevar, ponerse, gustar, quedar',hr:'Iz lekcije: ubaci pravilan oblik glagola',x:`Hoy (yo, llevar) [llevo] una camisa blanca.
 Por la mañana (yo, ponerse) [me pongo] el abrigo.
 ¿Qué (tú, llevar) [llevas] puesto?
 Me (gustar) [gusta] la chaqueta azul.
@@ -392,13 +406,13 @@ No me (gustar) [gustan] los zapatos negros.
 Esta camisa me (quedar) [queda] grande.
 A ella los pantalones le (quedar) [quedan] muy bien.
 A mí me (encantar) [encantan] las botas.`},
-{es:'Suelo, voy a, tengo que o he',hr:'Iz lekcije: upiši oblik prema napomeni u zagradi',x:`En invierno (yo, llevar) [suelo llevar] un abrigo grueso. (navika)
+{es:'Suelo, voy a, tengo que o he',hr:'Iz lekcije: ubaci oblik prema napomeni u zagradi',x:`En invierno (yo, llevar) [suelo llevar] un abrigo grueso. (navika)
 Mañana va a nevar: (yo, llevar) [voy a llevar] botas. (plan)
 Hoy ha llovido y (yo, llevar) [he llevado] el paraguas. (danas)
 En primavera (ellos, llevar) [suelen llevar] chaqueta. (navika)
 El sábado (nosotros, comprar) [vamos a comprar] ropa de verano. (plan)
 Va a llover: (tú, llevar) [tienes que llevar] el impermeable. (obveza)`},
-{es:'Corrige el error',hr:'Iz lekcije: napiši ispravnu rečenicu',x:`Hoy es calor. → [Hoy hace calor.]
+{es:'Corrige el error',hr:'Iz lekcije: ubaci ispravnu rečenicu',x:`Hoy es calor. → [Hoy hace calor.]
 Hay sol hoy. → [Hace sol hoy.;Hoy hace sol.]
 Mañana va a llueve. → [Mañana va a llover.]
 Ha llovió esta mañana. → [Ha llovido esta mañana.;Esta mañana ha llovido.]
@@ -491,7 +505,7 @@ gram:`<h3>Više, manje, jednako</h3><p>Hrvatski mijenja pridjev (visok → viši
 <h3>Nepravilni oblici</h3><table><tr><td>bueno / bien → <b>mejor</b><td>Mi pizza es mejor que la tuya. (nikad „más bueno”)<tr><td>malo / mal → <b>peor</b><td>Este hotel es peor que el otro.<tr><td>stariji (osobe) → <b>mayor</b><td>Mi hermana es mayor que yo.<tr><td>mlađi (osobe) → <b>menor</b><td>Mi hermano es menor que yo.<tr><td>veličina → <b>más grande / más pequeño</b><td>Madrid es más grande que Valencia.</table><p>Nikad „más mejor” ni „más peor”.</p>
 <h3>Superlativ</h3><table><tr><td><b>el / la</b> + más + pridjev + <b>de</b><td>Es el chico más alto <b>de</b> la clase. (de, ne en)<tr><td><b>el / la mejor, peor, mayor, menor</b><td>Es el mejor restaurante de la ciudad.<tr><td><b>muy</b> + pridjev<td>muy interesante<tr><td>pridjev + <b>-ísimo</b><td>alto → altísimo · caro → carísimo · rico → riquísimo · largo → larguísimo · fácil → facilísimo</table>`,
 ex:[
-{es:'Elige',hr:'Iz lekcije: upiši pravu riječ (ponuđeno u zagradi)',x:`Mi casa es (más / tan) [tan] grande como la tuya.
+{es:'Elige',hr:'Iz lekcije: ubaci pravu riječ (ponuđeno u zagradi)',x:`Mi casa es (más / tan) [tan] grande como la tuya.
 El tren es (más / tan) [más] rápido que el autobús.
 Tengo (tantos / tan) [tantos] libros como tú.
 Esta mesa es (menos / tan) [menos] cara que aquella.
@@ -499,30 +513,30 @@ Hoy hace (tan / tanto) [tanto] frío como ayer. #frío je imenica, zato tanto
 Ella canta (más / tan) [más] bien que yo.
 Mi hermano es (mejor / más bueno) [mejor] que yo en matemáticas.
 Eres (tan / tanto) [tan] simpática como tu madre.`},
-{es:'Compara',hr:'Iz lekcije: upiši más / menos / tan / tantos i que / como',x:`Pedro mide 1,85 m, Luis 1,75 m. Pedro es [más] alto [que] Luis.
+{es:'Compara',hr:'Iz lekcije: ubaci más / menos / tan / tantos i que / como',x:`Pedro mide 1,85 m, Luis 1,75 m. Pedro es [más] alto [que] Luis.
 Madrid tiene 3 millones, Zagreb 0,8. Zagreb tiene [menos] habitantes [que] Madrid.
 Ana tiene 25 años, Eva también. Ana es [tan] joven [como] Eva.
 La moto cuesta 5.000 €, el coche 20.000 €. La moto es [menos] cara [que] el coche.
 Ana tiene 3 gatos, Eva tiene 3 gatos. Ana tiene [tantos] gatos [como] Eva.`},
-{es:'Irregulares',hr:'Iz lekcije: upiši mejor, peor, mayor, menor, más grande ili más pequeño',x:`Mi pizza es [mejor] que la tuya. (okus)
+{es:'Irregulares',hr:'Iz lekcije: ubaci mejor, peor, mayor, menor, más grande ili más pequeño',x:`Mi pizza es [mejor] que la tuya. (okus)
 Tengo 40 años y mi hermana 36: yo soy [mayor] que ella.
 Madrid es [más grande] que Toledo. (veličina)
 Este hotel es [peor] que el otro: la habitación está sucia.
 Mi hermano tiene 12 años, yo 15: él es [menor] que yo.
 Mi piso es [más pequeño] que el tuyo: solo tiene 30 metros.`},
-{es:'-ísimo',hr:'Iz lekcije: napiši oblik na -ísimo',x:`alto → [altísimo]
+{es:'-ísimo',hr:'Iz lekcije: ubaci oblik na -ísimo',x:`alto → [altísimo]
 bueno → [buenísimo]
 rico → [riquísimo]
 largo → [larguísimo]
 fácil → [facilísimo]
 caro → [carísimo]`},
-{es:'Corrige',hr:'Iz lekcije: napiši ispravnu rečenicu',x:`Mi coche es más mejor que el tuyo. → [Mi coche es mejor que el tuyo.]
+{es:'Corrige',hr:'Iz lekcije: ubaci ispravnu rečenicu',x:`Mi coche es más mejor que el tuyo. → [Mi coche es mejor que el tuyo.]
 Ana es más alta de Luis. → [Ana es más alta que Luis.]
 Soy tan alta que mi hermana. → [Soy tan alta como mi hermana.]
 Es el chico más simpático en la clase. → [Es el chico más simpático de la clase.]
 Tengo más que cien libros. → [Tengo más de cien libros.]
 Tengo tan amigos como tú. → [Tengo tantos amigos como tú.]`},
-{es:'Traduce',hr:'Iz lekcije: prevedi na španjolski',x:`Moja sestra je starija od mene. → [Mi hermana es mayor que yo.]
+{es:'Traduce',hr:'Iz lekcije: ubaci španjolski prijevod',x:`Moja sestra je starija od mene. → [Mi hermana es mayor que yo.]
 Ovaj grad je veći od mog sela. → [Esta ciudad es más grande que mi pueblo.]
 Ovo je najbolja pizza u gradu. → [Es la mejor pizza de la ciudad.;Esta es la mejor pizza de la ciudad.]
 Danas je hladnije nego jučer. → [Hoy hace más frío que ayer.]
@@ -662,7 +676,7 @@ ART.plan=`<svg viewBox="0 0 400 300" aria-hidden="true"><rect x="70" y="50" widt
 
 const $=s=>document.querySelector(s),app=$('#app');
 let S={};try{const k=localStorage.getItem('esp1011kod'),o=k&&localStorage.getItem('esp1011:'+k);if(o){localStorage.setItem('esp1011',o);localStorage.removeItem('esp1011kod')}S=JSON.parse(localStorage.getItem('esp1011'))||{}}catch{}
-S.done=S.done||{};S.txt=S.txt||{};if(S.snd===undefined)S.snd=true;delete S.best;delete S.err;
+S.done=S.done||{};delete S.txt;if(S.snd===undefined)S.snd=true;delete S.best;delete S.err;
 const save=()=>{try{localStorage.setItem('esp1011',JSON.stringify(S))}catch{}};save();
 const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 const RM=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -677,20 +691,27 @@ function sayAll(ts){if(!S.snd||!('speechSynthesis'in window))return;try{speechSy
 const sayB=t=>S.snd&&'speechSynthesis'in window?`<button class="spk" data-say="${esc(t)}" aria-label="Poslušaj">${spk}</button>`:'';
 document.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)say(b.dataset.say)});
 
-// provjera odgovora
-const norm=t=>t.toLowerCase().replace(/[¿?¡!.,;:"()]/g,'').replace(/\s+/g,' ').trim(),bare=t=>norm(t).normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-const gap=(a,id)=>{const w=Math.max(...a.split(';').map(x=>x.length));return`<input class="gap" data-a="${esc(a)}" aria-label="Praznina" autocomplete="off" autocapitalize="off" spellcheck="false" size="${Math.max(4,w+1)}" style="width:${Math.max(4,w+1.5)}ch">`};
-const fill=line=>esc(line).replace(/\[([^\]]+)\]/g,(m,a)=>gap(a.replace(/&quot;/g,'"').replace(/&amp;/g,'&')));
-const answers=line=>[...line.matchAll(/\[([^\]]+)\]/g)].map(m=>m[1].split(';')[0]);
+// vježbe s ponuđenim riječima
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const solved=line=>esc(line).replace(/\[([^\]]+)\]/g,(m,a)=>`<b>${a.split(';')[0]}</b>`);
+const fill=line=>esc(line).replace(/\[([^\]]+)\]/g,(m,a)=>`<button type="button" class="gap" data-a="${a}" aria-label="Prazno mjesto"></button>`);
 function exBlock(lines,id){const xs=lines.map(l=>{const h=l.match(/ #(.*)$/);return{t:l.replace(/ #.*$/,''),h:h&&h[1]}});
- return`<ol class="ex" id="${id}">${xs.map(x=>`<li>${fill(x.t)}${x.h?`<small>${esc(x.h)}</small>`:''}</li>`).join('')}</ol><div class="acts"><button class="btn" data-chk="${id}">Provjeri</button><button class="btn alt" data-sol="${id}">Pokaži rješenja</button><button class="btn alt" data-clr="${id}">Očisti</button><span class="res" id="${id}-r" aria-live="polite"></span></div>`}
-document.addEventListener('click',e=>{const c=e.target.closest('[data-chk],[data-sol],[data-clr]');if(!c)return;const id=c.dataset.chk||c.dataset.sol||c.dataset.clr,box=document.getElementById(id),ins=[...box.querySelectorAll('input')],r=document.getElementById(id+'-r');
- if(c.dataset.clr){ins.forEach(i=>{i.value='';i.className='gap';i.title=''});r.textContent='';return}
- if(c.dataset.sol){ins.forEach(i=>{i.value=i.dataset.a.split(';')[0];i.className='gap'});r.textContent='';return}
- let ok=0,acc=0;ins.forEach(i=>{const as=i.dataset.a.split(';'),v=i.value;let cl='no';if(as.some(a=>norm(a)==norm(v))){cl='ok';ok++}else if(v&&as.some(a=>bare(a)==bare(v))){cl='ok';ok++;acc++;i.title='Pazi na naglasak: '+as[0]}i.className='gap '+cl});
- r.textContent=`Točno ${ok} od ${ins.length}.`+(acc?` Pazi na naglaske (${acc}).`:'')+(ok==ins.length?' Bravo!':'')});
-document.addEventListener('keydown',e=>{if(e.key=='Enter'&&e.target.classList.contains('gap')){const all=[...e.target.closest('.ex').querySelectorAll('input')],i=all.indexOf(e.target);if(all[i+1])all[i+1].focus();else document.querySelector(`[data-chk="${e.target.closest('.ex').id}"]`).click()}});
+ const ws={};xs.forEach(x=>[...x.t.matchAll(/\[([^\]]+)\]/g)].forEach(m=>{const w=m[1].split(';')[0];ws[w]=(ws[w]||0)+1}));
+ const bank=shuf(Object.keys(ws)).map(w=>`<button type="button" class="chip" data-w="${esc(w)}" data-n="${ws[w]}">${esc(w)}${ws[w]>1?`<i>×${ws[w]}</i>`:''}</button>`).join('');
+ return`<div class="exb" id="${id}"><div class="bank" aria-label="Ponuđene riječi"><span class="bl">Ponuđeno</span>${bank}</div><ol class="ex">${xs.map(x=>`<li>${fill(x.t)}${x.h?`<small>${esc(x.h)}</small>`:''}</li>`).join('')}</ol><div class="acts"><button class="btn" data-chk="${id}">Provjeri</button><button class="btn alt" data-sol="${id}">Pokaži rješenja</button><button class="btn alt" data-clr="${id}">Kreni ispočetka</button><span class="res" id="${id}-r" aria-live="polite"></span></div></div>`}
+function setAct(box,g){box.querySelectorAll('.gap.act').forEach(x=>x.classList.remove('act'));g=g||[...box.querySelectorAll('.gap')].find(x=>!x.dataset.v);if(g)g.classList.add('act')}
+function chipCount(box,w,d){const c=[...box.querySelectorAll('.chip')].find(c=>c.dataset.w==w);if(!c)return;const n=+c.dataset.n+d;c.dataset.n=n;c.disabled=n<=0;const i=c.querySelector('i');if(i)i.textContent='×'+n;else if(n>1)c.insertAdjacentHTML('beforeend',`<i>×${n}</i>`);if(i&&n<=1)i.remove()}
+function setGap(box,g,w){if(g.dataset.v)chipCount(box,g.dataset.v,1);g.classList.remove('ok','no');if(w){g.dataset.v=w;g.textContent=w;chipCount(box,w,-1)}else{delete g.dataset.v;g.textContent=''}}
+document.addEventListener('click',e=>{const t=e.target.closest('.chip,.gap');if(!t)return;const box=t.closest('.exb');box.querySelector('.res').textContent='';
+ if(t.classList.contains('gap')){if(t.dataset.v)setGap(box,t,'');setAct(box,t);return}
+ let g=box.querySelector('.gap.act');if(!g||g.dataset.v)g=[...box.querySelectorAll('.gap')].find(x=>!x.dataset.v);if(!g)return;setGap(box,g,t.dataset.w);setAct(box);
+ if(!box.querySelector('.gap:not([data-v])'))box.querySelector('[data-chk]').focus({preventScroll:true})});
+document.addEventListener('click',e=>{const c=e.target.closest('[data-chk],[data-sol],[data-clr]');if(!c)return;const id=c.dataset.chk||c.dataset.sol||c.dataset.clr,box=document.getElementById(id),gs=[...box.querySelectorAll('.gap')],r=document.getElementById(id+'-r');
+ if(c.dataset.clr){gs.forEach(g=>setGap(box,g,''));setAct(box);r.textContent='';return}
+ if(c.dataset.sol){gs.forEach(g=>setGap(box,g,''));gs.forEach(g=>setGap(box,g,g.dataset.a.split(';')[0]));r.textContent='';return}
+ let ok=0;gs.forEach(g=>{const good=g.dataset.a.split(';').includes(g.dataset.v||'');if(good)ok++;g.classList.add(good?'ok':'no')});
+ r.textContent=`Točno ${ok} od ${gs.length}.`+(ok==gs.length?' Bravo!':' Klikni crvenu prazninu da je ispraviš.')});
+
 
 // dijalog
 function dialog(d,id){const who=l=>l[0]=='me'?'Ti':l[0]=='a'?d.a:l[3];
@@ -700,12 +721,15 @@ document.addEventListener('click',e=>{const a=e.target.closest('[data-all]');if(
  const h=e.target.closest('[data-hide]');if(h){const el=document.getElementById(h.dataset.hide),on=el.classList.toggle('notr');h.textContent=on?'Pokaži prijevod':'Sakrij prijevod';h.setAttribute('aria-pressed',on)}});
 
 const phr=(xs)=>`<ul class="ph">${xs.map(([es,hr])=>`<li>${sayB(es)}<div><strong>${es}</strong><span>${hr}</span></div></li>`).join('')}</ul>`;
-const roles=(rs,key)=>`<ol class="roles">${rs.map(([q],i)=>`<li><p>${q}</p><textarea data-k="${key}-${i}" rows="2" placeholder="Napiši ili reci naglas svoj odgovor…" aria-label="Tvoj odgovor">${esc(S.txt[key+'-'+i]||'')}</textarea></li>`).join('')}</ol><p class="hint">Prvo reci naglas, pa napiši. Primjer odgovora je u ključu na dnu.</p>`;
-document.addEventListener('input',e=>{const k=e.target.dataset.k;if(k){S.txt[k]=e.target.value;save()}});
+const roles=rs=>`<ol class="roles">${rs.map(([q,a])=>`<li><p>${q}</p><button class="btn alt" data-rev data-t="Pokaži primjer">Pokaži primjer</button><strong class="model" hidden>${a}</strong>${sayB(a)}</li>`).join('')}</ol>`;
 
 const SECS=[['fraze','Ključne fraze',5],['dijalozi','Dijalozi',8],['dopuni','Dopuni',5],['uloge','Tvoj red',4],['gramatika','Gramatika',8],['pasivno','Pasivni popis',0],['kljuc','Ključ',0]];
-const sec=(id,t,min,body,sub='')=>`<section id="${id}" class="ls"><h2>${t}${min?`<span class="min">${min} min</span>`:''}</h2>${sub?`<p class="hint">${sub}</p>`:''}${body}</section>`;
-const jump=(xs)=>`<nav class="wrap jump" aria-label="Dijelovi">${xs.map(([id,t])=>`<button data-go="${id}">${t}</button>`).join('')}</nav>`;
+let SN=0;
+const sec=(id,t,min,body,sub='')=>`<section id="${id}" class="ls"><header class="sh"><span class="stepn">${++SN}</span><h2>${t}</h2>${min?`<span class="min">${min} min</span>`:''}</header>${sub?`<p class="hint">${sub}</p>`:''}${body}</section>`;
+const jump=(xs)=>{SN=0;return`<nav class="jump" aria-label="Dijelovi"><div class="wrap">${xs.map(([id,t],i)=>`<button data-go="${id}"><b>${i+1}</b>${t}</button>`).join('')}</div></nav>`};
+function spy(){const nav=document.querySelector('.jump');if(!nav)return;document.documentElement.style.setProperty('--navh',nav.offsetHeight+'px');const bs=[...nav.querySelectorAll('button')];
+ const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){bs.forEach(b=>b.classList.toggle('on',b.dataset.go==e.target.id))}})},{rootMargin:'-30% 0px -60% 0px'});document.querySelectorAll('section.ls').forEach(x=>io.observe(x))}
+addEventListener('resize',()=>{const n=document.querySelector('.jump');if(n)document.documentElement.style.setProperty('--navh',n.offsetHeight+'px')});
 
 function lesson(k,go){const l=L[k];document.body.dataset.l=k;
  const key=`<details class="key"><summary>Otvori ključ s odgovorima</summary>
@@ -717,9 +741,9 @@ function lesson(k,go){const l=L[k];document.body.dataset.l=k;
  ${sec('fraze','Ključne fraze',5,phr(l.act),'Samo ovo učiš aktivno. Poslušaj, pa svaku frazu reci naglas 3 puta.')}
  ${sec('dijalozi','Dijalozi',8,l.dlg.map((d,i)=>dialog(d,k+'d'+i)).join(''),'Pročitaj naglas. Drugi put sakrij prijevod i probaj razumjeti bez njega. Ti si narančasti oblačić.')}
  ${sec('dopuni','Dopuni',5,exBlock(l.cloze,k+'-cl'),'Rečenice iz dijaloga. Probaj bez gledanja gore.')}
- ${sec('uloge','Tvoj red',4,roles(l.roles,k),'Dvije mini-uloge: odgovori svojim riječima, u 2 do 4 sekunde.')}
- ${sec('gramatika','Gramatika s ovog sata',8,`<div class="note gnote">${l.gram}</div>${l.ex.map((x,i)=>`<div class="exw"><h3>${x.es}</h3><p class="hint">${x.hr}</p>${exBlock(x.x.split('\n'),k+'-g'+i)}</div>`).join('')}`,'Kratko objašnjenje i vježbe iz lekcije. Napravi barem dvije vježbe.')}
- ${sec('pasivno','Pasivni popis',0,`<ul class="voc">${pairs(l.pas).map(([es,hr])=>`<li>${sayB(es)}<b>${es}</b><span>${hr}</span></li>`).join('')}</ul>`,'Bez vježbi. Samo pročitaj i prepoznaj, nedjeljom brzi sken.')}
+ ${sec('uloge','Tvoj red',4,roles(l.roles),'Dvije mini-uloge. Odgovori naglas svojim riječima, pa usporedi s primjerom.')}
+ ${sec('gramatika','Gramatika s ovog sata',8,`<div class="note gnote">${l.gram}</div><h3 class="exh">Vježbe</h3>${l.ex.map((x,i)=>`<details class="exd"${i<2?' open':''}><summary><span class="exn">Vježba ${i+1}</span><strong>${x.es}</strong><small>${x.x.split('\n').length} rečenica</small></summary><p class="hint">${x.hr}</p>${exBlock(x.x.split('\n'),k+'-g'+i)}</details>`).join('')}`,'Prvo pročitaj objašnjenje, pa riješi barem dvije vježbe. Ostale otvori klikom.')}
+ ${sec('pasivno','Pasivni popis',0,`<details class="key"><summary>Prikaži pasivni popis (${pairs(l.pas).length} riječi)</summary><ul class="voc">${pairs(l.pas).map(([es,hr])=>`<li>${sayB(es)}<b>${es}</b><span>${hr}</span></li>`).join('')}</ul></details>`,'Bez vježbi. Samo pročitaj i prepoznaj, nedjeljom brzi sken.')}
  ${sec('kljuc','Ključ',0,key)}
  </main>`;goTo(go)}
 
@@ -729,9 +753,9 @@ function week(w,go){document.body.dataset.l='plan';const A=L[w.ls[0]],B=L[w.ls[1
  <main class="wrap lsn">
  ${sec('mix','Spojeni dijalog',8,dialog(w.mix,w.id+'m'),`Fraze iz lekcija ${A.n} i ${B.n} u jednoj situaciji. Pročitaj naglas dvaput: s prijevodom, pa bez njega.`)}
  ${sec('teske','Najteže rečenice',5,`<ol class="hard">${w.hard.map(([es,hr],i)=>`<li><span>${hr}</span><button class="btn alt" data-rev="${i}">Pokaži</button><strong hidden>${es}</strong>${sayB(es)}</li>`).join('')}</ol>`,'Pogledaj hrvatsku rečenicu, reci je naglas na španjolskom, pa provjeri.')}
- ${sec('uloge','Tvoj red',5,roles(rs.map(r=>[r[0]]),w.id)+`<details class="key"><summary>Primjeri odgovora</summary><ol>${rs.map(r=>`<li>${r[1]}`).join('')}</ol></details>`,'Sve četiri mini-uloge iz obje lekcije, bez gledanja.')}
+ ${sec('uloge','Tvoj red',5,roles(rs),'Sve četiri mini-uloge iz obje lekcije. Odgovori naglas, pa provjeri primjer.')}
  </main>`;goTo(go)}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-rev]');if(b){const s=b.nextElementSibling;s.hidden=!s.hidden;b.textContent=s.hidden?'Pokaži':'Sakrij';if(!s.hidden)say(s.textContent)}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-rev]');if(b){const s=b.nextElementSibling;s.hidden=!s.hidden;b.textContent=s.hidden?(b.dataset.t||'Pokaži'):'Sakrij';if(!s.hidden)say(s.textContent)}});
 
 function blocks(w){const[a,b]=w.ls,A=L[a],B=L[b],full=k=>[['Ključne fraze',5,`#${k}-fraze`],['Dijalozi naglas',8,`#${k}-dijalozi`],['Dopuni',5,`#${k}-dopuni`],['Tvoj red',4,`#${k}-uloge`],['Gramatika i vježbe',8,`#${k}-gramatika`]];
  return[
@@ -757,7 +781,7 @@ function home(){document.body.dataset.l='';const w=WEEKS[WEEKS.length-1];
 
 function gram(){document.body.dataset.l='gr';app.innerHTML=`<header class="hero"><div class="wrap"><div><p><a href="#inicio">Početna</a></p><h1>Podsjetnik gramatike</h1><p>Kako se što zove, kako se tvori, potvrdno, niječno i upitno, i nepravilni glagoli.</p></div>${ART.gr}</div></header><nav class="wrap jump" aria-label="Teme">${GR.map(g=>`<button data-go="g-${g.id}">${g.es}</button>`).join('')}</nav><main class="wrap gram">${SUMH}${GR.map(g=>`<section id="g-${g.id}"><h2>${g.es} <small>${g.hr}</small></h2><div class="note">${g.html}</div></section>`).join('')}</main>`}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;const id=b.dataset.go,t=document.getElementById(id)||document.getElementById('g-'+id);if(t)t.scrollIntoView({behavior:RM()?'auto':'smooth'})});
-function goTo(id){if(id){const t=document.getElementById(id);if(t){t.scrollIntoView();return}}scrollTo(0,0)}
+function goTo(id){spy();if(id){const t=document.getElementById(id);if(t){t.scrollIntoView();return}}scrollTo(0,0)}
 
 let cur='';
 function route(){try{speechSynthesis.cancel()}catch{}const h=location.hash.slice(1),[a,b]=h.split('-'),same=a==cur;cur=a;
