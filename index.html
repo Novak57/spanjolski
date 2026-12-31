@@ -93,6 +93,10 @@ button.ok,.opts>button.ok:not(.btn),input.ok,.line.ok{background:var(--okb)!impo
 .plist{grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));align-items:start}
 @media(max-width:600px){.ls{border-radius:18px}.ex li{font-size:17px;padding-left:36px}.chip{font-size:16px}}
 .wrap.jump button{padding:4px 14px}
+.part{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:2px 14px;padding:18px 22px;border-radius:22px;background:var(--hero);color:var(--on)}.part span{grid-row:span 2;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--on);color:var(--hero);font-weight:800;font-size:14px;text-align:center;line-height:1.1}.part strong{font-size:24px;line-height:1.1}.part em{font-style:normal;font-weight:700;grid-row:span 2}.part p{margin:0;opacity:.9}.part.p2{background:var(--card);color:var(--ink)}.part.p2 span{background:var(--btn);color:var(--bon)}
+.rnd{display:grid;grid-template-columns:1fr 1fr;gap:10px}.rnd button{display:grid;gap:2px;text-align:left;padding:12px 16px;border:2px solid var(--line);border-radius:16px;background:var(--bg);font-weight:800;font-size:18px}.rnd small{font-weight:400;font-size:14px;color:var(--mut)}.rnd button[aria-pressed=true]{border-color:var(--btn);background:var(--card);box-shadow:inset 0 0 0 1px var(--btn)}
+@media(max-width:600px){.part{grid-template-columns:auto 1fr}.part em{grid-row:auto;grid-column:2}}
+.wrap.jump a{display:inline-flex;align-items:center;min-height:44px;padding:4px 16px;border:2px solid var(--line);border-radius:22px;text-decoration:none;font-size:15px;font-weight:600;margin-right:6px}.wrap.jump a.on{background:var(--btn);border-color:var(--btn);color:var(--bon)}.min{white-space:nowrap}
 </style></head><body><nav class="top"><a href="#inicio">Španjolski</a><button id="snd"></button></nav><div id="app"></div><script>{
 // Lekcije. Format vježbi: rečenica s [odgovor] ili [odgovor;drugi točan oblik]. "#" na kraju retka = napomena.
 const L={
@@ -676,7 +680,7 @@ ART.plan=`<svg viewBox="0 0 400 300" aria-hidden="true"><rect x="70" y="50" widt
 
 const $=s=>document.querySelector(s),app=$('#app');
 let S={};try{const k=localStorage.getItem('esp1011kod'),o=k&&localStorage.getItem('esp1011:'+k);if(o){localStorage.setItem('esp1011',o);localStorage.removeItem('esp1011kod')}S=JSON.parse(localStorage.getItem('esp1011'))||{}}catch{}
-S.done=S.done||{};delete S.txt;if(S.snd===undefined)S.snd=true;delete S.best;delete S.err;
+S.done=S.done||{};S.round=S.round||{};delete S.txt;if(S.snd===undefined)S.snd=true;delete S.best;delete S.err;
 const save=()=>{try{localStorage.setItem('esp1011',JSON.stringify(S))}catch{}};save();
 const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 const RM=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -723,7 +727,10 @@ document.addEventListener('click',e=>{const a=e.target.closest('[data-all]');if(
 const phr=(xs)=>`<ul class="ph">${xs.map(([es,hr])=>`<li>${sayB(es)}<div><strong>${es}</strong><span>${hr}</span></div></li>`).join('')}</ul>`;
 const roles=rs=>`<ol class="roles">${rs.map(([q,a])=>`<li><p>${q}</p><button class="btn alt" data-rev data-t="Pokaži primjer">Pokaži primjer</button><strong class="model" hidden>${a}</strong>${sayB(a)}</li>`).join('')}</ol>`;
 
-const SECS=[['fraze','Ključne fraze',5],['dijalozi','Dijalozi',8],['dopuni','Dopuni',5],['uloge','Tvoj red',4],['gramatika','Gramatika',8],['pasivno','Pasivni popis',0],['kljuc','Ključ',0]];
+const SECS=[['fraze','Ključne fraze'],['dijalozi','Dijalozi'],['dopuni','Dopuni'],['uloge','Tvoj red'],['gramatika','Gramatika'],['vjezbe','Još vježbi'],['pasivno','Pasivni popis'],['kljuc','Ključ']];
+const CORE={l10:0,l11:1,l14:3,l16:0};
+const part=(n,t,m,d)=>`<div class="part p${n}"><span>${n}. krug</span><strong>${t}</strong><em>${m}</em><p>${d}</p></div>`;
+const exD=(k,x,i,open)=>`<details class="exd"${open?' open':''}><summary><span class="exn">Vježba ${i+1}</span><strong>${x.es}</strong><small>${x.x.split('\n').length} rečenica</small></summary><p class="hint">${x.hr}</p>${exBlock(x.x.split('\n'),k+'-g'+i)}</details>`;
 let SN=0;
 const sec=(id,t,min,body,sub='')=>`<section id="${id}" class="ls"><header class="sh"><span class="stepn">${++SN}</span><h2>${t}</h2>${min?`<span class="min">${min} min</span>`:''}</header>${sub?`<p class="hint">${sub}</p>`:''}${body}</section>`;
 const jump=(xs)=>{SN=0;return`<nav class="jump" aria-label="Dijelovi"><div class="wrap">${xs.map(([id,t],i)=>`<button data-go="${id}"><b>${i+1}</b>${t}</button>`).join('')}</div></nav>`};
@@ -736,14 +743,17 @@ function lesson(k,go){const l=L[k];document.body.dataset.l=k;
  <h3>Dopuni</h3><ol>${l.cloze.map(c=>`<li>${solved(c)}`).join('')}</ol>
  <h3>Tvoj red, primjer odgovora</h3><ol>${l.roles.map(r=>`<li>${r[1]}`).join('')}</ol>
  ${l.ex.map(x=>`<h3>${x.es}</h3><ol>${x.x.split('\n').map(y=>`<li>${solved(y.replace(/ #.*$/,''))}`).join('')}</ol>`).join('')}</details>`;
- app.innerHTML=`<header class="hero"><div class="wrap"><div><p><a href="#inicio">Početna</a> · <a href="#plan">Plan učenja</a></p><p class="num">Lekcija ${l.n}</p><h1>${l.es}</h1><p>${l.hr}. Cijela obrada traje oko 30 minuta.</p></div>${ART[k]}</div></header>${jump(SECS)}
+ app.innerHTML=`<header class="hero"><div class="wrap"><div><p><a href="#inicio">Početna</a> · <a href="#plan">Plan učenja</a></p><p class="num">Lekcija ${l.n}</p><h1>${l.es}</h1><p>${l.hr}. 1. krug: najvažnije, 28 min. 2. krug: ponavljanje, do 15 min.</p></div>${ART[k]}</div></header>${jump(SECS)}
  <main class="wrap lsn">
+ ${part(1,'Najvažnije','28 min','Ovo je dovoljno ako lekciju prođeš samo jednom. Idi redom.')}
  ${sec('fraze','Ključne fraze',5,phr(l.act),'Samo ovo učiš aktivno. Poslušaj, pa svaku frazu reci naglas 3 puta.')}
  ${sec('dijalozi','Dijalozi',8,l.dlg.map((d,i)=>dialog(d,k+'d'+i)).join(''),'Pročitaj naglas. Drugi put sakrij prijevod i probaj razumjeti bez njega. Ti si narančasti oblačić.')}
  ${sec('dopuni','Dopuni',5,exBlock(l.cloze,k+'-cl'),'Rečenice iz dijaloga. Probaj bez gledanja gore.')}
  ${sec('uloge','Tvoj red',4,roles(l.roles),'Dvije mini-uloge. Odgovori naglas svojim riječima, pa usporedi s primjerom.')}
- ${sec('gramatika','Gramatika s ovog sata',8,`<div class="note gnote">${l.gram}</div><h3 class="exh">Vježbe</h3>${l.ex.map((x,i)=>`<details class="exd"${i<2?' open':''}><summary><span class="exn">Vježba ${i+1}</span><strong>${x.es}</strong><small>${x.x.split('\n').length} rečenica</small></summary><p class="hint">${x.hr}</p>${exBlock(x.x.split('\n'),k+'-g'+i)}</details>`).join('')}`,'Prvo pročitaj objašnjenje, pa riješi barem dvije vježbe. Ostale otvori klikom.')}
- ${sec('pasivno','Pasivni popis',0,`<details class="key"><summary>Prikaži pasivni popis (${pairs(l.pas).length} riječi)</summary><ul class="voc">${pairs(l.pas).map(([es,hr])=>`<li>${sayB(es)}<b>${es}</b><span>${hr}</span></li>`).join('')}</ul></details>`,'Bez vježbi. Samo pročitaj i prepoznaj, nedjeljom brzi sken.')}
+ ${sec('gramatika','Gramatika: najvažnije',6,`<div class="note gnote">${l.gram}</div><h3 class="exh">Ključna vježba</h3>${exD(k,l.ex[CORE[k]],CORE[k],1)}`,'Pročitaj objašnjenje i riješi jednu, najvažniju vježbu.')}
+ ${part(2,'Kad ponavljaš','do 15 min','Ako stigneš: ostale vježbe iz lekcije i pasivni popis.')}
+ ${sec('vjezbe','Još vježbi',10,l.ex.map((x,i)=>i==CORE[k]?'':exD(k,x,i,0)).join(''),'Otvori vježbu klikom. Svaka ima ponuđene riječi.')}
+ ${sec('pasivno','Pasivni popis',2,`<details class="key"><summary>Prikaži pasivni popis (${pairs(l.pas).length} riječi)</summary><ul class="voc">${pairs(l.pas).map(([es,hr])=>`<li>${sayB(es)}<b>${es}</b><span>${hr}</span></li>`).join('')}</ul></details>`,'Bez vježbi. Samo pročitaj i prepoznaj, nedjeljom brzi sken.')}
  ${sec('kljuc','Ključ',0,key)}
  </main>`;goTo(go)}
 
@@ -757,10 +767,10 @@ function week(w,go){document.body.dataset.l='plan';const A=L[w.ls[0]],B=L[w.ls[1
  </main>`;goTo(go)}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-rev]');if(b){const s=b.nextElementSibling;s.hidden=!s.hidden;b.textContent=s.hidden?(b.dataset.t||'Pokaži'):'Sakrij';if(!s.hidden)say(s.textContent)}});
 
-function blocks(w){const[a,b]=w.ls,A=L[a],B=L[b],full=k=>[['Ključne fraze',5,`#${k}-fraze`],['Dijalozi naglas',8,`#${k}-dijalozi`],['Dopuni',5,`#${k}-dopuni`],['Tvoj red',4,`#${k}-uloge`],['Gramatika i vježbe',8,`#${k}-gramatika`]];
+function blocks(w){const[a,b]=w.ls,A=L[a],B=L[b],r=S.round[w.id]||1,full=k=>r==1?[['Ključne fraze',5,`#${k}-fraze`],['Dijalozi naglas',8,`#${k}-dijalozi`],['Dopuni',5,`#${k}-dopuni`],['Tvoj red',4,`#${k}-uloge`],['Gramatika i ključna vježba',6,`#${k}-gramatika`]]:[['Ključne fraze, brzo',3,`#${k}-fraze`],['Dijalozi bez prijevoda',5,`#${k}-dijalozi`],['Još vježbi',15,`#${k}-vjezbe`],['Tvoj red',4,`#${k}-uloge`],['Pasivni popis',2,`#${k}-pasivno`]];
  return[
- {id:'uto',d:'Utorak',m:'do 30 min',t:`Obrada: lekcija ${A.n}, ${A.es}`,s:full(a)},
- {id:'cet',d:'Četvrtak',m:'do 30 min',t:`Obrada: lekcija ${B.n}, ${B.es}`,s:full(b)},
+ {id:'uto',d:'Utorak',m:'do 30 min',t:`${r==1?'Obrada':'Ponavljanje'}: lekcija ${A.n}, ${A.es}`,s:full(a)},
+ {id:'cet',d:'Četvrtak',m:'do 30 min',t:`${r==1?'Obrada':'Ponavljanje'}: lekcija ${B.n}, ${B.es}`,s:full(b)},
  {id:'pet',d:'Petak ili subota',m:'15 do 20 min',t:'Spoji tjedan',s:[['Spojeni mini-dijalog',8,`#${w.id}-mix`],['Najteže rečenice',5,`#${w.id}-teske`],['Tvoj red iz obje lekcije',5,`#${w.id}-uloge`]]},
  {id:'ned',d:'Nedjelja, po želji',m:'do 10 min',t:'Čitanje naglas i pasivni popis',s:[[`Dijalozi lekcije ${A.n} naglas`,3,`#${a}-dijalozi`],[`Dijalozi lekcije ${B.n} naglas`,3,`#${b}-dijalozi`],[`Pasivni popis ${A.n}`,2,`#${a}-pasivno`],[`Pasivni popis ${B.n}`,2,`#${b}-pasivno`]]},
  {id:'pon',d:'Ponedjeljak, prije sata',m:'5 min',t:'Brzi pregled zadnje lekcije',s:[[`Ključne fraze lekcije ${B.n}`,5,`#${b}-fraze`]]},
@@ -768,12 +778,13 @@ function blocks(w){const[a,b]=w.ls,A=L[a],B=L[b],full=k=>[['Ključne fraze',5,`#
 function plan(id){document.body.dataset.l='plan';const w=WEEKS.find(x=>x.id==id)||WEEKS[WEEKS.length-1],bs=blocks(w),dn=bs.filter(b=>S.done[w.id+b.id]).length;
  app.innerHTML=`<header class="hero"><div class="wrap"><div><p><a href="#inicio">Početna</a></p><p class="num">Plan učenja</p><h1>${w.n}</h1><p>Nijedan dan nije dulji od 30 minuta. Dva sata tjedno dobivaš novo gradivo, a ovdje je raspored kako ga proći.</p></div>${ART.plan}</div></header>
  <nav class="wrap jump" aria-label="Tjedni">${WEEKS.map(x=>`<a href="#plan-${x.id}" class="${x==w?'on':''}" ${x==w?'aria-current="page"':''}>${x.n}</a>`).join('')}</nav>
- <main class="wrap lsn"><p class="prog">Gotovo ${dn} od ${bs.length} blokova ovaj tjedan <span class="pg"><i style="width:${dn/bs.length*100}%"></i></span></p>
+ <main class="wrap lsn"><div class="rnd" role="group" aria-label="Krug">${[1,2].map(n=>`<button data-rnd="${n}" data-w="${w.id}" aria-pressed="${(S.round[w.id]||1)==n}">${n}. krug<small>${n==1?'najvažnije iz svake lekcije':'ponavljanje i ostale vježbe'}</small></button>`).join('')}</div><p class="prog">${(S.round[w.id]||1)}. krug: gotovo ${dn} od ${bs.length} blokova <span class="pg"><i style="width:${dn/bs.length*100}%"></i></span></p>
  <ol class="plist">${bs.map(b=>{const t=b.s.reduce((s,x)=>s+x[1],0),on=S.done[w.id+b.id];return`<li class="${on?'done':''}"><div class="ph1"><div><span class="day">${b.d}</span><strong>${b.t}</strong></div><span class="min">${b.m}</span></div><ul>${b.s.map(([n,m,h])=>`<li><a href="${h}">${n}</a><span>${m} min</span></li>`).join('')}<li class="tot"><span>Ukupno</span><span>${t} min</span></li></ul><label class="chk"><input type="checkbox" data-done="${w.id+b.id}" ${on?'checked':''}> Odrađeno</label></li>`}).join('')}</ol>
- <div class="acts"><button class="btn alt" data-reset="${w.id}">Novi krug: makni kvačice</button></div>
- <div class="note"><p><b>Nova lekcija usred tjedna?</b> Ide na idući slobodan dan u planu, a ostatak plana ostaje kakav jest.</p><p><b>Pon i sri</b> su samo 5 minuta prije sata: brzo prođi ključne fraze zadnje obrađene lekcije.</p></div></main>`}
+ <div class="acts"><button class="btn alt" data-reset="${w.id}">Makni sve kvačice</button></div>
+ <div class="note"><p><b>Nova lekcija usred tjedna?</b> Ide na idući slobodan dan u planu, a ostatak plana ostaje kakav jest.</p><p><b>1. krug</b> pokriva najvažnije iz svake lekcije. Ako stigneš samo njega, naučila si ono bitno. <b>2. krug</b> je ponavljanje i ostale vježbe. Kad završiš 1. krug, prebaci gore na 2. krug.</p><p><b>Pon i sri</b> su samo 5 minuta prije sata: brzo prođi ključne fraze zadnje obrađene lekcije.</p></div></main>`}
 const keep=f=>{const y=scrollY;f();scrollTo(0,y)};
 document.addEventListener('change',e=>{const k=e.target.dataset.done;if(k){S.done[k]=e.target.checked;save();keep(()=>plan(location.hash.split('-')[1]))}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-rnd]');if(b){const w=b.dataset.w,n=+b.dataset.rnd;if((S.round[w]||1)!=n){S.round[w]=n;for(const k in S.done)if(k.startsWith(w))delete S.done[k];save();keep(()=>plan(w))}}});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-reset]');if(b){for(const k in S.done)if(k.startsWith(b.dataset.reset))delete S.done[k];save();keep(()=>plan(b.dataset.reset))}});
 
 function home(){document.body.dataset.l='';const w=WEEKS[WEEKS.length-1];
