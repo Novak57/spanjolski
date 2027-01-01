@@ -97,6 +97,11 @@ button.ok,.opts>button.ok:not(.btn),input.ok,.line.ok{background:var(--okb)!impo
 .rnd{display:grid;grid-template-columns:1fr 1fr;gap:10px}.rnd button{display:grid;gap:2px;text-align:left;padding:12px 16px;border:2px solid var(--line);border-radius:16px;background:var(--bg);font-weight:800;font-size:18px}.rnd small{font-weight:400;font-size:14px;color:var(--mut)}.rnd button[aria-pressed=true]{border-color:var(--btn);background:var(--card);box-shadow:inset 0 0 0 1px var(--btn)}
 @media(max-width:600px){.part{grid-template-columns:auto 1fr}.part em{grid-row:auto;grid-column:2}}
 .wrap.jump a{display:inline-flex;align-items:center;min-height:44px;padding:4px 16px;border:2px solid var(--line);border-radius:22px;text-decoration:none;font-size:15px;font-weight:600;margin-right:6px}.wrap.jump a.on{background:var(--btn);border-color:var(--btn);color:var(--bon)}.min{white-space:nowrap}
+.pn{display:block;margin-top:4px;font-size:14px;color:var(--ink);opacity:.8;border-left:3px solid var(--btn);padding-left:8px}
+.pazi{margin:12px 0 16px;padding:12px 16px;border-radius:14px;background:light-dark(#fff7d6,#332b10);border:1px solid light-dark(#e8cf6a,#6b5a1d)}.pazi>b{display:inline-block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;background:light-dark(#8a6a00,#ffd84d);color:light-dark(#fff,#1b1500)!important;border-radius:6px;padding:1px 8px;margin-bottom:6px}.pazi p{margin:0 0 6px!important}.pazi p:last-child{margin:0!important}.pazi ol{margin:0;padding-left:20px}.pazi li{margin:4px 0}
+.gt{border-collapse:collapse;width:100%;margin:4px 0 14px!important;font-size:16px}.gt th{text-align:left;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--mut);padding:6px 10px;border-bottom:2px solid var(--line)}.gt td{padding:7px 10px!important;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.35}.gt tr:last-child td{border-bottom:0}
+.gnote{background:var(--bg)!important;border:1px solid var(--line);padding:18px 20px!important}.gnote>p{line-height:1.5}.gnote h3{font-size:19px!important;margin:24px 0 8px!important;padding-top:14px;border-top:1px solid var(--line)}.gnote h3:first-child{border:0;padding:0;margin-top:0!important}.gnote .scroll{overflow-x:auto}
+.tx{display:flex;align-items:flex-start;gap:6px;margin:0;padding:6px 0;border-bottom:1px solid var(--line)}.tx>span{flex:1}.tx .es{display:block;font-weight:600;font-size:18px}.tx .tr{display:block;color:var(--mut);font-style:italic;font-size:15px}
 </style></head><body><nav class="top"><a href="#inicio">Španjolski</a><button id="snd"></button></nav><div id="app"></div><script>{
 // Lekcije. Format vježbi: rečenica s [odgovor] ili [odgovor;drugi točan oblik]. "#" na kraju retka = napomena.
 const L={
@@ -612,6 +617,398 @@ mix:{es:'De compras con Ana',hr:'Kupovina kaputa s prijateljicom: vrijeme, kupov
 ['me','Me lo llevo. ¿Puedo pagar con tarjeta?','Uzimam ga. Mogu li platiti karticom?']]},
 hard:[['Me quedan pequeños.','Mali su mi.'],['¿Tiene una talla más grande?','Imate li veći broj?'],['Mañana va a nevar.','Sutra će padati snijeg.'],['Mi hermana es mayor que yo.','Moja sestra je starija od mene.'],['Es tan alta como yo.','Visoka je kao i ja.'],['Es el más alto de la familia.','Najviši je u obitelji.']]}];
 
+// Detaljnija gramatika (prema materijalima), više vježbi, napomene uz fraze i čitanje iz materijala
+const PZ=t=>`<div class="pazi"><b>Pazi</b>${t}</div>`;
+const T=(h,rows,cls='')=>`<div class="scroll"><table class="gt ${cls}">${h?`<tr>${h.map(x=>`<th>${x}`).join('')}`:''}${rows.map(r=>`<tr>${r.map(c=>`<td>${c}`).join('')}`).join('')}</table></div>`;
+
+// ---------- LEKCIJA 10 ----------
+Object.assign(L.l10,{core:0,
+notes:['Doler radi kao gustar: duele + jedna stvar, duelen + više stvari.','Tener + imenica (fiebre, tos), estar + pridjev (enferma, cansada).','Quería je ljubazniji od quiero. Nauči je kao gotovu frazu.','Usted oblik: liječnik ili ljekarnik tako pita pacijenta.','Sentirse mijenja e → ie: me siento, te sientes, se siente.','Fraza za ljekarnu: ¿Tiene algo para + la tos / el dolor de cabeza?','Con receta = na recept, sin receta = bez recepta.','Vez → veces (z → c u množini). Cada ocho horas = svakih osam sati.','Estar + gerundij = radnja koja traje upravo sada.'],
+gram:`<h3>1. Prezent: glagoli s promjenom samoglasnika</h3>
+<p>U ovoj lekciji sve je u prezentu. Glagoli querer, pedir, poder, sentir, doler, costar i encontrarse mijenjaju samoglasnik u korijenu: qu<b>ie</b>ro, p<b>i</b>do, p<b>ue</b>do, me s<b>ie</b>nto, d<b>ue</b>le, c<b>ue</b>sta. U nosotros i vosotros korijen se ne mijenja: queremos, podemos, pedimos.</p>
+${T(['','QUERER (htjeti)','PEDIR (tražiti)','PODER (moći)'],[['yo','qu<b>ie</b>ro','p<b>i</b>do','p<b>ue</b>do'],['tú','qu<b>ie</b>res','p<b>i</b>des','p<b>ue</b>des'],['él, ella, usted','qu<b>ie</b>re','p<b>i</b>de','p<b>ue</b>de'],['nosotros/as','queremos','pedimos','podemos'],['vosotros/as','queréis','pedís','podéis'],['ellos, ellas, ustedes','qu<b>ie</b>ren','p<b>i</b>den','p<b>ue</b>den']])}
+${PZ('<p><b>Ljubazno:</b> quiero je izravno (kao zapovijed). Kad nešto tražimo ljubazno, kažemo <b>quería</b>: Quería una cita. Quería un kilo de arroz. Na A1 razini nauči quería kao gotovu ljubaznu frazu.</p>')}
+<h3>2. Me duele: glagol DOLER (boljeti)</h3>
+<p>Doler je poseban glagol. Ne kažemo „yo duelo”. Kažemo <b>Me duele la cabeza</b> (glava me boli). Trebaju samo dva oblika: <b>duele</b> + jednina, <b>duelen</b> + množina.</p>
+${T(['Osoba','Zamjenica','Primjer'],[['(a mí)','<b>me</b>','Me duele la cabeza. · Me duelen los oídos.'],['(a ti)','<b>te</b>','Te duele la espalda.'],['(a él, ella, usted)','<b>le</b>','Le duele el estómago.'],['(a nosotros/as)','<b>nos</b>','Nos duelen las muelas.'],['(a vosotros/as)','<b>os</b>','Os duele el brazo.'],['(a ellos, ellas, ustedes)','<b>les</b>','Les duele la garganta.']])}
+<h3>3. Simptomi: tener i estar</h3>
+<p>Za bolest koristimo <b>tener</b> (imati) i <b>estar</b> (biti). Tengo je nepravilno u prvom licu, a tienes, tiene, tienen mijenjaju samoglasnik.</p>
+${T(['TENER + imenica','ESTAR + pridjev','IR / PEDIR / TOMAR'],[['tengo fiebre (vrućica)','estoy enfermo/a (bolestan/na)','voy al médico'],['tengo tos (kašalj)','estoy cansado/a (umoran/na)','pido hora'],['tengo gripe (gripa)','estoy mareado/a (vrti mi se)','tomo pastillas'],['tengo un resfriado (prehlada)','estoy agotado/a (iscrpljen/a)','tomo un jarabe (sirup)'],['tengo alergia (alergija)','estoy de baja (na bolovanju)','llevo una vida sana'],['tengo frío / calor','','']])}
+${T(['TENER',''],[['yo','<b>tengo</b>'],['tú','t<b>ie</b>nes'],['él, ella, usted','t<b>ie</b>ne'],['nosotros/as','tenemos'],['vosotros/as','tenéis'],['ellos, ellas, ustedes','t<b>ie</b>nen']])}
+<h3>4. Me siento / me encuentro: kako se osjećaš?</h3>
+<p>Za osjećaj kažemo <b>me siento</b> ili <b>me encuentro</b> + bien / mal / cansado. Oba glagola su povratna i mijenjaju samoglasnik.</p>
+${T(['','SENTIRSE (e → ie)','ENCONTRARSE (o → ue)'],[['yo','me s<b>ie</b>nto','me enc<b>ue</b>ntro'],['tú','te s<b>ie</b>ntes','te enc<b>ue</b>ntras'],['él, ella, usted','se s<b>ie</b>nte','se enc<b>ue</b>ntra'],['nosotros/as','nos sentimos','nos encontramos'],['vosotros/as','os sentís','os encontráis'],['ellos, ellas, ustedes','se s<b>ie</b>nten','se enc<b>ue</b>ntran']])}
+<p>Me siento mal. · Me encuentro mal, creo que tengo fiebre. · Nos sentimos mareados. · ¿Cómo te encuentras hoy?</p>
+<h3>5. Savjeti liječnika</h3>
+${T(['Za savjet koristimo','Primjer'],[['<b>tener que</b> + infinitiv','Tienes que descansar.'],['<b>hay que</b> + infinitiv','Hay que beber mucha agua.'],['<b>es bueno / malo / importante / necesario</b> + infinitiv','Es malo fumar. Es importante dormir ocho horas.'],['<b>(no) poder</b> + infinitiv','No puedes ir a trabajar.']])}
+<h3>6. U ljekarni: costar</h3>
+<p>Costar (koštati) mijenja o → ue: <b>cuesta</b> (jedna stvar), <b>cuestan</b> (više stvari). ¿Cuánto cuesta la crema? · ¿Cuánto cuestan las pastillas? Neke lijekove kupuješ <b>con receta</b> (na recept), a neke <b>sin receta</b> (bez recepta). Una pastilla <b>cada ocho horas</b> = svakih osam sati.</p>
+<h3>7. Gerundij: kako ga tvorimo</h3>
+<p>Gerundij koristimo s glagolom <b>estar</b> za radnju koja traje upravo sada: Estoy escuchando música (slušam glazbu).</p>
+${T(['Nastavak','Gerundij','Primjer'],[['-ar','-<b>ando</b>','cantar → cantando · buscar → buscando · gritar → gritando'],['-er','-<b>iendo</b>','hacer → haciendo · beber → bebiendo · comer → comiendo'],['-ir','-<b>iendo</b>','sufrir → sufriendo · insistir → insistiendo · vivir → viviendo']])}
+${T(['Nepravilno','Gerundij','Nepravilno','Gerundij'],[['dormir (o → u)','d<b>u</b>rmiendo','pedir (e → i)','p<b>i</b>diendo'],['decir (e → i)','d<b>i</b>ciendo','sentir (e → i)','s<b>i</b>ntiendo'],['venir (e → i)','v<b>i</b>niendo','seguir (e → i)','s<b>i</b>guiendo'],['leer','le<b>y</b>endo','oír','o<b>y</b>endo'],['ir','<b>y</b>endo','poder (o → u)','p<b>u</b>diendo']])}
+${PZ('<p>Glagoli na -ir s promjenom samoglasnika mijenjaju ga i u gerundiju: dormir → durmiendo, pedir → pidiendo. Glagoli na -er / -ir kojima korijen završava samoglasnikom dobivaju y: leer → leyendo.</p>')}
+<h3>8. Estar + gerundio: radnja koja traje sada</h3>
+${T(['ESTAR','Primjer'],[['(yo) estoy','Estoy escuchando la canción.'],['(tú) estás','¿Qué estás haciendo?'],['(él, ella, usted) está','Él está buscando a su novia.'],['(nosotros/as) estamos','Estamos cantando en clase.'],['(vosotros/as) estáis','¿Estáis bailando?'],['(ellos, ellas, ustedes) están','Ellos están gritando.']])}
+${T(['Prezent (navika)','Estar + gerundio (sada)'],[['Escucho música todos los días.','Ahora estoy escuchando música.'],['Mi hermano canta en el coro.','Mi hermano está cantando en este momento.'],['Siempre bailamos los sábados.','Ahora mismo estamos bailando.']])}
+<p>Riječi uz gerundij: <b>ahora</b> (sada), <b>ahora mismo</b> (upravo sada), <b>en este momento</b> (u ovom trenutku). Povratni glagoli: zamjenica ide ispred estar (<b>me</b> estoy duchando) ili iza gerundija (estoy duchándo<b>me</b>).</p>`,
+ex:[
+{es:'Me duele / me duelen',hr:'Iz lekcije (vježba 5): ubaci pravilan oblik',x:`(A mí) [me duele] la cabeza.
+(A ti) [te duelen] los oídos.
+(A él) [le duele] la espalda.
+(A nosotros) [nos duelen] las muelas.
+(A vosotros) [os duele] el brazo.
+(A ellos) [les duele] la garganta.
+A María [le duele] el estómago.
+A mis padres [les duelen] las piernas.`},
+{es:'Querer, pedir, poder',hr:'Iz lekcije (vježba 4): ubaci glagol u prezentu',x:`Yo (querer) [quiero] una cita para mañana.
+Tú (pedir) [pides] hora por teléfono.
+Nosotros (querer) [queremos] ir al médico.
+Mis padres (pedir) [piden] una receta.
+Vosotros (querer) [queréis] un café.
+El médico (poder) [puede] hoy a las cinco.
+¿(Poder) [Puedo] yo venir más tarde?`},
+{es:'Tener, estar, ir',hr:'Iz lekcije (vježba 7): ubaci glagol u prezentu',x:`Yo (tener) [tengo] fiebre.
+Él (estar) [está] mareado.
+Nosotros (ir) [vamos] al médico.
+Tú (pedir) [pides] hora por teléfono.
+Ella (tomar) [toma] unas pastillas.
+Vosotros (estar) [estáis] cansados.
+Ellos (tener) [tienen] tos.`},
+{es:'¿Cómo te sientes?',hr:'Iz lekcije (vježba 8): ubaci pravilan oblik (ponuđeno u zagradi)',x:`Yo (me siento / me sientes) [me siento] mal.
+Tú (te encuentras / te encuentra) [te encuentras] bien.
+Luisa (siente / sentimos) [siente] frío.
+Nosotros (nos sentimos / nos sienten) [nos sentimos] mareados.
+Ellos (se encuentran / se encontramos) [se encuentran] cansados.
+Vosotros (os sentís / os sentimos) [os sentís] mejor.`},
+{es:'En la consulta',hr:'Iz lekcije (vježba 9): ubaci glagole u prezentu',x:`Buenos días, doctor. Me (doler) [duele] la garganta y (tener) [tengo] fiebre.
+¿(Poder) [Puede] usted dormir bien?
+No, no (poder) [puedo] dormir.
+Usted (tener) [tiene] gripe. Yo le (poner) [pongo] un tratamiento.
+¿(Poder) [Puedo] yo trabajar?
+No, usted no (poder) [puede] trabajar. (Tener) [Tiene] que descansar tres días.`},
+{es:'Consejos',hr:'Iz lekcije (vježba 10): ubaci infinitiv',x:`Estás agotado. → Tienes que [descansar].
+Tienes tos. → Es bueno [beber] té caliente.
+No duermes bien. → Es importante [dormir] ocho horas.
+Tienes fiebre. → Tienes que [ir] al médico.
+Te duele la cabeza. → Puedes [tomar] una pastilla.
+Quieres tener salud. → Hay que [comer] fruta y verdura.`},
+{es:'En la farmacia',hr:'Iz lekcije (vježbe 12 i 14)',x:`Quería una [caja] de pastillas para el dolor de cabeza.
+¿Tiene [receta] del médico?
+Usted [tiene] que tomar una pastilla cada ocho horas.
+¿Cuánto (costar) [cuesta] la crema?
+Las pastillas (costar) [cuestan] cuatro euros.
+La farmacéutica (vender) [vende] medicinas.
+Nosotros (necesitar) [necesitamos] una receta.
+Los niños (tener) [tienen] fiebre.`},
+{es:'El gerundio',hr:'Iz lekcije (vježbe 1 i 2): ubaci gerundij',x:`buscar → [buscando]
+hacer → [haciendo]
+sufrir → [sufriendo]
+escribir → [escribiendo]
+dormir → [durmiendo]
+pedir → [pidiendo]
+decir → [diciendo]
+leer → [leyendo]
+ir → [yendo]
+oír → [oyendo]`},
+{es:'Estar + gerundio',hr:'Iz lekcije (vježba 5): ubaci estar + gerundij',x:`Yo (escuchar) [estoy escuchando] la canción.
+Tú (cantar) [estás cantando] muy bien.
+Mi padre (cocinar) [está cocinando] en la cocina.
+Nosotros (hacer) [estamos haciendo] los ejercicios.
+Vosotros (escribir) [estáis escribiendo] un mensaje.
+Los niños (dormir) [están durmiendo] en el coche.
+Yo (pedir) [estoy pidiendo] un café.
+Ella (leer) [está leyendo] un libro.`},
+{es:'¿Presente o gerundio?',hr:'Navika = prezent, upravo sada = estar + gerundij',x:`Ahora yo (cantar) [estoy cantando] con Enrique.
+Todos los días ella (escuchar) [escucha] música.
+Chssst, el bebé (dormir) [está durmiendo].
+Los sábados nosotros (bailar) [bailamos].
+Siempre (yo, tomar) [tomo] un café por la mañana.`}],
+read:{es:'En la consulta',hr:'Razgovor iz materijala: liječnik pita što ti je i daje savjete',a:'Médico',l:[
+['a','Buenos días. ¿Qué le pasa?','Dobar dan. Što Vam je?'],
+['b','Buenos días, doctor. Me duele la garganta y tengo fiebre. No puedo dormir.','Dobar dan, doktore. Boli me grlo i imam vrućicu. Ne mogu spavati.','Paciente'],
+['a','¿Desde cuándo?','Od kada?'],
+['b','Desde ayer. Me siento muy cansado.','Od jučer. Osjećam se jako umorno.','Paciente'],
+['a','A ver... Usted tiene gripe. Le pongo un tratamiento: unas pastillas y un jarabe.','Da vidimo… Imate gripu. Dat ću Vam terapiju: tablete i sirup.'],
+['b','¿Cuántas veces tengo que tomar las pastillas?','Koliko puta moram uzeti tablete?','Paciente'],
+['a','Tres veces al día, con agua. Es importante descansar y beber mucho.','Tri puta na dan, s vodom. Važno je odmarati i puno piti.'],
+['b','¿Puedo ir a trabajar?','Mogu li ići na posao?','Paciente'],
+['a','No, no puede. Tiene que quedarse en casa tres días.','Ne, ne možete. Morate ostati kod kuće tri dana.'],
+['b','Muchas gracias, doctor. Adiós.','Hvala lijepa, doktore. Doviđenja.','Paciente']]}});
+
+// ---------- LEKCIJA 11 ----------
+Object.assign(L.l11,{core:1,
+notes:['Alguna vez = ikad. Pitanje o iskustvu, bez „kada”.','Nunca ide ispred he. Može i: No he estado nunca en Madrid.','Hoy, esta semana, este año: razdoblje još traje, zato perfekt.','Ya = već, todavía no = još ne. Idu ispred haber.','A nombre de + prezime: na čije ime je rezervacija.','Incluido se slaže s doručkom: el desayuno está incluido.','Facturar = predati prtljagu na šalteru.','La puerta de embarque = izlaz (gate) na aerodromu.','Perder → perdido. Haber + participio, ništa između.'],
+gram:`<p>Pretérito perfecto koristimo za radnje koje su se dogodile u razdoblju koje još traje (hoy, esta semana, este año) ili za iskustvo do sada (alguna vez, nunca). Gradi se od glagola <b>haber</b> u prezentu + <b>participio</b> (glagolski pridjev).</p>
+<h3>1. Glagol haber (pomoćni glagol)</h3>
+${T(['Persona','haber','Primjer','Hrvatski'],[['yo','<b>he</b>','He trabajado.','Radila sam.'],['tú','<b>has</b>','Has comido.','Jela si.'],['él, ella, usted','<b>ha</b>','Ha vivido aquí.','Živio je ovdje.'],['nosotros/as','<b>hemos</b>','Hemos visto la película.','Gledali smo film.'],['vosotros/as','<b>habéis</b>','¿Habéis escrito?','Jeste li pisali?'],['ellos, ellas, ustedes','<b>han</b>','Han abierto la tienda.','Otvorili su trgovinu.']])}
+<h3>2. Participio: pravilni glagoli</h3>
+${T(['Nastavak','Participio','Primjeri'],[['-ar','-<b>ado</b>','hablar → hablado · trabajar → trabajado · reservar → reservado · facturar → facturado'],['-er','-<b>ido</b>','comer → comido · beber → bebido · perder → perdido · tener → tenido'],['-ir','-<b>ido</b>','vivir → vivido · salir → salido · dormir → dormido']])}
+<h3>3. Participio: nepravilni (nauči napamet)</h3>
+${T(['Infinitiv','Participio','Infinitiv','Participio'],[['hacer (raditi)','<b>hecho</b>','poner (staviti)','<b>puesto</b>'],['decir (reći)','<b>dicho</b>','volver (vratiti se)','<b>vuelto</b>'],['escribir (pisati)','<b>escrito</b>','abrir (otvoriti)','<b>abierto</b>'],['ver (vidjeti)','<b>visto</b>','romper (slomiti)','<b>roto</b>'],['leer (čitati)','<b>leído</b> (s naglaskom)','oír (čuti)','<b>oído</b> (s naglaskom)'],['devolver (vratiti)','<b>devuelto</b>','componer (sastaviti)','<b>compuesto</b>'],['morir (umrijeti)','<b>muerto</b>','descubrir (otkriti)','<b>descubierto</b>'],['ir (ići)','<b>ido</b>','ser / estar (biti)','<b>sido / estado</b>']])}
+<h3>4. Potvrdno, odrično, upitno</h3>
+${T(['Oblik','Pravilo','Primjer'],[['Potvrdno','haber + participio','He comido en casa. (Jela sam kod kuće.)'],['Odrično','<b>no</b> + haber + participio','No he comido todavía. (Još nisam jela.)'],['Upitno','¿haber + participio…?','¿Has comido ya? (Jesi li već jela?)'],['Zamjenica','lo, la, los, las <b>ispred</b> haber','La he facturado. Lo hemos perdido.'],['Povratni','me, te, se… <b>ispred</b> haber','Me he levantado a las siete.']])}
+<h3>5. Kada koristimo pretérito perfecto?</h3>
+${T(['Upotreba','Primjer'],[['<b>Iskustvo</b> bez navođenja kada se dogodilo (alguna vez, nunca, muchas veces, varias veces)','¿Has estado alguna vez en la India? – Sí, he estado varias veces. · ¿Has comido alguna vez paella? – No, nunca.'],['<b>Nedavna radnja</b> (hace poco, hace un rato, hace cinco minutos)','He estado con tu hermano hace un momento.'],['<b>Razdoblje koje još traje</b> (hoy, esta mañana, esta tarde, esta semana, este mes, este año, este verano)','Esta mañana he jugado al fútbol. Esta tarde he bebido cerveza con mis amigos.'],['<b>Život do sada</b> (toda la vida, siempre, últimamente)','He tenido una vida muy interesante. He viajado mucho.']])}
+<p>Red riječi: No he comido <b>nunca</b> paella = <b>Nunca</b> he comido paella (nikad nisam jela paellu).</p>
+<h3>6. Riječi uz pretérito perfecto</h3>
+<p>hoy (danas) · esta mañana / esta tarde (jutros / popodne) · esta semana (ovaj tjedan) · este mes (ovaj mjesec) · este año (ove godine) · este verano (ovo ljeto) · ya (već) · todavía no (još ne) · nunca (nikad) · alguna vez (ikad) · siempre (uvijek) · hace poco (nedavno) · por fin (napokon) · hasta ahora (do sada)</p>
+${PZ(`<p><b>Nepravilnosti i česte greške</b></p><ol><li>Participio se ne mijenja po rodu i broju: Mis padres han comid<b>o</b> (ne: han comidos).</li><li>Između haber i participija ne dolazi ništa: No he visto nada. Zamjenice idu ispred haber: <b>Lo</b> he visto.</li><li>Ne miješaj haber i tener: <b>He</b> comido (pomoćni glagol), <b>tengo</b> hambre (imam). Pazi i: <b>ha</b> (glagol) ≠ <b>a</b> (prijedlog): Ha ido a Madrid.</li><li>Hrvatski perfekt nije uvijek španjolski perfecto. Uz <b>ayer</b> (jučer), <b>el año pasado</b>, <b>en 2019</b> koristimo drugo vrijeme (pretérito indefinido), a ne perfecto.</li></ol>`)}`,
+ex:[
+{es:'Haber',hr:'Iz lekcije (ejercicio 1): ubaci he, has, ha, hemos, habéis ili han',x:`Yo [he] comido paella.
+Tú [has] trabajado hoy.
+Ella [ha] llegado tarde.
+Nosotros [hemos] vivido en Zagreb.
+Vosotros [habéis] escrito el mensaje.
+Ellos [han] visto la película.
+Yo no [he] abierto la puerta.
+¿[Has] estudiado tú el vocabulario?`},
+{es:'Pretérito perfecto',hr:'Ubaci glagol u perfektu',x:`Hoy mi hermana y yo (cocinar) [hemos cocinado] la cena.
+Esta semana mis padres (ir) [han ido] al campo.
+Esta tarde (yo, terminar) [he terminado] el libro.
+¿(Tú, estar) [Has estado] alguna vez en Portugal?
+Este año (nosotros, viajar) [hemos viajado] a Francia.
+¿Ya (tú, comer) [has comido]?`},
+{es:'Elige la opción correcta',hr:'Iz lekcije (ejercicio 2): ubaci pravilan oblik (ponuđeno u zagradi)',x:`Hoy (he hablado / hablo / he hablo) [he hablado] con mi madre.
+Mis amigos (han comido / han comidos) [han comido] en un bar.
+¿(Has hecho / Has hacido) [Has hecho] los deberes?
+Nosotros (hemos escribido / hemos escrito) [hemos escrito] una carta.
+Esta semana (he vuelto / he volvido) [he vuelto] tarde a casa.
+Ella (ha visto / ha veído) [ha visto] a Marta.
+Vosotros (habéis abierto / habéis abrido) [habéis abierto] la ventana.
+Yo todavía no (he dicho / he decido) [he dicho] nada.`},
+{es:'Conjuga los verbos',hr:'Iz lekcije (ejercicio 3): ubaci perfekt za zadanu osobu',x:`Yo (comprar) → [he comprado]
+Tú (beber) → [has bebido]
+Él (vivir) → [ha vivido]
+Nosotros (ver) → [hemos visto]
+Vosotros (hacer) → [habéis hecho]
+Ellos (poner) → [han puesto]
+Yo (decir) → [he dicho]
+Tú (romper) → [has roto]
+Ella (volver) → [ha vuelto]
+Nosotros (escribir) → [hemos escrito]`},
+{es:'Participios irregulares',hr:'Ubaci participio',x:`Hoy he (hacer) [hecho] la maleta.
+Hemos (volver) [vuelto] tarde.
+¿Has (abrir) [abierto] la ventana?
+Ella ha (escribir) [escrito] un correo.
+He (ver) [visto] la catedral.
+Todavía no he (decir) [dicho] nada.`},
+{es:'Ya, todavía no, nunca',hr:'Ubaci riječ prema hrvatskoj napomeni',x:`¿Has viajado [alguna vez] en avión? (ikad)
+[Ya] he facturado la maleta. (već)
+[Todavía no] hemos llegado al hotel. (još ne)
+[Nunca] he estado en Japón. (nikad)
+¿Has comido? Sí, [ya] he comido.`},
+{es:'Lo, la, los, las',hr:'Zamjenica ide ispred haber',x:`He facturado la maleta. → [La] he facturado.
+Hemos perdido el tren. → [Lo] hemos perdido.
+He comprado los billetes. → [Los] he comprado.
+Hemos reservado las habitaciones. → [Las] hemos reservado.`},
+{es:'Corrige el error',hr:'Iz lekcije (ejercicio 6): ubaci ispravnu rečenicu',x:`Hemos escribido una carta. → [Hemos escrito una carta.]
+Ha vuelven tarde. → [Han vuelto tarde.;Ha vuelto tarde.]
+Yo tengo comido paella. → [Yo he comido paella.]
+Ellos han abrido la puerta. → [Ellos han abierto la puerta.]
+Hoy he hacido deporte. → [Hoy he hecho deporte.]
+¿Has vistos a Pedro? → [¿Has visto a Pedro?]`}],
+read:{es:'De vuelta de las vacaciones',hr:'Dijalog iz materijala: Luis se vratio iz Grčke',a:'Ana',l:[
+['a','¡Hola, Luis! ¿Ya has vuelto de Grecia?','Bok, Luis! Jesi li se već vratio iz Grčke?'],
+['b','Sí, he llegado esta mañana. ¡Ha sido un viaje estupendo!','Da, stigao sam jutros. Bilo je izvrsno putovanje!','Luis'],
+['a','¿Qué has hecho?','Što si radio?'],
+['b','He visitado Atenas, he nadado en el mar todos los días y he probado la comida griega.','Posjetio sam Atenu, plivao u moru svaki dan i probao grčku hranu.','Luis'],
+['a','¿Has hecho muchas fotos?','Jesi li snimio puno fotografija?'],
+['b','Muchísimas. Mira, esta foto la he hecho en la isla de Santorini.','Jako puno. Gle, ovu sam snimio na otoku Santoriniju.','Luis'],
+['a','¡Qué bonita! ¿Has comprado algún recuerdo?','Kako lijepa! Jesi li kupio neki suvenir?'],
+['b','Sí, he comprado unos regalos para mi familia, pero todavía no los he abierto: ¡están en la maleta!','Da, kupio sam poklone za obitelj, ali ih još nisam otvorio: u koferu su!','Luis']]}});
+
+// ---------- LEKCIJA 14 ----------
+Object.assign(L.l14,{core:3,
+notes:['Za vrijeme: hace + imenica. Ne kažemo „es frío”.','Ir a + infinitiv za prognozu: uvijek 3. lice (va a llover).','Soler + infinitiv = obično radim (navika). Suelo, sueles, suele…','Probarse: probar + me. Esto = ovo (kad ne znaš ime stvari).','Quedar = stajati (o odjeći). Me queda + jednina, me quedan + množina.','La talla = odjeća, el número = obuća. Lo = ga (el abrigo).','Cuesta + jedna stvar, cuestan + više stvari.','Lo za muški rod (el abrigo), la za ženski (la camisa).','Dependiente govori usted: ¿Puede…? ¿Tiene…?'],
+gram:`<h3>1. Hace, hay, está</h3>
+${T(['Konstrukcija','Koristimo uz','Primjeri'],[['<b>hace</b> + imenica','calor, frío, sol, viento, fresco, buen / mal tiempo','Hace calor. Hace mucho frío. Hace buen tiempo.'],['<b>hay</b> + imenica','niebla, tormenta, nubes, hielo (led)','Hay niebla. Hay tormenta.'],['<b>está</b> + pridjev','nublado, despejado, lluvioso','Está nublado. Está despejado.'],['<b>llover, nevar</b> (3. lice)','glagoli koji nemaju subjekt','Llueve mucho. Nieva en enero.']])}
+${PZ('<p>U hrvatskom kažemo <i>vruće je, hladno je</i> (je = biti), a u španjolskom <b>hace calor, hace frío</b> (hace = raditi, činiti). Ne kažemo „es calor”, „está frío”.</p><p><b>Mucho / muy:</b> hace <b>mucho</b> calor (imenica calor + mucho), ali hace <b>muy</b> buen tiempo (pridjev buen + muy).</p><p>Llover mijenja o → ue (ll<b>ue</b>ve), nevar mijenja e → ie (n<b>ie</b>va).</p>')}
+<h3>2. Vrijeme i glagolska vremena</h3>
+${T(['Vrijeme glagola','Kada ga koristimo','Primjeri'],[['Presente','sada, općenito','Hoy llueve. Hace frío. En verano hace calor.'],['Ir a + infinitivo','prognoza, sutra, plan','Mañana va a llover. El sábado va a hacer calor. Va a nevar.'],['Pretérito perfecto','razdoblje koje traje: hoy, esta mañana, esta semana, este invierno','Esta mañana ha llovido. Esta semana ha hecho frío. Este invierno ha nevado mucho.']])}
+${T(['IR A','PRETÉRITO PERFECTO (haber)','Participios'],[['yo voy a · tú vas a','he, has, ha','llover → llovido'],['él / ella va a','hemos, habéis, han','nevar → nevado'],['nosotros vamos a · vosotros vais a','','hacer → hecho'],['ellos van a','','haber (hay) → habido: Ha habido tormenta.']])}
+${PZ('<p>Ir a + infinitiv za vrijeme je uvijek u 3. licu jednine: va a llover, va a nevar, va a hacer frío, va a haber tormenta.</p><p>Perfecto: Hoy ha hecho mucho calor (dan još traje ili je upravo prošao). Ne koristimo ga uz ayer.</p>')}
+<h3>3. Navika, plan, obveza, danas</h3>
+${T(['Gramatika','Primjer s vremenom i odjećom'],[['Presente + <b>soler</b> (navika): suelo, sueles, suele, solemos, soléis, suelen + inf.','Cuando hace frío, suelo llevar un abrigo y una bufanda.'],['<b>Ir a</b> + infinitivo (plan, prognoza)','Mañana va a llover, por eso voy a llevar la gabardina.'],['<b>Tener que</b> + infinitivo (obveza): tengo, tienes, tiene, tenemos, tenéis, tienen + inf.','Va a nevar: tengo que llevar botas y guantes.'],['<b>Pretérito perfecto</b> (hoy, esta semana)','Hoy ha hecho frío y me he puesto el abrigo. Esta semana ha llovido y he llevado el paraguas.']])}
+${PZ('<p>Soler (o → ue) = obično, imati naviku: <b>suelo llevar</b> = obično nosim. Koristi se samo u prezentu i iza njega dolazi infinitiv. Zapamti: <b>suelo</b> (navika) · <b>voy a</b> (plan) · <b>tengo que</b> (obveza) · <b>he + participio</b> (već danas / ovaj tjedan).</p>')}
+<h3>4. Llevar, ponerse, quitarse, probarse</h3>
+${T(['Glagol','Hrvatski','Primjer'],[['llevar (puesto)','nositi (na sebi)','¿Qué llevas puesto? – Llevo una camisa azul y unos pantalones negros.'],['ponerse','odjenuti','Hoy me pongo el abrigo porque hace frío.'],['quitarse','skinuti','En casa me quito los zapatos.'],['probarse (o → ue)','isprobati','¿Puedo probarme esta chaqueta?'],['vestirse (e → i)','odijevati se','Me visto rápido por la mañana.'],['usar','nositi, koristiti','¿Qué zapatos usas para correr?']])}
+${PZ('<p><b>Llevar</b> = nositi (stanje: llevo un vestido = nosim haljinu), a <b>ponerse</b> = odjenuti (radnja: me pongo el vestido). Pantalones, vaqueros i gafas su obično u množini (unos pantalones), baš kao hlače, traperice, naočale u hrvatskom. Zapatillas = tenisice (i papuče).</p>')}
+<h3>5. Rod i broj (el / la, singular / plural)</h3>
+<p>U hrvatskom postoje tri roda, a u španjolskom samo dva: masculino (muški) i femenino (ženski). Rod odlučuje koji ćemo član (el / la), pridjev i boju upotrijebiti.</p>
+${T(['Završetak','Rod','Primjeri'],[['-o','uglavnom muški','el libro, el vestido, el jersey'],['-a','uglavnom ženski','la falda, la camisa, la bufanda'],['-ción, -sión, -dad, -tad, -tud','ženski','la estación, la ciudad, la libertad'],['-or, -aje, -ambre','muški','el color, el viaje, el hambre'],['osobe: -ista, -ente','isti oblik, član označava rod','el / la estudiante, el / la turista']])}
+${PZ('<p>Izuzeci: <b>el</b> día, <b>el</b> mapa, <b>el</b> problema, <b>el</b> idioma (muški, iako završavaju na -a) · <b>la</b> mano, <b>la</b> foto, <b>la</b> moto (ženski, iako završavaju na -o). Savjet: uči imenicu uvijek sa članom: la falda, a ne samo falda.</p>')}
+${T(['Pravilo','Singular','Plural'],[['samoglasnik: dodaj -s','la camisa · el zapato','las camisa<b>s</b> · los zapato<b>s</b>'],['suglasnik: dodaj -es','el color · la flor','los color<b>es</b> · las flor<b>es</b>'],['-z: z → c + -es','el lápiz · la vez','los lápi<b>ces</b> · las ve<b>ces</b>'],['naglašeno -ón: nestaje naglasak','el pantalón','los pantal<b>o</b>nes'],['-y','el jersey','los jers<b>éis</b>'],['nenaglašeno -s: ne mijenja se','el paraguas · el lunes','los paraguas · los lunes']])}
+<h3>6. Boje se slažu s imenicom</h3>
+<p>Boja dolazi <b>iza</b> imenice (la falda roja, a ne „roja falda”) i slaže se s njom u rodu i broju.</p>
+${T(['Skupina','Muški jd.','Ženski jd.','Muški mn.','Ženski mn.'],[['A: -o / -a (4 oblika)','el vestido roj<b>o</b>','la falda roj<b>a</b>','los zapatos roj<b>os</b>','las botas roj<b>as</b>'],['B: -e i suglasnik','el jersey verde','la falda verde','los jerséis verd<b>es</b>','las faldas verd<b>es</b>'],['','el abrigo azul','la chaqueta azul','los abrigos azul<b>es</b>','las chaquetas azul<b>es</b>'],['','el bolso marrón','la bota marrón','los bolsos marron<b>es</b>','las botas marron<b>es</b>'],['C: rosa, naranja, lila, beige','el bolso rosa','la falda rosa','los bolsos rosa','las faldas rosa'],['D: claro / oscuro','un jersey azul claro','una camisa azul claro','unos jerséis azul claro','unas camisas azul claro']])}
+${PZ('<p>Kod claro / oscuro cijeli izraz ostaje u muškom rodu jednine: una camisa azul claro (ne „azules claros”). Kad je boja imenica, muškog je roda: <b>el</b> rojo es mi color favorito. Ako su u množini i muški i ženski predmeti, koristi se muški oblik: el jersey y la falda son negr<b>os</b>.</p>')}
+<h3>7. Gustar, quedar, preferir</h3>
+${T(['Konstrukcija','Primjer','Hrvatski'],[['me gusta + jednina','Me gusta la chaqueta.','Sviđa mi se jakna.'],['me gustan + množina','Me gustan los zapatos.','Sviđaju mi se cipele.'],['me encanta(n)','Me encantan las botas.','Obožavam čizme.'],['no me gusta(n) nada','No me gusta nada este color.','Uopće mi se ne sviđa ova boja.'],['me queda(n) bien / mal / grande / pequeño','Esta falda me queda grande.','Ova suknja mi je prevelika.'],['prefiero…','Prefiero el vestido negro.','Više volim crnu haljinu.'],['me gusta más … que …','Me gusta más la camisa que la blusa.','Više mi se sviđa košulja od bluze.']])}
+${T(['Osoba','me / te / le…','Primjer'],[['a mí','me','A mí me queda bien.'],['a ti','te','A ti te quedan bien los vaqueros.'],['a él / ella / usted','le','A ella le gusta el abrigo.'],['a nosotros','nos','A nosotros nos gustan las botas.'],['a vosotros','os','A vosotros os queda bien.'],['a ellos / ellas','les','A ellos les encantan los jerséis.']])}
+${PZ('<p>Me gusta je ustrojen kao <i>sviđa mi se</i>: osoba je u dativu (me, te, le), a ono što se sviđa je subjekt (zato me gust<b>an</b> los zapatos u množini). Quedar = stajati (o odjeći): me queda bien = dobro mi stoji.</p>')}
+<h3>8. Posvojni pridjevi (posesivos)</h3>
+${T(['Osoba','uz imenicu (kratki)','bez imenice (dugi)','Primjer'],[['yo','mi / mis','mío / mía / míos / mías','Es mi camisa. Es mía.'],['tú','tu / tus','tuyo / tuya…','Son tus zapatos. Son tuyos.'],['él, ella, usted','su / sus','suyo / suya…','Es su abrigo. Es suyo.'],['nosotros/as','nuestro / nuestra…','nuestro / nuestra…','Es nuestra casa.'],['vosotros/as','vuestro / vuestra…','vuestro / vuestra…','Son vuestros guantes.'],['ellos, ellas, ustedes','su / sus','suyo / suya…','Es su bufanda. Es suya.']])}
+${PZ('<p>Posesiv se slaže s imenicom koju opisuje, ne s vlasnikom: mi camisa, mi<b>s</b> camisas. Su / sus znači njegov, njezin, njihov i Vaš. Dugi oblici dolaze iza ser: La chaqueta es mía.</p>')}
+<h3>9. Cijene i kupovina</h3>
+${T(['Español','Hrvatski'],[['¿Cuánto cuesta / vale? · ¿Cuánto cuestan?','Koliko košta? · Koliko koštaju?'],['25,90 € = veinticinco euros con noventa','dvadeset pet eura i devedeset centi'],['demasiado caro / muy barato','preskupo / jako jeftino'],['Me lo llevo (el abrigo) · Me la llevo (la camisa) · Me los llevo · Me las llevo','Uzimam ga / je / ih'],['la talla (S, M, L; 38, 40…) · el número (calzo el 39)','veličina odjeće · broj obuće']])}
+<p>10 diez · 20 veinte · 30 treinta · 40 cuarenta · 50 cincuenta · 60 sesenta · 70 setenta · 80 ochenta · 90 noventa · 100 cien</p>`,
+ex:[
+{es:'¿Hace, hay o está?',hr:'Iz lekcije: ubaci hace, hay ili está',x:`[Hace] calor.
+[Hay] niebla.
+[Está] nublado.
+[Hace] viento.
+[Hay] tormenta.
+[Hace] buen tiempo.
+[Está] despejado.
+[Hace] mucho sol.`},
+{es:'Presente, ir a o perfecto',hr:'Iz lekcije: ubaci glagol prema oznaci vremena',x:`Ahora (llover) [llueve].
+Esta mañana (llover) [ha llovido] mucho.
+Mañana (nevar) [va a nevar] en la montaña.
+Esta semana (hacer) [ha hecho] buen tiempo.
+El sábado (hacer) [va a hacer] calor.
+Este invierno (nevar) [ha nevado] mucho.
+Ahora mismo (hacer) [hace] viento.
+Mañana (haber) [va a haber] tormenta.`},
+{es:'Colores y concordancia',hr:'Iz lekcije: ubaci pravilan oblik boje',x:`una camisa (blanco) [blanca]
+unos pantalones (gris) [grises]
+unas botas (marrón) [marrones]
+un jersey (verde) [verde]
+una falda (azul) [azul]
+unos calcetines (rojo) [rojos]
+una chaqueta (negro) [negra]
+unos zapatos (amarillo) [amarillos]`},
+{es:'Llevar, ponerse, gustar, quedar',hr:'Iz lekcije: ubaci pravilan oblik glagola',x:`Hoy (yo, llevar) [llevo] una camisa blanca.
+Por la mañana (yo, ponerse) [me pongo] el abrigo.
+¿Qué (tú, llevar) [llevas] puesto?
+Me (gustar) [gusta] la chaqueta azul.
+No me (gustar) [gustan] los zapatos negros.
+Esta camisa me (quedar) [queda] grande.
+A ella los pantalones le (quedar) [quedan] muy bien.
+A mí me (encantar) [encantan] las botas.`},
+{es:'Suelo, voy a, tengo que o he',hr:'Iz lekcije: ubaci oblik prema napomeni u zagradi',x:`En invierno (yo, llevar) [suelo llevar] un abrigo grueso. (navika)
+Mañana va a nevar: (yo, llevar) [voy a llevar] botas. (plan)
+Hoy ha llovido y (yo, llevar) [he llevado] el paraguas. (danas)
+En primavera (ellos, llevar) [suelen llevar] chaqueta. (navika)
+El sábado (nosotros, comprar) [vamos a comprar] ropa de verano. (plan)
+Va a llover: (tú, llevar) [tienes que llevar] el impermeable. (obveza)`},
+{es:'Corrige el error',hr:'Iz lekcije: ubaci ispravnu rečenicu',x:`Hoy es calor. → [Hoy hace calor.]
+Hay sol hoy. → [Hace sol hoy.;Hoy hace sol.]
+Mañana va a llueve. → [Mañana va a llover.]
+Ha llovió esta mañana. → [Ha llovido esta mañana.;Esta mañana ha llovido.]
+Está niebla en el norte. → [Hay niebla en el norte.]
+Hace muy calor. → [Hace mucho calor.]`},
+{es:'El participio',hr:'Iz lekcije (ejercicio 4): ubaci participio',x:`llover → [llovido]
+nevar → [nevado]
+hacer → [hecho]
+estar → [estado]
+ver → [visto]
+poner → [puesto]`},
+{es:'Los posesivos',hr:'Iz lekcije (ejercicio 8): ubaci pravilan posesiv',x:`Esta es [mi] camisa. (yo)
+¿Son [tus] zapatos? (tú)
+Ana lleva [su] abrigo nuevo. (ella)
+[Nuestra] casa es grande. (nosotros)
+¿Dónde están [vuestros] calcetines? (vosotros)
+Los guantes son [míos]. (yo)
+Esa chaqueta es [tuya]. (tú)
+La bufanda es [suya]. (ella)`},
+{es:'Del singular al plural',hr:'Iz lekcije o bojama (ejercicio 5): ubaci množinu cijele fraze',x:`el jersey rojo → [los jerséis rojos]
+la camisa blanca → [las camisas blancas]
+la flor azul → [las flores azules]
+el pantalón gris → [los pantalones grises]
+el bolso marrón → [los bolsos marrones]
+el vestido rosa → [los vestidos rosa;los vestidos rosas]
+el lápiz verde → [los lápices verdes]`},
+{es:'Adjetivos opuestos',hr:'Iz lekcije (ejercicio 5): ubaci suprotni pridjev',x:`grande ≠ [pequeño]
+largo ≠ [corto]
+ancho ≠ [estrecho]
+caro ≠ [barato]
+nuevo ≠ [viejo]
+cómodo ≠ [incómodo]`}],
+read:{es:'La previsión del tiempo',hr:'Tekst iz materijala: vrijeme u Španjolskoj danas i sutra',a:'',l:[
+['t','Hoy en Madrid hace sol y hace 22 grados.','Danas je u Madridu sunčano i 22 stupnja.'],
+['t','En Barcelona está nublado y esta mañana ha llovido un poco.','U Barceloni je oblačno, a jutros je malo padala kiša.'],
+['t','En Sevilla hace mucho calor: hoy hace 35 grados y esta semana no ha llovido nada.','U Sevilli je jako vruće: danas je 35 stupnjeva i ovaj tjedan nije padala kiša.'],
+['t','En el norte hace fresco y hay niebla.','Na sjeveru je svježe i ima magle.'],
+['t','Mañana va a cambiar el tiempo. En Madrid va a hacer viento y va a bajar la temperatura.','Sutra će se vrijeme promijeniti. U Madridu će puhati vjetar i temperatura će pasti.'],
+['t','En Barcelona va a llover todo el día y en las montañas va a nevar.','U Barceloni će kiša padati cijeli dan, a u planinama će padati snijeg.'],
+['t','El fin de semana va a hacer buen tiempo en toda España.','Za vikend će biti lijepo vrijeme u cijeloj Španjolskoj.'],
+['t','Por eso, mañana va a ser un buen día para llevar una chaqueta y un paraguas.','Zato će sutra biti dobar dan za jaknu i kišobran.']]}});
+
+// ---------- LEKCIJA 16 ----------
+Object.assign(L.l16,{core:0,
+notes:['Više: más + pridjev + que. Pridjev se slaže: más alta que yo.','Manje: menos + pridjev + que.','Jednako: tan + pridjev + como (ne „que”).','Bueno → mejor, malo → peor. Nikad „más bueno”.','Mayor / menor za dob osoba. Za veličinu: más grande.','Superlativ: el / la + más + pridjev + de (ne „en”).','Frío je imenica: más frío que, tanto frío como.','Para mí = za mene, po mom mišljenju. Porque = jer.','Lo mismo = isto. Yo pienso lo mismo que tú.'],
+gram:`<p>Hrvatski komparativ tvori nastavkom (visok → viši), a španjolski dodaje riječ ispred pridjeva (alto → <b>más</b> alto). Pridjev se uvijek slaže s imenicom u rodu i broju, a riječi más, menos i tan ostaju nepromijenjene.</p>
+<h3>1. Komparativ: više, manje, jednako</h3>
+${T(['Tip','Struktura','Primjer'],[['Više (superioridad)','<b>más</b> + pridjev + <b>que</b>','Pedro es más alto que Luis. (Pedro je viši od Luisa.)'],['Manje (inferioridad)','<b>menos</b> + pridjev + <b>que</b>','Este libro es menos caro que aquel. (Ova knjiga je jeftinija od one.)'],['Jednako (igualdad)','<b>tan</b> + pridjev + <b>como</b>','Ana es tan simpática como su madre. (Ana je simpatična kao i majka.)']])}
+${T(['Što uspoređuješ','Više / manje','Jednako'],[['pridjev, prilog','más / menos + pridjev + que','tan + pridjev + como'],['imenica','más / menos + imenica + que: Tengo más amigos que tú.','<b>tanto/a/os/as</b> + imenica + como: Tengo tantos amigos como tú.'],['glagol','glagol + más / menos + que: Estudio más que mi hermano.','glagol + <b>tanto como</b>: Estudio tanto como mi hermano.']])}
+${PZ('<p><b>Tan</b> ide ispred pridjeva i priloga (tan alto), a <b>tanto/a/os/as</b> ispred imenice i slaže se s njom (tanta agua, tantos libros). Uz glagol je tanto nepromjenjivo.</p><p><b>Más de / menos de</b> uz broj: Tiene más de cien años (a ne que). Uz rečenicu: más de lo que crees (više nego što misliš).</p>')}
+<h3>2. Nepravilni oblici</h3>
+${T(['Pridjev','Komparativ','Napomena i primjer'],[['bueno / buena','<b>mejor</b> (mejores)','Ne kaže se „más bueno”. Mi pizza es mejor que la tuya.'],['malo / mala','<b>peor</b> (peores)','Este hotel es peor que el otro. Ne kaže se „más malo”.'],['grande (starost)','<b>mayor</b>','Mi hermana es mayor que yo. Starija je od mene.'],['pequeño (starost)','<b>menor</b>','Mi hermano es menor que yo. Mlađi je od mene.'],['grande (veličina)','más grande','Madrid es más grande que Valencia. Veći je po veličini.'],['pequeño (veličina)','más pequeño','Mi casa es más pequeña que la tuya.'],['viejo, joven','más viejo / más joven','mayor / menor za dob osoba, más viejo za stvari.']])}
+${T(['Prilog','Komparativ','Primjer'],[['bien','<b>mejor</b>','Cantas mejor que yo. (Pjevaš bolje od mene.)'],['mal','<b>peor</b>','Hoy me siento peor. (Danas se osjećam gore.)'],['mucho','<b>más</b>','Trabajo más que tú.'],['poco','<b>menos</b>','Duermo menos que antes.']])}
+${PZ('<p>Mejor i peor imaju množinu mejores / peores, ali isti oblik za muški i ženski rod: un libro mejor, una película mejor, los libros mejores. Nikad ne reci „más mejor” ni „más peor”.</p>')}
+<h3>3. Superlativ: najviši, najbolji, vrlo</h3>
+${T(['Tip','Struktura','Primjer'],[['Relativni (od svih)','<b>el / la / los / las</b> + (imenica) + más / menos + pridjev + <b>de</b>','Es el chico más alto de la clase. (Najviši dječak u razredu.)'],['Relativni, nepravilni','el / la mejor, el / la peor, el / la mayor, el / la menor','Es el mejor restaurante de la ciudad.'],['Apsolutni (vrlo)','<b>muy</b> + pridjev','Este libro es muy interesante.'],['Apsolutni -ísimo','pridjev + <b>-ísimo/a/os/as</b>','Esta sopa está riquísima. (Izvrsna je.)']])}
+${PZ('<p>Iza superlativa koristi se <b>de</b> (a ne en): el más alto <b>de</b> la clase, la ciudad más bonita <b>de</b> España.</p><p>-ísimo: odbaci završni samoglasnik (alto → altísimo, caro → carísimo). Promjene pravopisa: rico → ri<b>qu</b>ísimo, largo → lar<b>gu</b>ísimo, feliz → feli<b>c</b>ísimo, fácil → facilísimo.</p>')}
+<h3>4. Za razgovor (govorna vježba)</h3>
+${T(['Para comparar','Primjer'],[['más + pridjev / imenica + que','El elefante es más pesado que el caballo.'],['menos + pridjev / imenica + que','El ratón es menos rápido que el conejo.'],['tan + pridjev + como','La jirafa es tan rápida como el conejo.'],['mejor / peor + que','La pizza es mejor que la hamburguesa.'],['el más … de','Es el animal más lento de todos.'],['mišljenje','Para mí, … es mejor que … porque es más … · Yo pienso lo mismo que tú. · Yo no pienso lo mismo: para mí…']])}`,
+ex:[
+{es:'Elige',hr:'Iz lekcije: ubaci pravu riječ (ponuđeno u zagradi)',x:`Mi casa es (más / tan) [tan] grande como la tuya.
+El tren es (más / tan) [más] rápido que el autobús.
+Tengo (tantos / tan) [tantos] libros como tú.
+Esta mesa es (menos / tan) [menos] cara que aquella.
+Hoy hace (tan / tanto) [tanto] frío como ayer. #frío je imenica, zato tanto
+Ella canta (más / tan) [más] bien que yo.
+Mi hermano es (mejor / más bueno) [mejor] que yo en matemáticas.
+Eres (tan / tanto) [tan] simpática como tu madre.`},
+{es:'Compara',hr:'Iz lekcije: ubaci más / menos / tan / tantos i que / como',x:`Pedro mide 1,85 m, Luis 1,75 m. Pedro es [más] alto [que] Luis.
+Madrid tiene 3 millones, Zagreb 0,8. Zagreb tiene [menos] habitantes [que] Madrid.
+Ana tiene 25 años, Eva también. Ana es [tan] joven [como] Eva.
+La moto cuesta 5.000 €, el coche 20.000 €. La moto es [menos] cara [que] el coche.
+Yo duermo 6 horas, mi hermano 9. Yo duermo [menos] [que] mi hermano.
+Ana tiene 3 gatos, Eva tiene 3 gatos. Ana tiene [tantos] gatos [como] Eva.`},
+{es:'Irregulares',hr:'Iz lekcije: ubaci mejor, peor, mayor, menor, más grande ili más pequeño',x:`Mi pizza es [mejor] que la tuya. (okus)
+Tengo 40 años y mi hermana 36: yo soy [mayor] que ella.
+Madrid es [más grande] que Toledo. (veličina)
+Este hotel es [peor] que el otro: la habitación está sucia.
+Mi hermano tiene 12 años, yo 15: él es [menor] que yo.
+Mi piso es [más pequeño] que el tuyo: solo tiene 30 metros.`},
+{es:'Superlativo',hr:'Iz lekcije (ejercicio 4): ubaci superlativ s el / la i de',x:`Esta torre es alta (más / España). → [Es la torre más alta de España.]
+Este chico es simpático (más / mi grupo). → [Es el chico más simpático de mi grupo.]
+Esa película es mala (peor / año). → [Es la peor película del año.]
+Estas playas son bonitas (más / la costa). → [Son las playas más bonitas de la costa.]
+Mi abuela es mayor (la / la familia). → [Mi abuela es la mayor de la familia.]
+Este tren es rápido (más / todos). → [Es el tren más rápido de todos.]`},
+{es:'-ísimo',hr:'Iz lekcije: ubaci oblik na -ísimo',x:`alto → [altísimo]
+bueno → [buenísimo]
+rico → [riquísimo]
+largo → [larguísimo]
+fácil → [facilísimo]
+feliz → [felicísimo]
+caro → [carísimo]
+grande → [grandísimo]`},
+{es:'Corrige',hr:'Iz lekcije: ubaci ispravnu rečenicu',x:`Mi coche es más mejor que el tuyo. → [Mi coche es mejor que el tuyo.]
+Ana es más alta de Luis. → [Ana es más alta que Luis.]
+Soy tan alta que mi hermana. → [Soy tan alta como mi hermana.]
+Es el chico más simpático en la clase. → [Es el chico más simpático de la clase.]
+Tengo más que cien libros. → [Tengo más de cien libros.]
+Tengo tan amigos como tú. → [Tengo tantos amigos como tú.]`},
+{es:'Traduce',hr:'Iz lekcije: ubaci španjolski prijevod',x:`Moja sestra je starija od mene. → [Mi hermana es mayor que yo.]
+Ovaj grad je veći od mog sela. → [Esta ciudad es más grande que mi pueblo.]
+Ona govori španjolski tako dobro kao i ti. → [Habla español tan bien como tú.]
+Ovo je najbolja pizza u gradu. → [Es la mejor pizza de la ciudad.]
+Danas je hladnije nego jučer. → [Hoy hace más frío que ayer.]
+Imam manje vremena nego ti. → [Tengo menos tiempo que tú.]`}],
+read:{es:'Los animales',hr:'Govorna vježba iz materijala: usporedi životinje (jirafa 5 m, elefante 3 m i 4.000 kg, caballo 60 km/h, conejo 50 km/h, tortuga 0,3 km/h)',a:'A',l:[
+['a','¿Quién es más alto, la jirafa o el elefante?','Tko je viši, žirafa ili slon?'],
+['b','La jirafa es más alta que el elefante. Mide cinco metros y el elefante mide tres.','Žirafa je viša od slona. Visoka je pet metara, a slon tri.','B'],
+['a','¿Y quién es más pesado?','A tko je teži?'],
+['b','El elefante es más pesado que la jirafa.','Slon je teži od žirafe.','B'],
+['a','¿Quién es más rápido, el caballo o el conejo?','Tko je brži, konj ili zec?'],
+['b','El caballo es más rápido que el conejo. La jirafa es tan rápida como el conejo.','Konj je brži od zeca. Žirafa je brza kao i zec.','B'],
+['a','¿Cuál es el animal más lento de todos?','Koja je najsporija životinja od svih?'],
+['b','La tortuga es el animal más lento, y el elefante es el más pesado.','Kornjača je najsporija, a slon je najteži.','B']]}});
+
 const PP=['yo','tú','él / ella / usted','nosotros/as','vosotros/as','ellos / ellas / ustedes'];
 const conj=(heads,cols)=>`<div class="scroll"><table class="cj"><tr><th>${heads.map(h=>`<th>${h}`).join('')}${PP.map((p,i)=>`<tr><td>${p}${cols.map(c=>`<td>${c.split(',')[i]}`).join('')}`).join('')}</table></div>`;
 const frm=r=>`<h3>Potvrdno, niječno, upitno</h3><table class="fm">${r.map(([k,es,hr,n])=>`<tr><td>${k}<td><span class="es">${es}</span><span class="hr">${hr}</span>${n?`<span class="hr">${n}</span>`:''}`).join('')}</table>`;
@@ -719,16 +1116,16 @@ document.addEventListener('click',e=>{const c=e.target.closest('[data-chk],[data
 
 // dijalog
 function dialog(d,id){const who=l=>l[0]=='me'?'Ti':l[0]=='a'?d.a:l[3];
- const lines=d.l.map(l=>l[0]=='n'?`<p class="nar">${l[1]}<small>${l[2]}</small></p>`:`<div class="bub ${l[0]=='me'?'me':''}"><span class="who">${who(l)}</span><div><span class="es">${l[1]}</span><span class="tr">${l[2]}</span></div>${sayB(l[1])}</div>`).join('');
+ const lines=d.l.map(l=>l[0]=='t'?`<p class="tx">${sayB(l[1])}<span><span class="es">${l[1]}</span><span class="tr">${l[2]}</span></span></p>`:l[0]=='n'?`<p class="nar">${l[1]}<small>${l[2]}</small></p>`:`<div class="bub ${l[0]=='me'?'me':''}"><span class="who">${who(l)}</span><div><span class="es">${l[1]}</span><span class="tr">${l[2]}</span></div>${sayB(l[1])}</div>`).join('');
  return`<article class="dl" id="${id}"><header><h3>${d.es}</h3><p>${d.hr}</p><div class="acts">${sayB('')?`<button class="btn alt" data-all="${id}">Poslušaj cijeli dijalog</button>`:''}<button class="btn alt" data-hide="${id}" aria-pressed="false">Sakrij prijevod</button></div></header>${lines}</article>`}
-document.addEventListener('click',e=>{const a=e.target.closest('[data-all]');if(a)sayAll([...document.getElementById(a.dataset.all).querySelectorAll('.bub .es')].map(x=>x.textContent));
+document.addEventListener('click',e=>{const a=e.target.closest('[data-all]');if(a)sayAll([...document.getElementById(a.dataset.all).querySelectorAll('.bub .es,.tx .es')].map(x=>x.textContent));
  const h=e.target.closest('[data-hide]');if(h){const el=document.getElementById(h.dataset.hide),on=el.classList.toggle('notr');h.textContent=on?'Pokaži prijevod':'Sakrij prijevod';h.setAttribute('aria-pressed',on)}});
 
-const phr=(xs)=>`<ul class="ph">${xs.map(([es,hr])=>`<li>${sayB(es)}<div><strong>${es}</strong><span>${hr}</span></div></li>`).join('')}</ul>`;
+const phr=(xs,ns=[])=>`<ul class="ph">${xs.map(([es,hr],i)=>`<li>${sayB(es)}<div><strong>${es}</strong><span>${hr}</span>${ns[i]?`<small class="pn">${ns[i]}</small>`:''}</div></li>`).join('')}</ul>`;
 const roles=rs=>`<ol class="roles">${rs.map(([q,a])=>`<li><p>${q}</p><button class="btn alt" data-rev data-t="Pokaži primjer">Pokaži primjer</button><strong class="model" hidden>${a}</strong>${sayB(a)}</li>`).join('')}</ol>`;
 
-const SECS=[['fraze','Ključne fraze'],['dijalozi','Dijalozi'],['dopuni','Dopuni'],['uloge','Tvoj red'],['gramatika','Gramatika'],['vjezbe','Još vježbi'],['pasivno','Pasivni popis'],['kljuc','Ključ']];
-const CORE={l10:0,l11:1,l14:3,l16:0};
+const SECS=[['fraze','Ključne fraze'],['dijalozi','Dijalozi'],['dopuni','Dopuni'],['uloge','Tvoj red'],['gramatika','Gramatika'],['citanje','Iz materijala'],['vjezbe','Još vježbi'],['pasivno','Pasivni popis'],['kljuc','Ključ']];
+
 const part=(n,t,m,d)=>`<div class="part p${n}"><span>${n}. krug</span><strong>${t}</strong><em>${m}</em><p>${d}</p></div>`;
 const exD=(k,x,i,open)=>`<details class="exd"${open?' open':''}><summary><span class="exn">Vježba ${i+1}</span><strong>${x.es}</strong><small>${x.x.split('\n').length} rečenica</small></summary><p class="hint">${x.hr}</p>${exBlock(x.x.split('\n'),k+'-g'+i)}</details>`;
 let SN=0;
@@ -743,16 +1140,17 @@ function lesson(k,go){const l=L[k];document.body.dataset.l=k;
  <h3>Dopuni</h3><ol>${l.cloze.map(c=>`<li>${solved(c)}`).join('')}</ol>
  <h3>Tvoj red, primjer odgovora</h3><ol>${l.roles.map(r=>`<li>${r[1]}`).join('')}</ol>
  ${l.ex.map(x=>`<h3>${x.es}</h3><ol>${x.x.split('\n').map(y=>`<li>${solved(y.replace(/ #.*$/,''))}`).join('')}</ol>`).join('')}</details>`;
- app.innerHTML=`<header class="hero"><div class="wrap"><div><p><a href="#inicio">Početna</a> · <a href="#plan">Plan učenja</a></p><p class="num">Lekcija ${l.n}</p><h1>${l.es}</h1><p>${l.hr}. 1. krug: najvažnije, 28 min. 2. krug: ponavljanje, do 15 min.</p></div>${ART[k]}</div></header>${jump(SECS)}
+ app.innerHTML=`<header class="hero"><div class="wrap"><div><p><a href="#inicio">Početna</a> · <a href="#plan">Plan učenja</a></p><p class="num">Lekcija ${l.n}</p><h1>${l.es}</h1><p>${l.hr}. 1. krug: najvažnije, 30 min. 2. krug: ponavljanje, do 25 min.</p></div>${ART[k]}</div></header>${jump(SECS)}
  <main class="wrap lsn">
- ${part(1,'Najvažnije','28 min','Ovo je dovoljno ako lekciju prođeš samo jednom. Idi redom.')}
- ${sec('fraze','Ključne fraze',5,phr(l.act),'Samo ovo učiš aktivno. Poslušaj, pa svaku frazu reci naglas 3 puta.')}
- ${sec('dijalozi','Dijalozi',8,l.dlg.map((d,i)=>dialog(d,k+'d'+i)).join(''),'Pročitaj naglas. Drugi put sakrij prijevod i probaj razumjeti bez njega. Ti si narančasti oblačić.')}
- ${sec('dopuni','Dopuni',5,exBlock(l.cloze,k+'-cl'),'Rečenice iz dijaloga. Probaj bez gledanja gore.')}
+ ${part(1,'Najvažnije','30 min','Ovo je dovoljno ako lekciju prođeš samo jednom. Idi redom.')}
+ ${sec('fraze','Ključne fraze',5,phr(l.act,l.notes),'Samo ovo učiš aktivno. Poslušaj, pročitaj napomenu ispod fraze, pa svaku frazu reci naglas 3 puta.')}
+ ${sec('dijalozi','Dijalozi',7,l.dlg.map((d,i)=>dialog(d,k+'d'+i)).join(''),'Pročitaj naglas. Drugi put sakrij prijevod i probaj razumjeti bez njega. Ti si narančasti oblačić.')}
+ ${sec('dopuni','Dopuni',4,exBlock(l.cloze,k+'-cl'),'Rečenice iz dijaloga. Probaj bez gledanja gore.')}
  ${sec('uloge','Tvoj red',4,roles(l.roles),'Dvije mini-uloge. Odgovori naglas svojim riječima, pa usporedi s primjerom.')}
- ${sec('gramatika','Gramatika: najvažnije',6,`<div class="note gnote">${l.gram}</div><h3 class="exh">Ključna vježba</h3>${exD(k,l.ex[CORE[k]],CORE[k],1)}`,'Pročitaj objašnjenje i riješi jednu, najvažniju vježbu.')}
- ${part(2,'Kad ponavljaš','do 15 min','Ako stigneš: ostale vježbe iz lekcije i pasivni popis.')}
- ${sec('vjezbe','Još vježbi',10,l.ex.map((x,i)=>i==CORE[k]?'':exD(k,x,i,0)).join(''),'Otvori vježbu klikom. Svaka ima ponuđene riječi.')}
+ ${sec('gramatika','Gramatika s ovog sata',10,`<div class="note gnote">${l.gram}</div><h3 class="exh">Ključna vježba</h3>${exD(k,l.ex[l.core],l.core,1)}`,'Objašnjenje kao u materijalima. Pročitaj ga, pa riješi jednu, najvažniju vježbu.')}
+ ${part(2,'Kad ponavljaš','do 25 min','Ako stigneš: tekst iz materijala, ostale vježbe iz lekcije i pasivni popis.')}
+ ${sec('citanje','Iz materijala',5,dialog(l.read,k+'r'),'Tekst ili dijalog iz lekcije. Pročitaj naglas, drugi put bez prijevoda.')}
+ ${sec('vjezbe','Još vježbi',15,l.ex.map((x,i)=>i==l.core?'':exD(k,x,i,0)).join(''),'Sve vježbe su iz lekcije. Otvori vježbu klikom i riješi koliko stigneš.')}
  ${sec('pasivno','Pasivni popis',2,`<details class="key"><summary>Prikaži pasivni popis (${pairs(l.pas).length} riječi)</summary><ul class="voc">${pairs(l.pas).map(([es,hr])=>`<li>${sayB(es)}<b>${es}</b><span>${hr}</span></li>`).join('')}</ul></details>`,'Bez vježbi. Samo pročitaj i prepoznaj, nedjeljom brzi sken.')}
  ${sec('kljuc','Ključ',0,key)}
  </main>`;goTo(go)}
@@ -767,7 +1165,7 @@ function week(w,go){document.body.dataset.l='plan';const A=L[w.ls[0]],B=L[w.ls[1
  </main>`;goTo(go)}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-rev]');if(b){const s=b.nextElementSibling;s.hidden=!s.hidden;b.textContent=s.hidden?(b.dataset.t||'Pokaži'):'Sakrij';if(!s.hidden)say(s.textContent)}});
 
-function blocks(w){const[a,b]=w.ls,A=L[a],B=L[b],r=S.round[w.id]||1,full=k=>r==1?[['Ključne fraze',5,`#${k}-fraze`],['Dijalozi naglas',8,`#${k}-dijalozi`],['Dopuni',5,`#${k}-dopuni`],['Tvoj red',4,`#${k}-uloge`],['Gramatika i ključna vježba',6,`#${k}-gramatika`]]:[['Ključne fraze, brzo',3,`#${k}-fraze`],['Dijalozi bez prijevoda',5,`#${k}-dijalozi`],['Još vježbi',15,`#${k}-vjezbe`],['Tvoj red',4,`#${k}-uloge`],['Pasivni popis',2,`#${k}-pasivno`]];
+function blocks(w){const[a,b]=w.ls,A=L[a],B=L[b],r=S.round[w.id]||1,full=k=>r==1?[['Ključne fraze s napomenama',5,`#${k}-fraze`],['Dijalozi naglas',7,`#${k}-dijalozi`],['Dopuni',4,`#${k}-dopuni`],['Tvoj red',4,`#${k}-uloge`],['Gramatika i ključna vježba',10,`#${k}-gramatika`]]:[['Ključne fraze, brzo',3,`#${k}-fraze`],['Tekst iz materijala',5,`#${k}-citanje`],['Još vježbi',15,`#${k}-vjezbe`],['Tvoj red',4,`#${k}-uloge`],['Pasivni popis',2,`#${k}-pasivno`]];
  return[
  {id:'uto',d:'Utorak',m:'do 30 min',t:`${r==1?'Obrada':'Ponavljanje'}: lekcija ${A.n}, ${A.es}`,s:full(a)},
  {id:'cet',d:'Četvrtak',m:'do 30 min',t:`${r==1?'Obrada':'Ponavljanje'}: lekcija ${B.n}, ${B.es}`,s:full(b)},
